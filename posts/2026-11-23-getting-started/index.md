@@ -6,24 +6,31 @@ tags:
   - howto
 ---
 
-Ten minutes from now you'll have a blog of your own on the web, a copy of this one, ready to make yours. You only need a web browser: there's nothing to install.
+Your own blog, a copy of this one, ready to make yours. You only need a web browser: there's nothing to install.
 
-The blog is a folder of plain text files: one with the settings, and a folder for every post with its story and photos. **GitHub**, a free website, keeps the files and turns them into your website every time you change one. You write in an editor that GitHub opens for you in the browser, with your blog running right next to it.
+## Your blog in a minute
 
-## From zero to your blog
+1. Click the button. (Sign in to [GitHub](https://github.com) first, or make a free account.)
 
-1. Sign in to [GitHub](https://github.com), or make a free account.
-2. Open **[your blog's editor](https://codespaces.new/vast-ch/cowtent-starter?quickstart=1)**. Leave everything as it is and click **Create codespace**.
+   [![Start your own blog](./start-your-blog.svg)](https://codespaces.new/vast-ch/cowtent-starter?quickstart=1)
 
-A new tab opens with the editor. When it asks whether you trust the authors of the files, click **Trust Folder & Continue**. The first time it then takes a minute or two to set itself up, and opens **the blog** in one more tab, exactly as it will look online. It changes every time you save: put the two tabs side by side, or switch between them. (Your browser blocked the tab? Click **Open in Browser** in the message at the bottom right of the editor.)
+2. Click **Create codespace**, then **Trust Folder & Continue**. After a minute or two you have the editor, and your blog in a tab next to it:
 
-3. On the far left of the editor, click the files icon (two sheets of paper) and open `site.yaml`. Change `title: Bella's Cowtent` to the name of your blog.
+   ![The two tabs side by side: on the left the editor, with the blog's files in a list (posts, pages, site.yaml) and this post open as text; on the right the blog, Bella's Cowtent, exactly as it looks online.](./editor-and-blog.jpg)
 
-There's no button to press: the editor saves as you type. A couple of minutes later it puts your change on GitHub by itself, and because it's your first one, GitHub makes you your own copy of the blog to put it in (a **fork**, GitHub says): `github.com/<your username>/cowtent-starter`. Everything you write from now on goes there.
+3. On the left of the editor are your blog's files. The sample posts are in the `posts` folder, a folder for each: open a post's `index.md`, say `posts/2025-06-01-up-to-the-alp/index.md`, and change a few words.
 
-4. Open your copy on GitHub. In its **Actions** tab, click **I understand my workflows, go ahead and enable them**.
-5. Open its **Settings**, then **Pages** on the left, and set **Source** to **GitHub Actions**.
-6. Back in the editor, change one more thing in `site.yaml`, say the `description:`.
+That's it: your blog shows the change straight away. 🎉
+
+## Putting it online
+
+Your blog is a folder of plain text files: one with the settings, and a folder for every post with its story and photos. **GitHub**, a free website, keeps them and turns them into your website every time you change one.
+
+There's no button to press: the editor saves as you type, and a couple of minutes later puts your change on GitHub by itself. The first time, GitHub makes you your own copy of the blog to put it in (a **fork**, GitHub says): `github.com/<your username>/cowtent-starter`. Everything you write from now on goes there. To put it online, once:
+
+1. Open your copy on GitHub. In its **Actions** tab, click **I understand my workflows, go ahead and enable them**.
+2. Open its **Settings**, then **Pages** on the left, and set **Source** to **GitHub Actions**.
+3. Back in the editor, change one more thing, anywhere.
 
 Now watch the **Actions** tab of your copy: after two or three minutes the yellow dot turns into a green tick ✅, and your blog is online at:
 

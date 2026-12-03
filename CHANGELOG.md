@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.1 - 2026-12-03
+
+- 01 Getting started starts with the shortest way to a blog: the big
+  Start your own blog button of the README, the editor and the blog side
+  by side, change a few words of a sample post, done. Putting it online
+  on GitHub Pages follows under its own heading.
+
 ## v0.3.0 - 2026-11-26
 
 - Your blog's editor in the browser, on GitHub Codespaces: one link, and
