@@ -25,6 +25,12 @@
     "body": "[${1:text}](../${2:2025-06-01-my-first-trip}/index.md)",
     "description": "A link to another of your posts, by its folder"
   },
+  "Sortable table": {
+    "scope": "markdown",
+    "prefix": ["table", "sort", "filter"],
+    "body": "<!-- sort filter -->\n| ${1:Name} | ${2:Column} | ${3:Column} |\n|---|---|---|\n| ${4:A row} | ${5:✅} | ${6:12 km} |\n| ${7:Another} | ${8:❌} | ${9:8 km} |",
+    "description": "A table your readers can sort and filter"
+  },
   "Heading": {
     "scope": "markdown",
     "prefix": ["heading", "##"],

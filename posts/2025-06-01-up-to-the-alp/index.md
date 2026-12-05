@@ -55,6 +55,22 @@ Above the last houses the road turns into a path, and the path goes **up**. 1,18
 
 The last bit is the steepest, and then the alp opens up: grass to the horizon, the mountains all around, and a hut that smells of cheese, which I choose not to think about.
 
+## Who walked up
+
+Six of us this year. Sort by anything, or press **Filter** to see only the ones with a large bell:
+
+<!-- sort filter -->
+| Cow   | Bell   | Horns | First summer up | Milk a day |
+|-------|--------|-------|-----------------|------------|
+| Bella | Large  | ✅    | 2019            | 24 l       |
+| Flora | Large  | ✅    | 2018            | 26.5 l     |
+| Rosa  | Small  | ✅    | 2021            | 22 l       |
+| Heidi | Small  | ❌    | 2022            | 19.5 l     |
+| Susi  | Medium | ✅    | 2020            | 21 l       |
+| Lotti | Small  | ❌    | 2025            | -          |
+
+Lotti is a calf: this was her first time up, and her first time on a bus stop photo.
+
 ## What I learned
 
 - [+] **Ate the flowers first**

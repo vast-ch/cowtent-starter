@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.0 - 2026-12-06
+
+- Tables your readers can sort and filter, with cowtent-core v0.16.0: a
+  new how-to, 04 Advanced topics, shows how (`<!-- sort filter -->` on
+  the line above a table), and type `table` in a post for the editor to
+  write one. Bella's alp post has one, the herd that walked up.
+
 ## v0.3.1 - 2026-12-03
 
 - 01 Getting started starts with the shortest way to a blog: the big
