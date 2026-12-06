@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.5.0 - 2026-12-06
+
+- Show the source, with cowtent-core v0.17.0: `show-source: true` in
+  site.yaml puts a button on every post that opens its Markdown next to
+  the post, scrolled together. On for Bella's blog; 04 Advanced topics
+  tells how.
+
 ## v0.4.0 - 2026-12-06
 
 - Tables your readers can sort and filter, with cowtent-core v0.16.0: a

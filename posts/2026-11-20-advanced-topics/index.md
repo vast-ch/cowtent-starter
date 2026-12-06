@@ -6,7 +6,7 @@ tags:
   - howto
 ---
 
-What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post asks for it.
+What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it.
 
 ## Tables
 
@@ -27,3 +27,14 @@ A table can let your readers sort it and filter it. Write `<!-- sort filter -->`
 Only sorting? Write `<!-- sort -->`. Only the filter? `<!-- filter -->`. A table without the line stays as it is. A footnote mark after a value, like the ¹ above, doesn't make it a different value. Write the same thing the same way in every row, and the filter works best.
 
 Type `table` in a post and pick **Sortable table** from the list: the editor writes the line and a table to fill in. [Bella's alp post](../2025-06-01-up-to-the-alp/index.md) has one, her herd: try the Filter button there.
+
+## Show the source
+
+Curious how a post is written? With one line in `site.yaml`, every post gets a **Show the source** button under its tags. It opens the post's Markdown, exactly as you wrote it, next to the post it makes, and the two scroll together: scroll the Markdown and the post follows, and the other way round. Handy for readers who want to start a blog of their own, and for you, to see which line makes what.
+
+```yaml title="site.yaml"
+show-source: true
+```
+
+Bella's blog has it on: open [her alp post](../2025-06-01-up-to-the-alp/index.md) and press **Show the source**. Don't want it? Delete the line, or write `false`. Without it, your blog has no button, and your Markdown isn't put online either.
+

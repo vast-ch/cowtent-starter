@@ -53,3 +53,8 @@ theme: alps
 # their pick; everyone else still gets the theme above. Delete the line (or
 # write false) to turn it off.
 theme-switcher: true
+
+# A "Show the source" button on every post: it opens the post's Markdown,
+# as you wrote it, next to the post it makes. Handy for readers who want to
+# see how a post is written. Delete the line (or write false) to turn it off.
+show-source: true
