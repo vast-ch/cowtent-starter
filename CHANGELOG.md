@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.7.1 - 2026-12-27
+
+- 05 Tables goes from easy to advanced: your Adventures page first,
+  then your races, picking your own rows, words, and your own kind of
+  table with a short example.
+- 02 Writing your blog lists `home`, `menu` and `colours` in the
+  settings, as `site.yaml` has them.
+
 ## v0.7.0 - 2026-12-27
 
 - Tables of posts, with the next cowtent-core: a new how-to, 05 Tables,

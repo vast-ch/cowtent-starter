@@ -6,7 +6,7 @@ tags:
   - howto
 ---
 
-Two kinds of tables: one you write in a post, row by row, that your readers can sort and filter; and one that writes itself from your posts, like every race you ran, signed up for or said no to.
+Two kinds of tables: ones you write in a post, row by row, and ones that write themselves from your posts, like your list of adventures or every race you ran. Your readers can sort and filter both.
 
 ## Tables you write
 
@@ -30,11 +30,33 @@ Type `table` in a post and pick **Sortable table** from the list: the editor wri
 
 ## Tables of posts
 
-The table above is written by hand, in one post. A table of posts writes itself: every post is a row, and a page puts them together. Your races, say: each race gets a post with a `race:` block at its top, and a **My races** page shows them all in one table that sorts, filters and adds up the rows shown. A new race is a new post, and the table has it.
+The table above is written by hand, in one post. A table of posts writes itself: every post is a row, and a `table` block on a page shows them. A new post is a new row, with nothing else to change.
 
-### A race
+You already have one: your Adventures page.
 
-Write its numbers in a `race:` block, next to the post's title and tags:
+### Your adventures
+
+`pages/adventures/index.md` is just a title and a `table` block:
+
+````markdown title="pages/adventures/index.md"
+---
+title: Adventures
+width: 5xl
+---
+
+```table
+template: adventures
+view: all
+```
+````
+
+`template: adventures` takes every post, and `view: all` shows them as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and `facts:` (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it.
+
+Your blog's address opens this page because `site.yaml` says `home: adventures`. Put another page's name there to open that one instead.
+
+### Your races
+
+For races, give each race a post with a `race:` block at its top, next to the title and tags:
 
 ```markdown title="posts/2025-09-27-my-race/index.md"
 ---
@@ -50,57 +72,12 @@ race:
   time: "1:12:40"
   type: Downhill
   rating: 5
-  price: CHF 0
-  winner: "0:48:02"
-  position: 14
-  starters: 31
 ---
 
 Every September the herd walks down from the alp...
 ```
 
-Write only what you know: a race you signed up for has no time yet. These are the keys a race can have, each a column of the table:
-
-| Key | What it is |
-|---|---|
-| `date` | The day of the race |
-| `location` | Where it is |
-| `distance` | In km |
-| `ascent` | In m |
-| `time` | Your time, `"h:mm:ss"` (with the quotes) |
-| `type` | Your own words: Trail, Ultra, Sky race... |
-| `rating` | How much you want it, 1 to 5 stars, like a post's `rating` fact |
-| `price` | `CHF 35`, `EUR 60`... |
-| `winner` | The winner's time |
-| `position`, `starters`, `finishers` | Where you came, of how many, and how many finished |
-| `category-position`, `category-starters` | The same in your category |
-
-The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. A mistake, like `postion:`, stops the preview with the post and the key it doesn't know, so no number goes missing without you seeing it.
-
-The `race:` block is for the table. The fact box at the top of the post still shows only the post's `facts:`, as in any post.
-
-### A race you haven't run yet
-
-A race you signed up for wants a page of its own, but not a place on your Adventures page yet. Write `listed: false` at its top: the post has its page and is in the table, but isn't on the front page, in the feed or in the tags.
-
-```markdown title="posts/2027-07-10-the-bussalp-uphill/index.md"
----
-title: The Bussalp uphill
-date: 2027-07-10
-listed: false
-race:
-  date: 2027-07-10
-  distance: 9
-  ascent: 1050
-  price: CHF 35
----
-```
-
-When you've run it, write your time and delete `listed: false`: now it's a post like any other.
-
-### The page with the table
-
-A `table` block in a page shows the table. `template: races` says which posts, `view:` which rows and columns:
+Then a page shows them all:
 
 ````markdown title="pages/races/index.md"
 ---
@@ -123,44 +100,81 @@ view: years
 ```
 ````
 
-The views are:
+- `view: all` is a table of every race, with a tab for each year, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races.
+- `view: years` draws bar charts: your races, kilometres and metres, a bar a year.
 
-- `all`: every race, a tab a year like the sheets of a spreadsheet, opening on this year's. Its **Filter** picks a type or a rating, and for distance, altitude gain, gradient and time a range, like `< 20 km` or `> 50 km`, the same as the sidebar's filters: up to five, from your races
-- `years`: a bar chart for each of your races, kilometres and metres, a bar a year
-
-`width: full` gives the page all the room there is, as tables of many columns want (see [Wider pages](../2026-11-20-advanced-topics/index.md#wider-pages) in 04 Advanced topics). Add the page to `menu:` in `site.yaml` and it's in the sidebar:
+`width: full` gives the page all the room there is, as a table with many columns needs. Add the page to `menu:` in `site.yaml` to have it in the sidebar:
 
 ```yaml title="site.yaml"
 menu:
-  - label: About me
-    page: about
   - label: My races
     page: races
 ```
 
-[Bella's races](../../pages/races/index.md) has the race she's signed up for. Try the tabs, the Filter button and a click on **Distance**.
+[Bella's races](../../pages/races/index.md) has one. Try the tabs, the Filter button and a click on **Distance**.
 
-### Your adventures
+#### Everything a race can have
 
-The list of your posts is a table of posts too, drawn as the theme lists them. `pages/adventures/index.md` has it, with no `race:` block needed: the `adventures` table has every post, its title, date and tags, and the numbers in its `facts:`.
+Write only what you know: a race you signed up for has no time yet.
 
-````markdown title="pages/adventures/index.md"
+| Key | What it is |
+|---|---|
+| `date` | The day of the race |
+| `location` | Where it is |
+| `distance` | In km |
+| `ascent` | In m |
+| `time` | Your time, `"h:mm:ss"` (with the quotes) |
+| `type` | Your own words: Trail, Ultra, Sky race... |
+| `rating` | 1 to 5 stars |
+| `price` | `CHF 35`, `EUR 60`... |
+| `winner` | The winner's time |
+| `position`, `starters`, `finishers` | Where you came, of how many, and how many finished |
+| `category-position`, `category-starters` | The same in your category |
+
+The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. A typo, like `postion:`, stops the preview and says which post and which key, so no number goes missing unnoticed.
+
+#### A race you haven't run yet
+
+Write `listed: false` at its top. The race has its page and is in the races table, but not on your Adventures page or in the feed yet:
+
+```markdown title="posts/2027-07-10-the-bussalp-uphill/index.md"
 ---
-title: Adventures
-width: 5xl
+title: The Bussalp uphill
+date: 2027-07-10
+listed: false
+race:
+  date: 2027-07-10
+  distance: 9
+  ascent: 1050
+  price: CHF 35
 ---
+```
 
+When you've run it, add your time and delete `listed: false`.
+
+### Picking your own rows
+
+A `table` block can say more than a view. Each line is optional:
+
+````markdown
 ```table
-template: adventures
-view: all
+template: races
+where: { type: [Uphill, Trail] }   # only these rows
+sort: -date                        # newest first
+columns: [title, date, distance, time]
 ```
 ````
 
-Its **Filter** picks tags, a country, region and fun scale, a rating, and ranges of distance, altitude gain, gradient and time; what's picked is in the address, so a link opens it the same. Your blog's address opens this page: `home: adventures` in `site.yaml` says so, and another page's name there opens that one instead.
+Two more change how it's shown:
 
-### Your own columns and words
+- `group: year` makes one row a year, its numbers added up.
+- `as: graph` draws it as bar charts, `as: list` as the cards of your Adventures page, `as: table` as a table.
 
-The names of the columns are words of your blog, like every other: change them in `languages/en.yaml`.
+The `years` view is `group: year` with `as: graph`.
+
+### Words
+
+Column names are words of your blog, like every other. Change them in `languages/en.yaml`:
 
 ```yaml title="languages/en.yaml"
 tables:
@@ -169,4 +183,28 @@ tables:
       ascent: Altitude gain
 ```
 
-A block can pick its own rows and columns instead of a view's: `where: { type: [Uphill, Trail] }`, `sort: -date` (the newest first), `columns: [title, date, distance, time]`. `group: year` makes a row of each year, its numbers added up (or averaged, as a column's `total:` says) and its races counted if `races` is one of the columns, and `as: graph` draws that as a bar chart for each column, as the `years` view does (`as: table` keeps it a table). For more, a table of your hikes say, or other columns for your races, a blog can have its own `tables/<name>.yaml`: every setting is in [the races table of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/tables/races.yaml), with what each one does above it, and [cowtent's README](https://github.com/vast-ch/cowtent-core#tables-of-posts) has the whole story.
+### Your own table
+
+Hikes, gear, summits: a blog can have its own kind of table in `tables/<name>.yaml`. It says which posts are rows, which columns they have, and its views:
+
+```yaml title="tables/hikes.yaml"
+from: hike            # every post with a hike: block
+
+columns:
+  title:
+    type: title
+  date:
+    type: date
+  hut:
+    type: text
+    filter: true      # a choice in the Filter
+  distance:
+    unit: km
+    total: sum        # added up at the bottom
+
+views:
+  all:
+    sort: -date
+```
+
+A post with `hike: { date: 2025-08-02, hut: Glecksteinhütte, distance: 14 }` is then a row, and `template: hikes` shows it. [The races table of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/tables/races.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#tables-of-posts) has the whole story.
