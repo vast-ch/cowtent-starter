@@ -132,7 +132,7 @@ The views are:
 - `planned`: what's planned or signed up for, the next one first
 - `done`: what you ran, with your times, pace and where you came, a tab a year
 - `declined`: what you didn't run: declined, didn't start or cancelled
-- `years`: a row a year, its kilometres, metres, time and money added up
+- `years`: a bar chart for each of your kilometres, metres, time and money, a bar a year
 
 `width: full` gives the page all the room there is, as tables of many columns want (see [Wider pages](../2026-11-20-advanced-topics/index.md#wider-pages) in 04 Advanced topics). Add the page to `menu:` in `site.yaml` and it's in the sidebar:
 
@@ -157,4 +157,4 @@ tables:
       ascent: Altitude gain
 ```
 
-A block can pick its own rows and columns instead of a view's: `where: { status: [done] }`, `sort: -date` (the newest first), `columns: [title, date, distance, time]`. For more, a table of your hikes say, or other columns for your races, a blog can have its own `tables/<name>.yaml`: every setting is in [the races table of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/tables/races.yaml), with what each one does above it, and [cowtent's README](https://github.com/vast-ch/cowtent-core#tables-of-posts) has the whole story.
+A block can pick its own rows and columns instead of a view's: `where: { status: [done] }`, `sort: -date` (the newest first), `columns: [title, date, distance, time]`. `group: year` makes a row of each year, its numbers added up, and `as: graph` draws that as bar charts instead of a table (`as: table` turns the `years` view back into a table). For more, a table of your hikes say, or other columns for your races, a blog can have its own `tables/<name>.yaml`: every setting is in [the races table of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/tables/races.yaml), with what each one does above it, and [cowtent's README](https://github.com/vast-ch/cowtent-core#tables-of-posts) has the whole story.

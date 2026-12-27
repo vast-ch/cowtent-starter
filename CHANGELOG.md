@@ -8,6 +8,8 @@
   signed up for or said no to, each a post with a `race:` block. Bella
   has a My races page in her menu, with a race she's signed up for and
   one she said no to (`listed: false`, so not on her front page).
+- The `years` view is bar charts now, a bar a year (`as: graph`); 05
+  Tables tells how to have it as a table.
 - Bella's alp post is "Example: Up to the alp for the summer", so it
   reads as the example it is next to the how-tos.
 
