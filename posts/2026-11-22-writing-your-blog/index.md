@@ -193,7 +193,7 @@ It's a map right there, with its download link, but only of its own route: the p
 
 ## Tags
 
-Tags are short words you give your posts, like `hiking` or `winter`. They show on each post, and the **Filter** of your [Adventures](../../pages/adventures/index.md) page lists them all: click one and only the posts that have it are left. Click two, and you get the posts that have either.
+Tags are short words you give your posts, like `hiking` or `winter`. They show on each post, and the **Filter** of your [Adventures](../../pages/adventures/index.md) page lists them all: click one and only the posts that have it are left. Click two, and you get the posts that have either. A tag on a post opens the page with it picked, and the address keeps what's picked: bookmark it, or send it.
 
 In the form, pick a post's tags from the list of the ones you have, or type a new one and click **+**. To rename a tag in all your posts at once, or merge two, open **FM** → **Taxonomies**. Write a tag in lower case, with `-` instead of spaces: `trail-running`. It shows as **Trail Running**. To show it differently, give it a name in `languages/en.yaml`:
 
