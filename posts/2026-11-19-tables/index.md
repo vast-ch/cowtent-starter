@@ -125,7 +125,7 @@ view: years
 
 The views are:
 
-- `all`: every race, a tab a year like the sheets of a spreadsheet, opening on this year's
+- `all`: every race, a tab a year like the sheets of a spreadsheet, opening on this year's. Its **Filter** picks a type or a rating, and for distance, altitude gain, gradient and time a range, like `< 20 km` or `> 50 km`, the same as the sidebar's filters: up to five, from your races
 - `years`: a bar chart for each of your races, kilometres and metres, a bar a year
 
 `width: full` gives the page all the room there is, as tables of many columns want (see [Wider pages](../2026-11-20-advanced-topics/index.md#wider-pages) in 04 Advanced topics). Add the page to `menu:` in `site.yaml` and it's in the sidebar:
