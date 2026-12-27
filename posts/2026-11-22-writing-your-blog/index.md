@@ -41,11 +41,11 @@ The pictures and the About page are files too:
 - **`favicon.svg`** - optional, the little icon in the browser tab.
 - **`pages/about/index.md`** - your About me page. Change the text, then drag your own photo into the same folder, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's.
 
-**Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to say "All my trips" instead of "All adventures" in the sidebar, add:
+**Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to say "My trips" instead of "Adventures" in the sidebar, add:
 
 ```yaml title="languages/en.yaml"
 sidebar:
-  all-posts: All my trips
+  all-posts: My trips
 ```
 
 The file says where to find the list of every word you can change.

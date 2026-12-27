@@ -48,9 +48,8 @@ race:
   distance: 7.5
   ascent: 120
   time: "1:12:40"
-  status: done
   type: Downhill
-  interest: 5
+  rating: 5
   price: CHF 0
   winner: "0:48:02"
   position: 14
@@ -69,21 +68,20 @@ Write only what you know: a race you signed up for has no time yet. These are th
 | `distance` | In km |
 | `ascent` | In m |
 | `time` | Your time, `"h:mm:ss"` (with the quotes) |
-| `status` | `planned`, `signed-up`, `done`, `dnf` (didn't finish), `dns` (signed up, didn't start), `cancelled` (by the race) or `declined` |
 | `type` | Your own words: Trail, Ultra, Sky race... |
-| `interest` | How much you want it, 1 to 5 stars |
+| `rating` | How much you want it, 1 to 5 stars, like a post's `rating` fact |
 | `price` | `CHF 35`, `EUR 60`... |
 | `winner` | The winner's time |
 | `position`, `starters`, `finishers` | Where you came, of how many, and how many finished |
-| `category`, `category-position`, `category-starters` | The same in your category, like `W30` |
+| `category-position`, `category-starters` | The same in your category |
 
-The table works out the rest by itself: the gradient, the pace, how far behind the winner, the top percent you were in, the year. A mistake, like `postion:`, stops the preview with the post and the key it doesn't know, so no number goes missing without you seeing it.
+The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. A mistake, like `postion:`, stops the preview with the post and the key it doesn't know, so no number goes missing without you seeing it.
 
 The `race:` block is for the table. The fact box at the top of the post still shows only the post's `facts:`, as in any post.
 
-### Races you didn't run
+### A race you haven't run yet
 
-A race you only plan, or said no to, wants a page of its own but not a place on your front page. Write `listed: false` at its top: the post has its page and is in the table, but isn't on the front page, in the feed or in the tags.
+A race you signed up for wants a page of its own, but not a place on your front page yet. Write `listed: false` at its top: the post has its page and is in the table, but isn't on the front page, in the feed or in the tags.
 
 ```markdown title="posts/2027-07-10-the-bussalp-uphill/index.md"
 ---
@@ -94,12 +92,11 @@ race:
   date: 2027-07-10
   distance: 9
   ascent: 1050
-  status: signed-up
   price: CHF 35
 ---
 ```
 
-When you've run it, write `status: done` and your time, and delete `listed: false`: now it's a post like any other.
+When you've run it, write your time and delete `listed: false`: now it's a post like any other.
 
 ### The page with the table
 
@@ -118,21 +115,18 @@ template: races
 view: all
 ```
 
-## Coming up
+## Year by year
 
 ```table
 template: races
-view: planned
+view: years
 ```
 ````
 
 The views are:
 
 - `all`: every race, a tab a year like the sheets of a spreadsheet, opening on this year's
-- `planned`: what's planned or signed up for, the next one first
-- `done`: what you ran, with your times, pace and where you came, a tab a year
-- `declined`: what you didn't run: declined, didn't start or cancelled
-- `years`: a bar chart for each of your kilometres, metres, time and money, a bar a year
+- `years`: a bar chart for each of your races, kilometres and metres, a bar a year
 
 `width: full` gives the page all the room there is, as tables of many columns want (see [Wider pages](../2026-11-20-advanced-topics/index.md#wider-pages) in 04 Advanced topics). Add the page to `menu:` in `site.yaml` and it's in the sidebar:
 
@@ -144,7 +138,7 @@ menu:
     page: races
 ```
 
-[Bella's races](../../pages/races/index.md) has two: one race she's signed up for and one she said no to. Try the tabs, the Filter button and a click on **Distance**.
+[Bella's races](../../pages/races/index.md) has the race she's signed up for. Try the tabs, the Filter button and a click on **Distance**.
 
 ### Your own columns and words
 
@@ -157,4 +151,4 @@ tables:
       ascent: Altitude gain
 ```
 
-A block can pick its own rows and columns instead of a view's: `where: { status: [done] }`, `sort: -date` (the newest first), `columns: [title, date, distance, time]`. `group: year` makes a row of each year, its numbers added up, and `as: graph` draws that as bar charts instead of a table (`as: table` turns the `years` view back into a table). For more, a table of your hikes say, or other columns for your races, a blog can have its own `tables/<name>.yaml`: every setting is in [the races table of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/tables/races.yaml), with what each one does above it, and [cowtent's README](https://github.com/vast-ch/cowtent-core#tables-of-posts) has the whole story.
+A block can pick its own rows and columns instead of a view's: `where: { type: [Uphill, Trail] }`, `sort: -date` (the newest first), `columns: [title, date, distance, time]`. `group: year` makes a row of each year, its numbers added up (or averaged, as a column's `total:` says) and its races counted if `races` is one of the columns, and `as: graph` draws that as a bar chart for each column, as the `years` view does (`as: table` keeps it a table). For more, a table of your hikes say, or other columns for your races, a blog can have its own `tables/<name>.yaml`: every setting is in [the races table of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/tables/races.yaml), with what each one does above it, and [cowtent's README](https://github.com/vast-ch/cowtent-core#tables-of-posts) has the whole story.

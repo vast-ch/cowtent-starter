@@ -2,7 +2,7 @@
 title: The Bussalp uphill
 date: 2027-07-10
 published: true
-# Only planned: not on the front page yet, but in the table.
+# Not run yet: not on the front page yet, but in the table.
 listed: false
 tags:
   - race
@@ -11,9 +11,8 @@ race:
   location: Grindelwald
   distance: 9
   ascent: 1050
-  status: signed-up
   type: Uphill
-  interest: 4
+  rating: 4
   price: CHF 35
 ---
 
