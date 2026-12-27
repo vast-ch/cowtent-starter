@@ -1,17 +1,27 @@
 # Changelog
 
-## Unreleased
+## v0.7.0 - 2026-12-27
 
 - Tables of posts, with the next cowtent-core: a new how-to, 05 Tables,
   has both kinds of tables: the ones you write in a post (moved from 04
   Advanced topics) and the ones your posts make, like every race you ran
   or signed up for, each a post with a `race:` block. Bella has a My
   races page in her menu, with a race she's signed up for (`listed:
-  false`, so not on her front page yet) and her races year by year.
+  false`, so not on her Adventures page yet) and her races year by year.
 - The `years` view is bar charts now, of races, kilometres and metres
   a year (`as: graph`); 05 Tables tells how to have it as a table.
 - Bella's alp post is "Example: Up to the alp for the summer", so it
   reads as the example it is next to the how-tos.
+- An Adventures page, the list of her posts with a Filter, is first in
+  her menu and what her blog's address opens (`home: adventures` in
+  `site.yaml`), 5xl wide for the cards.
+- Country, region, grade and fun scale are facts now, not tag groups
+  (`country/norway`): the posts and the form say so, and 02 Writing
+  your blog tells how they become filters. A filter is in the address,
+  to bookmark or send.
+- 01 Getting started has the short version: what you'll do most, at a
+  glance, and a whole post.
+- The form has no Featured, which did nothing.
 
 ## v0.6.0 - 2026-12-27
 
