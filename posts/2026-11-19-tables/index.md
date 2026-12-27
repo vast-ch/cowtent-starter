@@ -140,6 +140,23 @@ menu:
 
 [Bella's races](../../pages/races/index.md) has the race she's signed up for. Try the tabs, the Filter button and a click on **Distance**.
 
+### Your adventures
+
+The list of your posts is a table of posts too, drawn as the theme lists them. `pages/adventures/index.md` has it, with no `race:` block needed: the `adventures` table has every post, its title, date and tags, and the numbers in its `facts:`.
+
+````markdown title="pages/adventures/index.md"
+---
+title: Adventures
+---
+
+```table
+template: adventures
+view: all
+```
+````
+
+Its **Filter** picks tags, a rating, and ranges of distance, altitude gain, gradient and time. Your blog's address opens this page: `home: adventures` in `site.yaml` says so, and another page's name there opens that one instead.
+
 ### Your own columns and words
 
 The names of the columns are words of your blog, like every other: change them in `languages/en.yaml`.

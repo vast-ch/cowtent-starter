@@ -25,8 +25,14 @@ owner: Bella
 # The page your name links to: pages/about/index.md
 about: about
 
+# The page your blog's address opens: pages/adventures/index.md, every
+# post as a list with a filter
+home: adventures
+
 # Links under "Explore" in the sidebar, each to a page in pages/
 menu:
+  - label: Adventures
+    page: adventures
   - label: About me
     page: about
   - label: My races

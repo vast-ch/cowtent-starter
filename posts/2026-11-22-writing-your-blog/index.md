@@ -194,9 +194,9 @@ It's a map right there, with its download link, but only of its own route: the p
 
 ## Tags
 
-Tags are short words you give your posts, like `hiking` or `winter`. They're listed in the sidebar, and clicking one shows only the posts that have it. Click two, and you get the posts that have both.
+Tags are short words you give your posts, like `hiking` or `winter`. They show on each post, and the **Filter** of your [Adventures](../../pages/adventures/index.md) page lists them all: click one and only the posts that have it are left. Click two, and you get the posts that have either.
 
-In the form, pick a post's tags from the list of the ones you have, or type a new one and click **+**. To rename a tag in all your posts at once, or merge two, open **FM** → **Taxonomies**. Write a tag in lower case, with `-` instead of spaces: `trail-running`. The sidebar shows it as **Trail Running**. To show it differently, give it a name in `languages/en.yaml`:
+In the form, pick a post's tags from the list of the ones you have, or type a new one and click **+**. To rename a tag in all your posts at once, or merge two, open **FM** → **Taxonomies**. Write a tag in lower case, with `-` instead of spaces: `trail-running`. It shows as **Trail Running**. To show it differently, give it a name in `languages/en.yaml`:
 
 ```yaml title="languages/en.yaml"
 tags:
@@ -204,17 +204,12 @@ tags:
   via-ferrata: Via ferrata
 ```
 
-Tags can also be sorted into a **group**, like files in a folder. A group gets its own heading in the sidebar with its tags under it. For the country of each trip, write the tags as `country/…`:
+Tags can also be sorted into a **group**, like files in a folder. For the country of each trip, write the tags as `country/…`:
 
 ```yaml title="posts/2025-06-01-my-first-trip/index.md"
 tags:
   - country/norway
 ```
-
-The sidebar then shows:
-
-> **COUNTRY**
-> Norway · Scotland · Switzerland
 
 Names work the same way here: `country/new-zealand` shows as **New Zealand** by itself. A German blog can name them all in `languages/de.yaml`:
 
@@ -228,7 +223,7 @@ tags:
 
 ## Filters
 
-Under the tags are the **filters**: Rating, Altitude gain, Distance, Time and Gradient. You don't write these yourself. They come from the numbers you give a post under `facts:` (**The facts** in the form), which also appear as a table at the start of the post:
+Next to the tags, the **Filter** of your Adventures page has Rating, Altitude gain, Distance, Time and Gradient. You don't write these yourself. They come from the numbers you give a post under `facts:` (**The facts** in the form), which also appear as a table at the start of the post:
 
 ```yaml title="posts/2025-06-01-my-first-trip/index.md"
 facts:

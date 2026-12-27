@@ -15,8 +15,8 @@ tags:
   - grass
   - country/switzerland
 # The numbers, shown as a table before the story. The rating, distance,
-# ascent and time also become the filters in the sidebar (Rating, Altitude
-# gain, Distance, Time, Gradient) by themselves. A point with a latitude and
+# ascent and time also become the filters of the Adventures page (Rating,
+# Altitude gain, Distance, Time, Gradient) by themselves. A point with a latitude and
 # longitude is also a dot on the map of route.gpx.
 facts:
   location: Bernese Oberland
