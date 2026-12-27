@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.7.2 - 2026-12-27
+
+- With cowtent-core v0.20.0, the photos are WebP only: Bella's blog
+  is smaller to host and quicker to build.
+
 ## v0.7.1 - 2026-12-27
 
 - 05 Tables goes from easy to advanced: your Adventures page first,
