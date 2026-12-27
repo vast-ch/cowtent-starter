@@ -147,6 +147,7 @@ The list of your posts is a table of posts too, drawn as the theme lists them. `
 ````markdown title="pages/adventures/index.md"
 ---
 title: Adventures
+width: 5xl
 ---
 
 ```table
