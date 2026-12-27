@@ -15,7 +15,6 @@ race:
   type: Uphill
   interest: 4
   price: CHF 35
-  url: https://example.com/bussalp-uphill
 ---
 
 From the village straight up to my summer alp. I know every trough on the way.

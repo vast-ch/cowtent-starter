@@ -76,7 +76,6 @@ Write only what you know: a race you signed up for has no time yet. These are th
 | `winner` | The winner's time |
 | `position`, `starters`, `finishers` | Where you came, of how many, and how many finished |
 | `category`, `category-position`, `category-starters` | The same in your category, like `W30` |
-| `url`, `registration` | The race's site and where to sign up |
 
 The table works out the rest by itself: the gradient, the pace, how far behind the winner, the top percent you were in, the year. A mistake, like `postion:`, stops the preview with the post and the key it doesn't know, so no number goes missing without you seeing it.
 
@@ -130,7 +129,7 @@ view: planned
 The views are:
 
 - `all`: every race, a tab a year like the sheets of a spreadsheet, opening on this year's
-- `planned`: what's planned or signed up for, the next one first, with where to sign up
+- `planned`: what's planned or signed up for, the next one first
 - `done`: what you ran, with your times, pace and where you came, a tab a year
 - `declined`: what you didn't run: declined, didn't start or cancelled
 - `years`: a row a year, its kilometres, metres, time and money added up
