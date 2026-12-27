@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.0 - 2026-12-27
+
+- Wider pages, with cowtent-core v0.18.0: `width:` at the top of a post or
+  page (`4xl` … `7xl`, or `full`) makes it wider, for a page of wide
+  tables. 04 Advanced topics tells how.
+
 ## v0.5.0 - 2026-12-06
 
 - Show the source, with cowtent-core v0.17.0: `show-source: true` in

@@ -28,6 +28,19 @@ Only sorting? Write `<!-- sort -->`. Only the filter? `<!-- filter -->`. A table
 
 Type `table` in a post and pick **Sortable table** from the list: the editor writes the line and a table to fill in. [Bella's alp post](../2025-06-01-up-to-the-alp/index.md) has one, her herd: try the Filter button there.
 
+## Wider pages
+
+A post or page is as wide as a line that's easy to read. A page of wide tables wants more room: write `width:` at its top, and it gets wider in every theme, the sidebar staying where it is.
+
+```markdown title="pages/my-races/index.md"
+---
+title: My races
+width: full
+---
+```
+
+`full` takes all the room there is. In between are `4xl`, `5xl`, `6xl` and `7xl`, each a bit wider than the one before (they're the sizes of Tailwind CSS, the styling cowtent is made with). Without the line, a page stays as it is.
+
 ## Show the source
 
 Curious how a post is written? With one line in `site.yaml`, every post gets a **Show the source** button under its tags. It opens the post's Markdown, exactly as you wrote it, next to the post it makes, and the two scroll together: scroll the Markdown and the post follows, and the other way round. Handy for readers who want to start a blog of their own, and for you, to see which line makes what.
