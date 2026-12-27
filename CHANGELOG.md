@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.7.3 - 2026-12-27
+
+- With cowtent-core v0.21.0, the photos are AVIF only: Bella's blog
+  is smaller again (8.7 MB → 7.4 MB built).
+
 ## v0.7.2 - 2026-12-27
 
 - With cowtent-core v0.20.0, the photos are WebP only: Bella's blog
