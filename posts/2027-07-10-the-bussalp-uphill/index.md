@@ -2,7 +2,7 @@
 title: The Bussalp uphill
 date: 2027-07-10
 published: true
-# Not run yet: not on the front page yet, but in the table.
+# Not run yet: not on the Adventures page yet, but in the races table.
 listed: false
 tags:
   - race

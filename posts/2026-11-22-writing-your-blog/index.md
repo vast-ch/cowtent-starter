@@ -41,11 +41,16 @@ The pictures and the About page are files too:
 - **`favicon.svg`** - optional, the little icon in the browser tab.
 - **`pages/about/index.md`** - your About me page. Change the text, then drag your own photo into the same folder, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's.
 
-**Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to say "My trips" instead of "Adventures" in the sidebar, add:
+**Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to call the Region column and fact "Canton", add:
 
 ```yaml title="languages/en.yaml"
-sidebar:
-  all-posts: My trips
+post:
+  facts:
+    region: Canton
+tables:
+  adventures:
+    columns:
+      region: Canton
 ```
 
 The file says where to find the list of every word you can change.
@@ -81,7 +86,7 @@ The preview of your blog in the other tab shows your post every time you save. A
 
 ### The photo on top
 
-The big photo at the top of a post, also shown next to it on the front page and first in its photo gallery, is the photo in the post's folder named `cover - ` and what's in it:
+The big photo at the top of a post, also shown next to it on the Adventures page and first in its photo gallery, is the photo in the post's folder named `cover - ` and what's in it:
 
 ```
 posts/2025-06-01-my-first-trip/cover - The fjord from the top.jpg

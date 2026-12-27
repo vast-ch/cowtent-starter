@@ -2,25 +2,28 @@
 # A sample post: everything a post can have. The folder name is the address
 # of the post (/2025-06-01-up-to-the-alp), the date at its start is only for
 # keeping the folders in order. The big photo on top of the post and next to
-# it on the front page is the one named "cover - <what's in it>.jpg" in this
+# it on the Adventures page is the one named "cover - <what's in it>.jpg" in this
 # folder, the photos at the end are the gallery folder, and the map above
 # them is route.gpx.
 title: "Example: Up to the alp for the summer"
 date: 2025-06-01
 published: true
 # Names for these are in languages/en.yaml. Click one on the site and the
-# front page lists only the posts with it.
+# Adventures page lists only the posts with it.
 tags:
   - alp
   - grass
-# The numbers, shown as a table before the story. The rating, distance,
-# ascent and time also become the filters of the Adventures page (Rating,
-# Altitude gain, Distance, Time, Gradient) by themselves. A point with a latitude and
-# longitude is also a dot on the map of route.gpx.
+# The numbers, shown as a table before the story. Country, region, fun,
+# rating, distance, ascent and time also become the filters of the
+# Adventures page by themselves; click one in the post and it opens that
+# page with it picked. A point with a latitude and longitude is also a dot
+# on the map of route.gpx.
 facts:
   country: Switzerland
+  region: Bern
   location: Bernese Oberland
   grade: "T1 (with a bell)"
+  fun: Type 1
   rating: 5
   points:
     - name: The farm in Zweilütschinen

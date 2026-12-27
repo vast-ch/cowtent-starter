@@ -81,7 +81,7 @@ The `race:` block is for the table. The fact box at the top of the post still sh
 
 ### A race you haven't run yet
 
-A race you signed up for wants a page of its own, but not a place on your front page yet. Write `listed: false` at its top: the post has its page and is in the table, but isn't on the front page, in the feed or in the tags.
+A race you signed up for wants a page of its own, but not a place on your Adventures page yet. Write `listed: false` at its top: the post has its page and is in the table, but isn't on the front page, in the feed or in the tags.
 
 ```markdown title="posts/2027-07-10-the-bussalp-uphill/index.md"
 ---
@@ -156,7 +156,7 @@ view: all
 ```
 ````
 
-Its **Filter** picks tags, a rating, and ranges of distance, altitude gain, gradient and time. Your blog's address opens this page: `home: adventures` in `site.yaml` says so, and another page's name there opens that one instead.
+Its **Filter** picks tags, a country, region and fun scale, a rating, and ranges of distance, altitude gain, gradient and time; what's picked is in the address, so a link opens it the same. Your blog's address opens this page: `home: adventures` in `site.yaml` says so, and another page's name there opens that one instead.
 
 ### Your own columns and words
 

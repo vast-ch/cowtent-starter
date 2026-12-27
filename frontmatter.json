@@ -68,8 +68,7 @@
           "default": false,
           "description": "Off: a draft, only here in the editor's preview. On: on your blog."
         },
-        { "title": "Tags", "name": "tags", "type": "tags", "description": "Like hiking or country/norway. Their names are in languages/en.yaml." },
-        { "title": "Featured", "name": "featured", "type": "boolean", "description": "Pinned at the top of the front page" },
+        { "title": "Tags", "name": "tags", "type": "tags", "description": "Like hiking or trail-running. Their names are in languages/en.yaml." },
         {
           "title": "The facts",
           "name": "facts",
