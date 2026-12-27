@@ -64,7 +64,6 @@ title: My first trip
 date: 2025-06-01
 tags:
   - hiking
-  - country/norway
 ---
 
 The story. A blank line starts a new paragraph.
@@ -204,36 +203,23 @@ tags:
   via-ferrata: Via ferrata
 ```
 
-Tags can also be sorted into a **group**, like files in a folder. For the country of each trip, write the tags as `country/…`:
-
-```yaml title="posts/2025-06-01-my-first-trip/index.md"
-tags:
-  - country/norway
-```
-
-Names work the same way here: `country/new-zealand` shows as **New Zealand** by itself. A German blog can name them all in `languages/de.yaml`:
-
-```yaml title="languages/de.yaml"
-tags:
-  country: Land
-  country/norway: Norwegen
-  country/scotland: Schottland
-  country/switzerland: Schweiz
-```
-
 ## Filters
 
-Next to the tags, the **Filter** of your Adventures page has Rating, Altitude gain, Distance, Time and Gradient. You don't write these yourself. They come from the numbers you give a post under `facts:` (**The facts** in the form), which also appear as a table at the start of the post:
+Next to the tags, the **Filter** of your Adventures page has Country, Region, Grade, Fun scale, Rating, Altitude gain, Distance, Time and Gradient. You don't write these yourself. They come from what you give a post under `facts:` (**The facts** in the form), which also appear as a table at the start of the post:
 
 ```yaml title="posts/2025-06-01-my-first-trip/index.md"
 facts:
+  country: Norway     # words: each one a choice in its filter
+  region: Lofoten     # a few: [Lofoten, Senja]
+  grade: T4
+  fun: Type 2         # the fun scale: Type 1, 2 or 3
   rating: 4           # 1 to 5 stars
   distance: 12.5      # km
   ascent: 1070        # m
   movingTime: "6:30"  # hours:minutes
 ```
 
-**Rating** is simply the stars: a post with `rating: 4` is under ★★★★☆.
+**Country**, **Region**, **Grade** and **Fun scale** offer what your posts say, each as written. **Rating** is simply the stars: a post with `rating: 4` is under ★★★★☆.
 
 The other four sort every post into a range, like "less than 1500 m":
 

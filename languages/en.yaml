@@ -1,9 +1,7 @@
 # The words of the blog in English, used with "language: en" in site.yaml.
 
-# The names of your tags, as the sidebar shows them. A tag without a name
-# here shows as its words: "trail-running" is "Trail Running". A tag can be
-# in one group, like a folder: "country/norway" is the tag "norway" in the
-# group "country".
+# The names of your tags. A tag without a name here shows as its words:
+# "trail-running" is "Trail Running".
 tags:
   howto: How to
 
@@ -13,5 +11,6 @@ tags:
 # https://github.com/vast-ch/cowtent-core/blob/main/languages/en.yaml
 # Copy the lines you want to change, keeping the headings above them:
 #
-# sidebar:
-#   all-posts: All my trips
+# post:
+#   facts:
+#     region: Canton
