@@ -5,7 +5,7 @@
 # it on the front page is the one named "cover - <what's in it>.jpg" in this
 # folder, the photos at the end are the gallery folder, and the map above
 # them is route.gpx.
-title: Up to the alp for the summer
+title: "Example: Up to the alp for the summer"
 date: 2025-06-01
 published: true
 # Names for these are in languages/en.yaml. Click one on the site and the

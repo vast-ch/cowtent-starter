@@ -159,7 +159,7 @@ posts/2025-06-01-my-first-trip/index.md
 posts/2025-06-01-my-first-trip/route.gpx
 ```
 
-Bella's post has one, have a look at [Up to the alp for the summer](../2025-06-01-up-to-the-alp/index.md).
+Bella's post has one, have a look at [Example: Up to the alp for the summer](../2025-06-01-up-to-the-alp/index.md).
 
 ### Places on the map
 

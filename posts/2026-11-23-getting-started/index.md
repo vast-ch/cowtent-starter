@@ -54,4 +54,5 @@ Your blog still has Bella's posts, her About page and her photo. They show what 
 
 - **[02 Writing your blog](../2026-11-22-writing-your-blog/index.md)** - your settings and photo, writing posts, photos and galleries, maps, tags and filters.
 - **[03 Your own web address and other hosts](../2026-11-21-web-address-and-hosting/index.md)** - an address like `bellascowtent.ch`, or your blog on Netlify instead of GitHub.
-- **[04 Advanced topics](../2026-11-20-advanced-topics/index.md)** - tables your readers can sort and filter, and your posts' Markdown next to them.
+- **[04 Advanced topics](../2026-11-20-advanced-topics/index.md)** - wider pages, and your posts' Markdown next to them.
+- **[05 Tables](../2026-11-19-tables/index.md)** - tables your readers can sort and filter, and tables of your posts, like your races.
