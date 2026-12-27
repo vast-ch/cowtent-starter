@@ -22,6 +22,37 @@ Your own blog, a copy of this one, ready to make yours. You only need a web brow
 
 That's it: your blog shows the change straight away. 🎉
 
+## The short version
+
+Everything you'll do most, at a glance. **02 Writing your blog** has the details.
+
+| To | Do this |
+|---|---|
+| Write a post | Copy a post's folder in `posts`, rename it (`2026-07-01-my-trip`), change its `index.md` |
+| Add photos | Drop them in the post's folder; `cover - <what's in it>.jpg` is the big one on top |
+| Show a map | Put your `route.gpx` in the post's folder |
+| Make it filterable | Give it `tags:` and `facts:` (country, region, rating, distance, ascent...): the Filter of your Adventures page picks them up |
+| Share a filter | Pick it, then copy the address: it opens with the same filter |
+| Add a table or a chart | Write a ` ```table ` block in any page: see **05 Tables** |
+
+A post, the whole of it:
+
+```markdown title="posts/2026-07-01-my-trip/index.md"
+---
+title: My trip
+date: 2026-07-01
+published: true
+tags: [hiking]
+facts:
+  country: Switzerland
+  rating: 4
+  distance: 12.5
+  ascent: 900
+---
+
+What a day.
+```
+
 ## Putting it online
 
 Your blog is a folder of plain text files: one with the settings, and a folder for every post with its story and photos. **GitHub**, a free website, keeps them and turns them into your website every time you change one.
