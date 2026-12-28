@@ -1,0 +1,15 @@
+// Terminal → Run Task… → "Smaller photos and routes": the same as the
+// button at the bottom of the editor (.vscode/settings.json)
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Smaller photos and routes",
+      "detail": "Every photo as AVIF covering 1600×1200 with its GPS, GPX tracks at most 1500 points",
+      "type": "shell",
+      "command": "pnpm optimise",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    }
+  ]
+}
