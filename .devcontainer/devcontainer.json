@@ -35,7 +35,9 @@
         // A form for the part between the --- lines, and a list of the posts
         "eliostruyf.vscode-front-matter",
         // Saves to GitHub by itself: no commit, no push
-        "vsls-contrib.gitdoc"
+        "vsls-contrib.gitdoc",
+        // The "Smaller photos and routes" button (.vscode/settings.json)
+        "seunlanlege.action-buttons"
       ]
     }
   }

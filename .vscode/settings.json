@@ -31,6 +31,7 @@
     "node_modules": true,
     "dist": true,
     ".devcontainer": true,
+    ".githooks": true,
     ".frontmatter": true,
     ".github": true,
     ".vscode": true,
@@ -42,6 +43,22 @@
     "package.json": true,
     "pnpm-lock.yaml": true
   },
+  // A button at the bottom of the editor: every photo and GPX file of the
+  // blog made smaller (pnpm optimise). Saving to GitHub does the same with
+  // the new ones by itself (.githooks/pre-commit), so it's rarely needed.
+  "actionButtons": {
+    "reloadButton": null,
+    "loadNpmCommands": false,
+    "commands": [
+      {
+        "name": "$(file-media) Smaller photos and routes",
+        "tooltip": "Makes the blog's photos and GPX files smaller, keeping what the blog shows",
+        "command": "pnpm optimise",
+        "singleInstance": true
+      }
+    ]
+  },
+
   "explorer.confirmDragAndDrop": false,
   "explorer.sortOrder": "mixed",
 
