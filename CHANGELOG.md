@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.8.0 - 2026-12-28
+
+- Photos and routes get smaller by themselves on every save, with
+  cowtent-core v0.22.0's `cowtent optimise`: AVIF covering 1600×1200
+  with GPS and capture time, GPX tracks at most 1500 points. A
+  pre-commit hook does the new files (`pnpm install` sets it up), the
+  **Smaller photos and routes** button at the bottom of the editor and
+  `pnpm optimise` every file. 02 Writing your blog says so.
+
 ## v0.7.3 - 2026-12-27
 
 - With cowtent-core v0.21.0, the photos are AVIF only: Bella's blog
