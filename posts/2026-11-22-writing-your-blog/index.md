@@ -23,6 +23,8 @@ pages/<name>/index.md        a page, like About me or Races
 views/<name>.yaml            the posts a page's tables and lists show
 ```
 
+A file called `index` is the way in to whatever it's in: `site/index.yaml` is your site's settings, `posts/<name>/index.md` the text of a post, its photos next to it, `pages/<name>/index.md` a page. And the page `pages/index/index.md` is the way in to your whole blog: the home, which your blog's address opens.
+
 ## Your blog's settings
 
 The file **`site/index.yaml`** holds the settings of the whole blog. Each line is a name, a colon and a value, like `title: My trips`, and the file explains every line above it:

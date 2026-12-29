@@ -34,9 +34,9 @@ menu:
   - label: My races
     items:
       - label: Year by year
-        page: races
+        page: races-all
       - label: Stats
-        page: race-statistics
+        page: races-statistics
 
 # The language of the words around the posts ("Explore", "The facts",
 # dates...): en or de. Their texts, and the names of your tags, are in

@@ -72,7 +72,7 @@ Every September the herd walks down from the alp...
 
 Then two pages show them all. Your blog has both, copies of cowtent's:
 
-````markdown title="pages/races/index.md"
+````markdown title="pages/races-all/index.md"
 ---
 title: Races year by year
 # The table wants all the room there is
@@ -80,12 +80,12 @@ width: full
 ---
 
 ```view
-view: races
+view: races-all
 link: race
 ```
 ````
 
-````markdown title="pages/race-statistics/index.md"
+````markdown title="pages/races-statistics/index.md"
 ---
 title: Race statistics
 # The graphs want all the room there is
@@ -93,12 +93,12 @@ width: full
 ---
 
 ```view
-view: race-statistics
+view: races-statistics
 ```
 ````
 
-- The view `races` is a table of every race, newest first, with a tab for each year, the newest first, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races. `link: race` makes each race's name open its page.
-- The view `race-statistics` draws bar charts: your races, kilometres and metres, a bar a year.
+- The view `races-all` is a table of every race, newest first, with a tab for each year, the newest first, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races. `link: race` makes each race's name open its page.
+- The view `races-statistics` draws bar charts: your races, kilometres and metres, a bar a year.
 
 `width: full` gives a page all the room there is, as a table with many columns or a row of graphs needs. Add the pages to `menu:` in `site/index.yaml` to have them in the sidebar. An entry with `items:` instead of `page:` is a heading over the links under it, and no link itself:
 
@@ -107,12 +107,12 @@ menu:
   - label: My races
     items:
       - label: Year by year
-        page: races
+        page: races-all
       - label: Stats
-        page: race-statistics
+        page: races-statistics
 ```
 
-[Bella's races](../../pages/races/index.md) are there. Try the tabs, the Filter button and a click on **Distance**.
+[Bella's races](../../pages/races-all/index.md) are there. Try the tabs, the Filter button and a click on **Distance**.
 
 #### Everything a race can have
 
@@ -163,7 +163,7 @@ A `view` block can change how its view shows on its page. Each line is optional:
 
 ````markdown
 ```view
-view: races
+view: races-all
 link: race                         # a race's name opens its race page
 where: { type: [Uphill, Trail] }   # only these rows
 sort: -date                        # newest first
@@ -176,7 +176,7 @@ Two more change how it's shown:
 - `group: year` makes one row a year, its numbers added up.
 - `as: graph` draws it as bar charts, `as: list` as the cards of your Adventures page, `as: table` as a table.
 
-The view `race-statistics` is `group: year` with `as: graph`.
+The view `races-statistics` is `group: year` with `as: graph`.
 
 ### Words
 
@@ -187,7 +187,7 @@ columns:
   ascent: Altitude gain
 ```
 
-That's every view's. Only one view's goes under its name: `views: races: columns: ascent: Climb`.
+That's every view's. Only one view's goes under its name: `views: races-all: columns: ascent: Climb`.
 
 ### Your own view
 
@@ -216,4 +216,4 @@ columns:
     total: sum        # added up at the bottom
 ```
 
-A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Want a page for each hike? Make a second view, `views/hike.yaml`, with `as: detail` and the facts it shows, and a page `pages/hike/index.md` with its block, `view: hike`: each hike then has its page at `/hike/<post>`, and `link: hike` in the table's block links there. A column also says how its key looks in the table of facts at the top of a post: its unit and decimals, its name in the language file. [The races view of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/views/races.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.
+A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Want a page for each hike? Make a second view, `views/hike.yaml`, with `as: detail` and the facts it shows, and a page `pages/hike/index.md` with its block, `view: hike`: each hike then has its page at `/hike/<post>`, and `link: hike` in the table's block links there. A column also says how its key looks in the table of facts at the top of a post: its unit and decimals, its name in the language file. [The races view of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/views/races-all.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.
