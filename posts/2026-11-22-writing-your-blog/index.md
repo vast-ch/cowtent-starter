@@ -43,7 +43,7 @@ The file **`site/index.yaml`** holds the settings of the whole blog. Each line i
 
 The links under "Explore" in the sidebar are **`site/menu.yaml`**, each a `label:` and the page in `pages` it opens, like `page: about`. An entry with `items:` instead of a page is a heading over links of its own, and no link itself. [05 Views](../2026-11-19-views/index.md) has an example.
 
-Any other file in `site` works the same way: `site/menu.yaml` is what `menu:` would be in `site/index.yaml`, so you can write the menu there too, if you'd rather have everything in one file.
+Every settings file works that way: `site/menu.yaml` is what `menu:` would be in `site/index.yaml`, so you can write the menu there too, if you'd rather have everything in one file. And the other way round: a part of a long file can move into a file of its own, named after its key, in a folder named after the file, like `languages/en/tags.yaml` for the `tags:` of `languages/en.yaml`.
 
 The pictures and the About page are files too:
 

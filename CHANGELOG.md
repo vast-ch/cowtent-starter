@@ -15,8 +15,8 @@
 - Bella's menu has "My races" as a heading over "Year by year" and
   "Stats". The owner's name is no link: no `about:`.
 - The menu is `site/menu.yaml`. 02 Writing your blog says so, and that
-  another `site/<name>.yaml` is the setting `<name>:` of
-  `site/index.yaml`.
+  any part of a settings file can be a file of its own, named after its
+  key (`site/menu.yaml` is `menu:` of `site/index.yaml`).
 - Views without their fields: `columns:` and `filter:` lists, what each
   field is in cowtent-core's `site/data.yaml`. 05 Views shows a field of
   your own in `site/data.yaml`, and the words under `data:`.
