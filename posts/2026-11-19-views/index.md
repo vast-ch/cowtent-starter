@@ -32,27 +32,13 @@ Type `table` in a post and pick **Sortable table** from the list: the editor wri
 
 The table above is written by hand, in one post. A view writes itself: every post is a row, and a `view` block on a page shows them, as a table, bar charts or a list of cards. A new post is a new row, with nothing else to change.
 
-You already have one: your Adventures page.
+You already have one: your home page, Adventures.
 
 ### Your adventures
 
-`pages/adventures/index.md` is just a title and a `view` block:
+Your blog's address opens the view called `index`: every post as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it. In `site.yaml`'s `menu:`, `page: index` links to it.
 
-````markdown title="pages/adventures/index.md"
----
-title: Adventures
-width: 5xl
----
-
-```view
-view: adventures
-layout: all
-```
-````
-
-`view: adventures` takes every post, and `layout: all` shows them as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it.
-
-Your blog's address opens this page because `site.yaml` says `home: adventures`. Put another page's name there to open that one instead.
+It also decides how the table of facts at the top of each post looks. To change either, write your own `views/index.yaml` (see [Your own view](#your-own-view)): [cowtent's](https://github.com/vast-ch/cowtent-core/blob/main/views/index.yaml) is the one to start from. Its name in the sidebar and on top of the page is a word of your blog: `views: index: label: My trips` in `languages/en.yaml`.
 
 ### Your races
 
@@ -131,6 +117,10 @@ Write only what you know: a race you signed up for has no time yet.
 
 The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. Every key also shows in the table of facts at the top of the race's post. A wrong value, like `position: third`, stops the preview and says which post and which key. A key of your own, like `weather: Sunny`, is simply one more row of facts.
 
+#### Each race's own page
+
+A race's name in the table opens its page among your races, like `/races/2025-09-27-my-race`: the whole post, with the race's numbers on top, like your position, the top percent you were in and the winner's time. Have the official course as a GPX file too? Drag it into the race's folder named `race.gpx`, next to your own `route.gpx`: the race's page shows the course, the post itself your own track.
+
 #### A race you haven't run yet
 
 Write `listed: false` at its top. The race has its page and is in the races table, but not on your Adventures page or in the feed yet:
@@ -208,4 +198,4 @@ layouts:
     sort: -date
 ```
 
-A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. A column also says how its key looks in the table of facts at the top of a post: its unit and decimals, its name in the language file. [The races view of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/views/races.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#views-of-posts) has the whole story.
+A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Add a layout with `as: detail` and each hike gets its own page among your hikes, `/hikes/<post>`, its title in the table a link there. A column also says how its key looks in the table of facts at the top of a post: its unit and decimals, its name in the language file. [The races view of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/views/races.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#views-of-posts) has the whole story.
