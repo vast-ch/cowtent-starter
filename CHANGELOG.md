@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.10.1 - 2026-12-29
+
+- Writing your blog: `pnpm optimise` sends the originals to the Trash
+  and reads an iPhone's HEIC on a Mac (cowtent-core v0.25.0).
+
 ## v0.10.0 - 2026-12-29
 
 - With cowtent-core v0.24.0, the home is the view called `index`: no
