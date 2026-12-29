@@ -41,11 +41,12 @@ Your blog's address opens the page `pages/index/index.md`, which shows the view 
 ````markdown title="pages/index/index.md"
 ```view
 view: adventures
-link: adventure
+links:
+  title: ../adventure/index.md
 ```
 ````
 
-`link: adventure` is the page a card opens: `pages/adventure/index.md`, at `/adventure/` and the post's folder name, like `/adventure/2025-06-01-up-to-the-alp`. That page shows the view called `adventure`, one post with its table of facts at the top. The page says how a post looks; the end of the address says which post.
+`links:` says which page each field opens, written as a link to the page's file, the way posts link to each other. Here a card's title opens `pages/adventure/index.md`, at `/adventure/` and the post's folder name, like `/adventure/2025-06-01-up-to-the-alp`. That page shows the view called `adventure`, one post with its table of facts at the top. The page says how a post looks; the end of the address says which post.
 
 These are all files of your blog, copies of cowtent's to play with: the pages can have text of their own and a `width:`, the views (`views/adventures.yaml`, `views/adventure.yaml`) say which posts and facts there are (see [Your own view](#your-own-view)). Delete one and cowtent's own is used again. The title on top of the home is a word of your blog: `pages: index: title: My trips` in `languages/en.yaml`.
 
@@ -81,7 +82,8 @@ width: full
 
 ```view
 view: races-all
-link: race
+links:
+  title: ../race/index.md
 ```
 ````
 
@@ -97,7 +99,7 @@ view: races-statistics
 ```
 ````
 
-- The view `races-all` is a table of every race, newest first, with a tab for each year, the newest first, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races. `link: race` makes each race's name open its page.
+- The view `races-all` is a table of every race, newest first, with a tab for each year, the newest first, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races. `links: title: ../race/index.md` makes each race's name open its page.
 - The view `races-statistics` draws bar charts: your races, kilometres and metres, a bar a year.
 
 `width: full` gives a page all the room there is, as a table with many columns or a row of graphs needs. Add the pages to `site/menu.yaml` to have them in the sidebar. An entry with `items:` instead of `page:` is a heading over the links under it, and no link itself:
@@ -163,7 +165,9 @@ A `view` block can change how its view shows on its page. Each line is optional:
 ````markdown
 ```view
 view: races-all
-link: race                         # a race's name opens its race page
+links:                             # which page each column opens:
+  title: ../race/index.md          #   a race's name its race page,
+  location: ../adventure/index.md  #   its place the whole story
 where: { type: [Uphill, Trail] }   # only these rows
 sort: -date                        # newest first
 columns: [title, date, distance, time]  # these columns
@@ -211,4 +215,4 @@ hut:
   type: text          # words, not a number
 ```
 
-A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Want a page for each hike? Make a second view, `views/hike.yaml`, with `as: detail` and the facts it shows, and a page `pages/hike/index.md` with its block, `view: hike`: each hike then has its page at `/hike/<post>`, and `link: hike` in the table's block links there. [cowtent's fields](https://github.com/vast-ch/cowtent-core/blob/main/site/data.yaml) has every setting a field can have, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.
+A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Want a page for each hike? Make a second view, `views/hike.yaml`, with `as: detail` and the facts it shows, and a page `pages/hike/index.md` with its block, `view: hike`: each hike then has its page at `/hike/<post>`, and `links: title: ../hike/index.md` in the table's block links there. [cowtent's fields](https://github.com/vast-ch/cowtent-core/blob/main/site/data.yaml) has every setting a field can have, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.

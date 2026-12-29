@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **05 Views:** a view block's `links:`, which page each field opens,
+  written as a link to the page's file (`title: ../race/index.md`).
+- The pages `index` and `races-all` with `links:`, the view `race` with
+  the fact `references:`, the same as cowtent-core's.
+
 ## v0.11.0 - 2026-12-29
 
 With cowtent-core v0.25.0:
