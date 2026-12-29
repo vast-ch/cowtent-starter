@@ -36,9 +36,9 @@ You already have one: your home page, Adventures.
 
 ### Your adventures
 
-Your blog's address opens the view called `index`: every post as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it. In `site.yaml`'s `menu:`, `page: index` links to it.
+Your blog's address opens the page `pages/index/index.md`, which shows the view called `index`: every post as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it. In `site.yaml`'s `menu:`, `page: index` links to it.
 
-It also decides how the table of facts at the top of each post looks. To change either, write your own `views/index.yaml` (see [Your own view](#your-own-view)): [cowtent's](https://github.com/vast-ch/cowtent-core/blob/main/views/index.yaml) is the one to start from. Its name in the sidebar and on top of the page is a word of your blog: `views: index: label: My trips` in `languages/en.yaml`.
+The view also decides how the table of facts at the top of each post looks. Both are files of your blog, copies of cowtent's to play with: `pages/index/index.md` says how wide the page is and can have text of its own above the list, `views/index.yaml` which posts and facts there are (see [Your own view](#your-own-view)). Delete one and cowtent's own is used again. Its name in the sidebar and on top of the page is a word of your blog: `views: index: label: My trips` in `languages/en.yaml`.
 
 ### Your races
 
@@ -61,22 +61,23 @@ rating: 5
 Every September the herd walks down from the alp...
 ```
 
-Then a page shows them all:
+Then the page `pages/races/index.md` shows them all. Your blog has it, a copy of cowtent's:
 
 ````markdown title="pages/races/index.md"
 ---
-title: My races
+title: Races
+# The tables want the whole width
 width: full
 ---
 
-## Every race
+## Races by year
 
 ```view
 view: races
 layout: all
 ```
 
-## Year by year
+## Race totals by year
 
 ```view
 view: races

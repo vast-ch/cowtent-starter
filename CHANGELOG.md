@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Copies of cowtent-core's views and pages, to look at and change:
+  `views/index.yaml`, `views/races.yaml`, `pages/index/index.md` (the
+  home, its width) and `pages/races/index.md`, the same as core's.
+  Deleting one changes nothing: core's is there.
+- 05 Views says where the home's width and words are.
+
 ## v0.10.0 - 2026-12-29
 
 - With cowtent-core v0.24.0, the home is the view called `index`: no
