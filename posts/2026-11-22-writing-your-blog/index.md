@@ -46,10 +46,7 @@ The pictures and the About page are files too:
 **Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to call the Region column and fact "Canton", add:
 
 ```yaml title="languages/en.yaml"
-post:
-  facts:
-    region: Canton
-tables:
+views:
   adventures:
     columns:
       region: Canton
@@ -169,15 +166,14 @@ Bella's post has one, have a look at [Example: Up to the alp for the summer](../
 
 ### Places on the map
 
-The `points` of a post's `facts:` (see [Filters](#filters)) get a dot on the route's map when you give them a `latitude` and `longitude`. In the form they're under **The facts** → **Places on the way**. Hover a dot and it shows the point's name and altitude:
+The `points` of a post (see [Filters](#filters)) get a dot on the route's map when you give them a `latitude` and `longitude`. In the form they're under **Places on the way**. Hover a dot and it shows the point's name and altitude:
 
 ```yaml title="posts/2025-06-01-my-first-trip/index.md"
-facts:
-  points:
-    - name: The Bussalp
-      altitude: 1790
-      latitude: 46.65099
-      longitude: 7.99203
+points:
+  - name: The Bussalp
+    altitude: 1790
+    latitude: 46.65099
+    longitude: 7.99203
 ```
 
 To find them, right-click the place on [Google Maps](https://maps.google.com): the first line it shows, like `46.65099, 7.99203`, is the latitude and the longitude. On [map.geo.admin.ch](https://map.geo.admin.ch) they are the line next to **WGS 84**. A point without them is still in the table, just not on the map. A place you pass twice only needs them the first time.
@@ -212,18 +208,22 @@ tags:
 
 ## Filters
 
-Next to the tags, the **Filter** of your Adventures page has Country, Region, Grade, Fun scale, Rating, Altitude gain, Distance, Time and Gradient. You don't write these yourself. They come from what you give a post under `facts:` (**The facts** in the form), which also appear as a table at the start of the post:
+Next to the tags, the **Filter** of your Adventures page has Country, Region, Grade, Fun scale, Rating, Altitude gain, Distance, Time and Gradient. You don't write these yourself. They come from what you write at the top of a post, under its title, date and tags (in the form, everything from **Location** down). Everything there also appears as a table at the start of the post, in the order you wrote it:
 
 ```yaml title="posts/2025-06-01-my-first-trip/index.md"
-facts:
-  country: Norway     # words: each one a choice in its filter
-  region: Lofoten     # a few: [Lofoten, Senja]
-  grade: T4
-  fun: Type 2         # the fun scale: Type 1, 2 or 3
-  rating: 4           # 1 to 5 stars
-  distance: 12.5      # km
-  ascent: 1070        # m
-  movingTime: "6:30"  # hours:minutes
+title: My first trip
+date: 2025-06-01
+tags:
+  - hike
+country: Norway     # words: each one a choice in its filter
+region: Lofoten     # a few: [Lofoten, Senja]
+grade: T4
+fun: Type 2         # the fun scale: Type 1, 2 or 3
+rating: 4           # 1 to 5 stars
+distance: 12.5      # km
+ascent: 1070        # m
+movingTime: "6:30"  # hours:minutes
+Parking: By the church   # any word of your own is a row too
 ```
 
 **Country**, **Region**, **Grade** and **Fun scale** offer what your posts say, each as written. **Rating** is simply the stars: a post with `rating: 4` is under ★★★★☆.

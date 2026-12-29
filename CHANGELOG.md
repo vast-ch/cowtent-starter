@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.9.0 - 2026-12-29
+
+- With cowtent-core v0.23.0, a post's front matter is flat: its facts
+  sit at the top under the title, date and tags, no `facts:` or
+  `race:` block. Bella's posts and the editor's form are written so; a
+  race is a post tagged `race`.
+- 05 Tables is 05 Views: `views/<name>.yaml`, ```` ```view ```` blocks
+  with `view:` and `layout:`, and words under `views:` in the language
+  files.
+
 ## v0.8.0 - 2026-12-28
 
 - Photos and routes get smaller by themselves on every save, with
