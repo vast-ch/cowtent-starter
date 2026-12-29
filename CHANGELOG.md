@@ -8,6 +8,8 @@ With cowtent-core's next release:
   `routes/route.gpx`. 02 Writing your blog says so, with several routes
   named like the photos (`routes/01 - Up to the hut.gpx`), their names
   under the map with the links to download them.
+- **No moving time:** a post's time is its `duration`, in the editor's
+  form, 02 Writing your blog and Bella's alp post.
 - The views `adventure` and `race` with `map:`, the same as
   cowtent-core's. 05 Views without a race's own `race.gpx`.
 

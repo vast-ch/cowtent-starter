@@ -232,7 +232,7 @@ fun: Type 2         # the fun scale: Type 1, 2 or 3
 rating: 4           # 1 to 5 stars
 distance: 12.5      # km
 ascent: 1070        # m
-movingTime: "6:30"  # hours:minutes
+duration: "6:30"     # hours:minutes
 Parking: By the church   # any word of your own is a row too
 ```
 
@@ -244,7 +244,7 @@ The other four sort every post into a range, like "less than 1500 m":
 |---|---|---|
 | Altitude gain | `ascent` | 1,180 m → **< 1500 m** |
 | Distance | `distance` | 11.2 km → **< 15 km** |
-| Time | `duration` (the whole day), or else `movingTime` | 6 h 30 → **< 10 h** |
+| Time | `duration` | 6 h 30 → **< 10 h** |
 | Gradient | `ascent` divided by `distance` | 1,180 m in 11.2 km = 10.5 % → **< 15 %** |
 
 The ranges aren't fixed: they adapt to your posts. Say you have three posts with an ascent of 800 m, 1,180 m and 2,300 m. Altitude gain then shows:

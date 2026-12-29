@@ -41,7 +41,7 @@ points:
     longitude: 7.99203
 distance: 11.2
 ascent: 1180
-movingTime: "6:30"
+duration: "6:30"
 references:
   MeteoSwiss: https://www.meteoswiss.admin.ch
 Bells: One, large
