@@ -1,11 +1,19 @@
 # Changelog
 
-## Unreleased
+## v0.12.0 - 2026-12-29
 
-- **05 Views:** a view block's `links:`, which page each field opens,
-  written as a link to the page's file (`title: ../race/index.md`).
-- The pages `index` and `races-all` with `links:`, the view `race` with
-  the fact `references:`, the same as cowtent-core's.
+With cowtent-core v0.26.0:
+
+- **Pages wire a view's fields to pages:** `links:` in the pages
+  `index` and `races-all` (`title: ../race/index.md`), the same as
+  cowtent-core's.
+- **A post's links to read more are `references:`:** in the view
+  `race`, the race table of 05 Views and Bella's alp post.
+- **05 Views,** shorter: `links:`, and every line a view block can
+  change, under "Changing a view on its page". A block can't change
+  `as:`, the view's own.
+- **02 Writing your blog:** any part of a settings file as a file of its
+  own, in one sentence.
 
 ## v0.11.0 - 2026-12-29
 
