@@ -13,7 +13,5 @@ tags:
 # https://github.com/vast-ch/cowtent-core/blob/main/languages/de.yaml
 # Kopiere die Zeilen, die du ändern willst, mit den Überschriften darüber:
 #
-# views:
-#   index:
-#     columns:
-#       region: Kanton
+# data:
+#   region: Kanton

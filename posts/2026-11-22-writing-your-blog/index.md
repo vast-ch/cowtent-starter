@@ -54,10 +54,8 @@ The pictures and the About page are files too:
 **Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to call the Region column and fact "Canton", add:
 
 ```yaml title="languages/en.yaml"
-views:
-  index:
-    columns:
-      region: Canton
+data:
+  region: Canton
 ```
 
 The file says where to find the list of every word you can change.
@@ -67,7 +65,7 @@ The file says where to find the list of every word you can change.
 Every post is its own folder inside the `posts` folder. In it is a file called `index.md` with the text, and the photos sit right next to it.
 
 1. On the far left of the editor, click **FM** (Front Matter): it shows your posts and pages as cards.
-2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the post's address on the web.
+2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the end of the post's address on the web: `/adventure/2025-06-01-my-first-trip`.
 3. Write the post. The part between the two `---` lines at the top describes the post: its title, date, tags and so on. You don't need to write it yourself: the form on the left fills it in, and says what each part is for. Everything below the second `---` is the story:
 
 ```markdown title="posts/2025-06-01-my-first-trip/index.md"

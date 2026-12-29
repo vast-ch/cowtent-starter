@@ -2,31 +2,30 @@
 
 ## Unreleased
 
-- The blog's own files in `site/` (cowtent-core's `site/`): `site.yaml`
-  is `site/index.yaml`, the sidebar photo `site/cover - Bella looking
-  straight into the camera.jpg` (alt text in its name, like a post's
-  cover), the icon `site/favicon.svg`. 02 Writing your blog says so.
-- Copies of cowtent-core's views and pages, to look at and change: the
-  views `adventures`, `adventure`, `races-all`, `races-statistics` and
-  `race`, and the pages `index` (the home), `adventure`, `races-all`,
-  `races-statistics` and `race`, the same as core's. Deleting one
-  changes nothing: core's is there.
-- A post's page is `/adventure/<post>`, a race's `/race/<post>`.
-- Bella's menu has "My races" as a heading over "Year by year" and
-  "Stats". The owner's name is no link: no `about:`.
-- The menu is `site/menu.yaml`. 02 Writing your blog says so, and that
-  any part of a settings file can be a file of its own, named after its
-  key (`site/menu.yaml` is `menu:` of `site/index.yaml`).
-- Views without their fields: `columns:` and `filter:` lists, what each
-  field is in cowtent-core's `site/data.yaml`. 05 Views shows a field of
-  your own in `site/data.yaml`, and the words under `data:`.
-- 02 Writing your blog: a file called `index` is the way in to its
+With cowtent-core's next release:
+
+- **Bella's settings in `site/`:** `site/index.yaml`, the menu in
+  `site/menu.yaml`, the sidebar photo `site/cover - Bella looking
+  straight into the camera.jpg` (the alt text in its name, like a
+  post's cover) and the icon `site/favicon.svg`.
+- **Copies of cowtent-core's views and pages,** to look at and change:
+  the views `adventures`, `adventure`, `races-all`, `races-statistics`
+  and `race`, and the pages `index` (the home), `adventure`,
+  `races-all`, `races-statistics` and `race`. Deleting one changes
+  nothing: core's is there.
+- **Addresses:** an adventure's page is `/adventure/<post>`, a race's
+  `/race/<post>`.
+- **Bella's menu** has "My races" as a heading over "Year by year" and
+  "Stats". Her name is plain text.
+- **02 Writing your blog:** the `site/` files, the menu, a part of a
+  settings file in a file of its own (`site/menu.yaml` is `menu:` of
+  `site/index.yaml`), and a file called `index` as the way in to its
   folder, `pages/index/index.md` to the whole blog.
-- 05 Views: pages and `link:`, views without layouts, the menu's
-  headings, the words under `columns:`.
-- Widths are `xs`, `sm`, `md`, `lg`, `xl` and `full` (cowtent-core's
-  Frontile scale), `md` without `width:`: 04 Advanced topics says
-  so. The races page is `full`.
+- **05 Views:** pages showing views and `link:`, the fields a view
+  shows (`columns:`) and filters by (`filter:`), a field of your own in
+  `site/data.yaml`, the words under `data:`, the menu's headings.
+- **04 Advanced topics:** widths are `xs`, `sm`, `md`, `lg`, `xl` and
+  `full`, `md` without `width:`. The races pages are `full`.
 
 ## v0.10.0 - 2026-12-29
 
