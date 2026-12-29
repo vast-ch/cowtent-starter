@@ -1,10 +1,10 @@
 ---
 # A sample post: everything a post can have. The folder name is the address
 # of the post (/adventure/2025-06-01-up-to-the-alp), the date at its start is only for
-# keeping the folders in order. The big photo on top of the post and next to
-# it on the Adventures page is the one named "cover - <what's in it>.jpg" in this
-# folder, the photos at the end are the gallery folder, and the map above
-# them is route.gpx.
+# keeping the folders in order. The photos at the end are the gallery folder;
+# the big photo on top of the post and on its card on the Adventures page is
+# the one in it named "cover - <what's in it>.jpg". The map above them is
+# routes/route.gpx.
 title: "Example: Up to the alp for the summer"
 date: 2025-06-01
 published: true
@@ -17,7 +17,7 @@ tags:
 # in this order. Country, region, fun, rating, distance, ascent and time
 # also become the filters of the Adventures page by themselves; click one
 # in the post and it opens that page with it picked. A point with a
-# latitude and longitude is also a dot on the map of route.gpx; references
+# latitude and longitude is also a dot on the map of its route; references
 # are links to read more. Any other word works too: Bells and Snacks are
 # rows of their own.
 country: Switzerland
@@ -41,7 +41,7 @@ points:
     longitude: 7.99203
 distance: 11.2
 ascent: 1180
-movingTime: "6:30"
+duration: "6:30"
 references:
   MeteoSwiss: https://www.meteoswiss.admin.ch
 Bells: One, large

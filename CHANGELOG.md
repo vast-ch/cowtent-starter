@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.13.0 - 2026-12-29
+
+With cowtent-core v0.27.0:
+
+- **A post's cover is in its `gallery/` folder,** `gallery/cover - …`,
+  shown in the gallery where it was taken: Bella's alp post, 02 Writing
+  your blog and 01 Getting started say so. The views `adventure`, `race`
+  and `adventures` with `cover:` and `gallery:`, the same as
+  cowtent-core's.
+- **A post's routes are in its `routes/` folder:** Bella's alp post's is
+  `routes/route.gpx`. 02 Writing your blog says so, with several routes
+  named like the photos (`routes/01 - Up to the hut.gpx`), their names
+  under the map with the links to download them.
+- **No moving time:** a post's time is its `duration`, in the editor's
+  form, 02 Writing your blog and Bella's alp post.
+- The views `adventure` and `race` with `map:`, the same as
+  cowtent-core's. 05 Views without a race's own `race.gpx`.
+
 ## v0.12.0 - 2026-12-29
 
 With cowtent-core v0.26.0:

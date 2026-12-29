@@ -78,8 +78,7 @@
         { "title": "Places on the way", "name": "points", "type": "block", "fieldGroup": ["point"] },
         { "title": "Distance (km)", "name": "distance", "type": "number", "numberOptions": { "isDecimal": true, "min": 0 } },
         { "title": "Ascent (m)", "name": "ascent", "type": "number", "numberOptions": { "isDecimal": false, "min": 0 } },
-        { "title": "Duration (h:mm)", "name": "duration", "type": "string", "single": true, "description": "Like 5:36 or 5:36:20" },
-        { "title": "Moving time (h:mm)", "name": "movingTime", "type": "string", "single": true, "description": "Like 4:50, instead of or with the duration" }
+        { "title": "Duration (h:mm)", "name": "duration", "type": "string", "single": true, "description": "Like 5:36 or 5:36:20" }
       ]
     },
     {

@@ -18,9 +18,9 @@ site/cover - ….jpg           your photo in the sidebar: "cover - Me.jpg"
 site/favicon.svg             optional, the icon in the browser tab
 languages/en.yaml            tag names, and any word of the blog to reword
 posts/<name>/index.md        a post, its photos next to it
-posts/<name>/cover - ….jpg   the photo on top: "cover - The view.jpg"
-posts/<name>/gallery/        the photos at the end: "01 - The view.jpg"
-posts/<name>/route.gpx       the route on a map above them
+posts/<name>/gallery/        the photos at the end: "01 - The view.jpg",
+                             the photo on top too: "cover - The view.jpg"
+posts/<name>/routes/         the routes on a map above them
 pages/<name>/index.md        a page, like About me or Races
 views/<name>.yaml            the posts a page's tables and lists show
 ```
@@ -91,13 +91,15 @@ The preview of your blog in the other tab shows your post every time you save. A
 
 ### The photo on top
 
-The big photo at the top of a post, also shown next to it on the Adventures page and first in its photo gallery, is the photo in the post's folder named `cover - ` and what's in it:
+The big photo at the top of a post, also shown on its card on the Adventures page, is the photo in the post's `gallery` folder (see below) named `cover - ` and what's in it:
 
 ```
-posts/2025-06-01-my-first-trip/cover - The fjord from the top.jpg
+posts/2025-06-01-my-first-trip/gallery/cover - The fjord from the top.jpg
 ```
 
-Drag the photo from your computer onto the post's folder in the file list on the left (the files icon, two sheets of paper, at the far left). To change a name, right-click the file and pick **Rename**. The words after `cover - ` are read out to people who can't see the photo. Photos straight from your phone are fine: when the editor saves them to GitHub, it makes them smaller first (AVIF, still sharp on a big screen, keeping only where and when they were taken) and changes their names in the story to match. On your own computer, `pnpm optimise` does the same, and sends the originals to the Trash, so you can put one back. An iPhone's HEIC photo it reads only on a Mac: anywhere else, send it from the phone as JPEG; in the editor, the **Smaller photos and routes** button at the bottom does it for every photo and route already there. The About page gets its photo the same way, in `pages/about`.
+It's in the photo gallery too, where it was taken among the others.
+
+Drag the photo from your computer onto the post's `gallery` folder in the file list on the left (the files icon, two sheets of paper, at the far left). To change a name, right-click the file and pick **Rename**. The words after `cover - ` are read out to people who can't see the photo. Photos straight from your phone are fine: when the editor saves them to GitHub, it makes them smaller first (AVIF, still sharp on a big screen, keeping only where and when they were taken) and changes their names in the story to match. On your own computer, `pnpm optimise` does the same, and sends the originals to the Trash, so you can put one back. An iPhone's HEIC photo it reads only on a Mac: anywhere else, send it from the phone as JPEG; in the editor, the **Smaller photos and routes** button at the bottom does it for every photo and route already there. The About page's photo is named the same way, but sits next to its text, in `pages/about`.
 
 ### Photos in the story
 
@@ -109,11 +111,11 @@ Drag a photo into the post's folder and put it in the story with a `!` (type `ph
 
 ### The photo gallery
 
-The photos at the end of a post, in a grid that opens full screen when clicked, are its cover and then the photos of a folder called `gallery` inside the post's folder. There's nothing to write for them:
+The photos at the end of a post, in a grid that opens full screen when clicked, are the photos of a folder called `gallery` inside the post's folder, the photo on top among them. There's nothing to write for them:
 
 1. On your computer, make a folder called `gallery` and put the photos in it.
 2. Name each photo after what's in it, like `The view from the top.jpg`. The name is shown under the photo, and read out to people who can't see it.
-3. To put them in order, start the names with a number and ` - `: `01 - The view from the top.jpg`, `02 - Lunch by the lake.jpg`. Photos without a number come last.
+3. To put them in order, start the names with a number and ` - `: `01 - The view from the top.jpg`, `02 - Lunch by the lake.jpg`. Photos without a number, like the photo on top, go where they were taken among the others (phones and cameras save when), else last.
 4. Drag the whole `gallery` folder from your computer onto your post's folder in the editor's file list.
 
 A photo's name can't have a `?` or `#` in it.
@@ -161,12 +163,16 @@ A bold first line works as the heading of the point, and the next line, starting
 
 ## Maps
 
-Recorded your route with a watch or an app like Strava or Komoot? Most of them can save it as a **GPX file**. Name it `route.gpx` and drag it into the post's folder, the same way as the photos. A watch's file of several MB is fine too: saving it makes it about 100 KB, keeping its shape, altitudes and times. There's nothing to write: your route appears on the map (OpenStreetMap, anywhere in the world) after the story, above the photo gallery. A trip of several days can have a route a day, numbered like the photos: `01 - route.gpx`, `02 - route.gpx`, and so on. Each gets its own colour on the map and on the altitude profile, and a click on a day's stretch of the profile zooms in on it. The button at its top right opens it big, the **3D** button under its zoom tilts it over the mountains, and the facts at the top get a link to download each file. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
+Recorded your route with a watch or an app like Strava or Komoot? Most of them can save it as a **GPX file**. Make a folder `routes` in the post's folder and drag the file into it, named `route.gpx`. A watch's file of several MB is fine too: saving it makes it about 100 KB, keeping its shape, altitudes and times. There's nothing to write: your route appears on the map (OpenStreetMap, anywhere in the world) after the story, above the photo gallery, with a link under it to download the file.
 
 ```
 posts/2025-06-01-my-first-trip/index.md
-posts/2025-06-01-my-first-trip/route.gpx
+posts/2025-06-01-my-first-trip/routes/route.gpx
 ```
+
+A trip of several days can have a route a day, numbered and named like the photos: `routes/01 - Up to the hut.gpx`, `routes/02 - Over the pass.gpx`. Each gets its own colour on the map and on the altitude profile, and its name under the map; a click on a day's stretch of the profile zooms in on it.
+
+The button at the map's top right opens it big, and the **3D** button under its zoom tilts it over the mountains. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
 
 Bella's post has one, have a look at [Example: Up to the alp for the summer](../2025-06-01-up-to-the-alp/index.md).
 
@@ -192,13 +198,13 @@ Your photos don't show up on the map? The GPS was taken out on the way: some app
 
 ### Another map in the story
 
-Want a second route somewhere in the story, say the way to the hut the day before? Drag it into the post's folder with any other name and put it in the text like a photo (type `map`), with a `!` in front:
+Want a map somewhere in the story, say of the way to the hut the day before? Drag its GPX into the post's folder, not into `routes`, and put it in the text like a photo (type `map`), with a `!` in front:
 
 ```markdown title="posts/2025-06-01-my-first-trip/index.md"
 ![The way to the hut](./hut.gpx)
 ```
 
-It's a map right there, with its download link, but only of its own route: the points and the photos are on the map of `route.gpx`. The words in the square brackets are the map's name, and are read out to people who can't see it. Without the `!` it's just a link to download the file.
+It's a map right there, with its download link, but only of its own route: the points and the photos are on the map of your routes. The words in the square brackets are the map's name, and are read out to people who can't see it. Without the `!` it's just a link to download the file.
 
 ## Tags
 
@@ -228,7 +234,7 @@ fun: Type 2         # the fun scale: Type 1, 2 or 3
 rating: 4           # 1 to 5 stars
 distance: 12.5      # km
 ascent: 1070        # m
-movingTime: "6:30"  # hours:minutes
+duration: "6:30"     # hours:minutes
 Parking: By the church   # any word of your own is a row too
 ```
 
@@ -240,7 +246,7 @@ The other four sort every post into a range, like "less than 1500 m":
 |---|---|---|
 | Altitude gain | `ascent` | 1,180 m → **< 1500 m** |
 | Distance | `distance` | 11.2 km → **< 15 km** |
-| Time | `duration` (the whole day), or else `movingTime` | 6 h 30 → **< 10 h** |
+| Time | `duration` | 6 h 30 → **< 10 h** |
 | Gradient | `ascent` divided by `distance` | 1,180 m in 11.2 km = 10.5 % → **< 15 %** |
 
 The ranges aren't fixed: they adapt to your posts. Say you have three posts with an ascent of 800 m, 1,180 m and 2,300 m. Altitude gain then shows:
