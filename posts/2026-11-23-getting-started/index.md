@@ -31,9 +31,9 @@ Everything you'll do most, at a glance. **02 Writing your blog** has the details
 | Write a post | Copy a post's folder in `posts`, rename it (`2026-07-01-my-trip`), change its `index.md` |
 | Add photos | Drop them in the post's folder; `cover - <what's in it>.jpg` is the big one on top |
 | Show a map | Put your `route.gpx` in the post's folder |
-| Make it filterable | Give it `tags:` and `facts:` (country, region, rating, distance, ascent...): the Filter of your Adventures page picks them up |
+| Make it filterable | Give it `tags:` and facts at the top (country, region, rating, distance, ascent...): the Filter of your Adventures page picks them up |
 | Share a filter | Pick it, then copy the address: it opens with the same filter |
-| Add a table or a chart | Write a ` ```table ` block in any page: see **05 Tables** |
+| Add a table or a chart | Write a ` ```view ` block in any page: see **05 Views** |
 
 A post, the whole of it:
 
@@ -43,11 +43,10 @@ title: My trip
 date: 2026-07-01
 published: true
 tags: [hiking]
-facts:
-  country: Switzerland
-  rating: 4
-  distance: 12.5
-  ascent: 900
+country: Switzerland
+rating: 4
+distance: 12.5
+ascent: 900
 ---
 
 What a day.
@@ -86,4 +85,4 @@ Your blog still has Bella's posts, her About page and her photo. They show what 
 - **[02 Writing your blog](../2026-11-22-writing-your-blog/index.md)** - your settings and photo, writing posts, photos and galleries, maps, tags and filters.
 - **[03 Your own web address and other hosts](../2026-11-21-web-address-and-hosting/index.md)** - an address like `bellascowtent.ch`, or your blog on Netlify instead of GitHub.
 - **[04 Advanced topics](../2026-11-20-advanced-topics/index.md)** - wider pages, and your posts' Markdown next to them.
-- **[05 Tables](../2026-11-19-tables/index.md)** - tables your readers can sort and filter, and pages made from your posts: your adventures, your races with graphs, or your own kind.
+- **[05 Views](../2026-11-19-views/index.md)** - tables your readers can sort and filter, and pages made from your posts: your adventures, your races with graphs, or your own kind.

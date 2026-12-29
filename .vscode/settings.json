@@ -1,6 +1,6 @@
 {
   // A post opens with the Front Matter form on the left (title, date,
-  // tags, facts) and its toolbar on top (bold, headings, links, photos)
+  // tags, the facts) and its toolbar on top (bold, headings, links, photos)
   "[markdown]": {
     "editor.wordWrap": "on",
     "editor.quickSuggestions": { "other": "on", "comments": "off", "strings": "off" },

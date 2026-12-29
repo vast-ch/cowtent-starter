@@ -6,7 +6,7 @@ tags:
   - howto
 ---
 
-What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it. Tables have [an article of their own](../2026-11-19-tables/index.md).
+What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it. Views have [an article of their own](../2026-11-19-views/index.md).
 
 ## Wider pages
 

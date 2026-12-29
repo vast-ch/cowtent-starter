@@ -13,37 +13,36 @@ published: true
 tags:
   - alp
   - grass
-# The numbers, shown as a table before the story. Country, region, fun,
-# rating, distance, ascent and time also become the filters of the
-# Adventures page by themselves; click one in the post and it opens that
-# page with it picked. A point with a latitude and longitude is also a dot
-# on the map of route.gpx.
-facts:
-  country: Switzerland
-  region: Bern
-  location: Bernese Oberland
-  grade: "T1 (with a bell)"
-  fun: Type 1
-  rating: 5
-  points:
-    - name: The farm in Zweilütschinen
-      altitude: 652
-      latitude: 46.63198
-      longitude: 7.90094
-    - name: The water trough
-      altitude: 1240
-      latitude: 46.64411
-      longitude: 7.97935
-    - name: The Bussalp
-      altitude: 1790
-      latitude: 46.65099
-      longitude: 7.99203
-  distance: 11.2
-  ascent: 1180
-  movingTime: "6:30"
-  more:
-    Bells: One, large
-    Snacks: All of them
+# Everything below is the post's facts, shown as a table before the story,
+# in this order. Country, region, fun, rating, distance, ascent and time
+# also become the filters of the Adventures page by themselves; click one
+# in the post and it opens that page with it picked. A point with a
+# latitude and longitude is also a dot on the map of route.gpx. Any other
+# word works too: Bells and Snacks are rows of their own.
+country: Switzerland
+region: Bern
+location: Bernese Oberland
+grade: "T1 (with a bell)"
+fun: Type 1
+rating: 5
+points:
+  - name: The farm in Zweilütschinen
+    altitude: 652
+    latitude: 46.63198
+    longitude: 7.90094
+  - name: The water trough
+    altitude: 1240
+    latitude: 46.64411
+    longitude: 7.97935
+  - name: The Bussalp
+    altitude: 1790
+    latitude: 46.65099
+    longitude: 7.99203
+distance: 11.2
+ascent: 1180
+movingTime: "6:30"
+Bells: One, large
+Snacks: All of them
 ---
 
 Every June the whole herd walks up from the valley to the summer alp, and every June I'm the one with the biggest bell. This is how it went this year.

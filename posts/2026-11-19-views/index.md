@@ -1,12 +1,12 @@
 ---
-title: "05 Tables"
+title: "05 Views"
 date: 2026-11-19
 published: true
 tags:
   - howto
 ---
 
-Two kinds of tables: ones you write in a post, row by row, and ones that write themselves from your posts, like your list of adventures or every race you ran. Your readers can sort and filter both.
+Two kinds of tables: ones you write in a post, row by row, and views, which write themselves from your posts, like your list of adventures or every race you ran. Your readers can sort and filter both.
 
 ## Tables you write
 
@@ -28,15 +28,15 @@ Only sorting? Write `<!-- sort -->`. Only the filter? `<!-- filter -->`. A table
 
 Type `table` in a post and pick **Sortable table** from the list: the editor writes the line and a table to fill in. [Bella's alp post](../2025-06-01-up-to-the-alp/index.md) has one, her herd: try the Filter button there.
 
-## Tables of posts
+## Views of your posts
 
-The table above is written by hand, in one post. A table of posts writes itself: every post is a row, and a `table` block on a page shows them. A new post is a new row, with nothing else to change.
+The table above is written by hand, in one post. A view writes itself: every post is a row, and a `view` block on a page shows them, as a table, bar charts or a list of cards. A new post is a new row, with nothing else to change.
 
 You already have one: your Adventures page.
 
 ### Your adventures
 
-`pages/adventures/index.md` is just a title and a `table` block:
+`pages/adventures/index.md` is just a title and a `view` block:
 
 ````markdown title="pages/adventures/index.md"
 ---
@@ -44,19 +44,19 @@ title: Adventures
 width: 5xl
 ---
 
-```table
-template: adventures
-view: all
+```view
+view: adventures
+layout: all
 ```
 ````
 
-`template: adventures` takes every post, and `view: all` shows them as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and `facts:` (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it.
+`view: adventures` takes every post, and `layout: all` shows them as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it.
 
 Your blog's address opens this page because `site.yaml` says `home: adventures`. Put another page's name there to open that one instead.
 
 ### Your races
 
-For races, give each race a post with a `race:` block at its top, next to the title and tags:
+For races, give each race a post tagged `race`, its numbers at the top, under the title and tags, like any post's:
 
 ```markdown title="posts/2025-09-27-my-race/index.md"
 ---
@@ -64,14 +64,12 @@ title: The Alpabzug dash
 date: 2025-09-27
 tags:
   - race
-race:
-  date: 2025-09-27
-  location: Grindelwald
-  distance: 7.5
-  ascent: 120
-  time: "1:12:40"
-  type: Downhill
-  rating: 5
+location: Grindelwald
+distance: 7.5
+ascent: 120
+duration: "1:12:40"
+type: Downhill
+rating: 5
 ---
 
 Every September the herd walks down from the alp...
@@ -87,21 +85,21 @@ width: full
 
 ## Every race
 
-```table
-template: races
-view: all
+```view
+view: races
+layout: all
 ```
 
 ## Year by year
 
-```table
-template: races
-view: years
+```view
+view: races
+layout: years
 ```
 ````
 
-- `view: all` is a table of every race, with a tab for each year, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races.
-- `view: years` draws bar charts: your races, kilometres and metres, a bar a year.
+- `layout: all` is a table of every race, with a tab for each year, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races.
+- `layout: years` draws bar charts: your races, kilometres and metres, a bar a year.
 
 `width: full` gives the page all the room there is, as a table with many columns needs. Add the page to `menu:` in `site.yaml` to have it in the sidebar:
 
@@ -119,11 +117,11 @@ Write only what you know: a race you signed up for has no time yet.
 
 | Key | What it is |
 |---|---|
-| `date` | The day of the race |
+| `date` | The day of the race, the post's date |
 | `location` | Where it is |
 | `distance` | In km |
 | `ascent` | In m |
-| `time` | Your time, `"h:mm:ss"` (with the quotes) |
+| `duration` | Your time, `"h:mm:ss"` (with the quotes) |
 | `type` | Your own words: Trail, Ultra, Sky race... |
 | `rating` | 1 to 5 stars |
 | `price` | `CHF 35`, `EUR 60`... |
@@ -131,7 +129,7 @@ Write only what you know: a race you signed up for has no time yet.
 | `position`, `starters`, `finishers` | Where you came, of how many, and how many finished |
 | `category-position`, `category-starters` | The same in your category |
 
-The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. A typo, like `postion:`, stops the preview and says which post and which key, so no number goes missing unnoticed.
+The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. Every key also shows in the table of facts at the top of the race's post. A wrong value, like `position: third`, stops the preview and says which post and which key. A key of your own, like `weather: Sunny`, is simply one more row of facts.
 
 #### A race you haven't run yet
 
@@ -142,11 +140,11 @@ Write `listed: false` at its top. The race has its page and is in the races tabl
 title: The Bussalp uphill
 date: 2027-07-10
 listed: false
-race:
-  date: 2027-07-10
-  distance: 9
-  ascent: 1050
-  price: CHF 35
+tags:
+  - race
+distance: 9
+ascent: 1050
+price: CHF 35
 ---
 ```
 
@@ -154,11 +152,11 @@ When you've run it, add your time and delete `listed: false`.
 
 ### Picking your own rows
 
-A `table` block can say more than a view. Each line is optional:
+A `view` block can say more than a layout. Each line is optional:
 
 ````markdown
-```table
-template: races
+```view
+view: races
 where: { type: [Uphill, Trail] }   # only these rows
 sort: -date                        # newest first
 columns: [title, date, distance, time]
@@ -170,31 +168,34 @@ Two more change how it's shown:
 - `group: year` makes one row a year, its numbers added up.
 - `as: graph` draws it as bar charts, `as: list` as the cards of your Adventures page, `as: table` as a table.
 
-The `years` view is `group: year` with `as: graph`.
+The `years` layout is `group: year` with `as: graph`.
 
 ### Words
 
 Column names are words of your blog, like every other. Change them in `languages/en.yaml`:
 
 ```yaml title="languages/en.yaml"
-tables:
+views:
   races:
     columns:
       ascent: Altitude gain
 ```
 
-### Your own table
+### Your own view
 
-Hikes, gear, summits: a blog can have its own kind of table in `tables/<name>.yaml`. It says which posts are rows, which columns they have, and its views:
+Hikes, gear, summits: a blog can have its own view in `views/<name>.yaml`. It says which posts are rows, which columns they have, and its layouts:
 
-```yaml title="tables/hikes.yaml"
-from: hike            # every post with a hike: block
+```yaml title="views/hikes.yaml"
+where:
+  tags: hike          # every post tagged hike
 
 columns:
   title:
     type: title
   date:
     type: date
+  tags:
+    type: tags
   hut:
     type: text
     filter: true      # a choice in the Filter
@@ -202,9 +203,9 @@ columns:
     unit: km
     total: sum        # added up at the bottom
 
-views:
+layouts:
   all:
     sort: -date
 ```
 
-A post with `hike: { date: 2025-08-02, hut: Glecksteinhütte, distance: 14 }` is then a row, and `template: hikes` shows it. [The races table of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/tables/races.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#tables-of-posts) has the whole story.
+A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. A column also says how its key looks in the table of facts at the top of a post: its unit and decimals, its name in the language file. [The races view of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/views/races.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#views-of-posts) has the whole story.
