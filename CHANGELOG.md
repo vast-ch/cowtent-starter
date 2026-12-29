@@ -12,8 +12,8 @@
   Deleting one changes nothing: core's is there.
 - 05 Views says where the home's width and words are.
 - Widths are `xs`, `sm`, `md`, `lg`, `xl` and `full` (cowtent-core's
-  Frontile scale), `md` without `width:`, the home too: 04 Advanced
-  topics says so. The races page is `full`.
+  Frontile scale), `md` without `width:`: 04 Advanced topics says
+  so. The races page is `full`.
 
 ## v0.10.0 - 2026-12-29
 

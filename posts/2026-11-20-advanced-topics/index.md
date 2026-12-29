@@ -19,7 +19,7 @@ width: full
 ---
 ```
 
-`full` takes all the room there is. The rest go from narrow to wide: `xs`, `sm`, `md`, `lg` and `xl`, the sizes the buttons and menus of cowtent come in. Without the line a page is `md`, like your home page.
+`full` takes all the room there is. The rest go from narrow to wide: `xs`, `sm`, `md`, `lg` and `xl`, the sizes the buttons and menus of cowtent come in. Without the line a page is `md`.
 
 ## Show the source
 
