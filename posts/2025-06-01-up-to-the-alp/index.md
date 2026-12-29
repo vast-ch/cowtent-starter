@@ -17,8 +17,9 @@ tags:
 # in this order. Country, region, fun, rating, distance, ascent and time
 # also become the filters of the Adventures page by themselves; click one
 # in the post and it opens that page with it picked. A point with a
-# latitude and longitude is also a dot on the map of route.gpx. Any other
-# word works too: Bells and Snacks are rows of their own.
+# latitude and longitude is also a dot on the map of route.gpx; references
+# are links to read more. Any other word works too: Bells and Snacks are
+# rows of their own.
 country: Switzerland
 region: Bern
 location: Bernese Oberland
@@ -41,6 +42,8 @@ points:
 distance: 11.2
 ascent: 1180
 movingTime: "6:30"
+references:
+  MeteoSwiss: https://www.meteoswiss.admin.ch
 Bells: One, large
 Snacks: All of them
 ---
