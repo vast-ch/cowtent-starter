@@ -8,18 +8,18 @@ tags:
 
 What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it. Views have [an article of their own](../2026-11-19-views/index.md).
 
-## Narrower pages
+## Wider pages
 
-A post or page takes all the room there is beside the sidebar, as a page of wide tables wants. For text you'd rather read in lines that aren't too long, write `width:` at its top, and it gets narrower in every theme:
+A post or page is as wide as a line that's easy to read. A page of wide tables wants more room: write `width:` at its top, and it gets wider in every theme, the sidebar staying where it is.
 
-```markdown title="posts/2025-09-27-my-race/index.md"
+```markdown title="pages/my-races/index.md"
 ---
-title: The Alpabzug dash
-width: 3xl
+title: My races
+width: full
 ---
 ```
 
-`3xl` is a line that's easy to read. `4xl`, `5xl`, `6xl` and `7xl` are each a bit wider than the one before (they're the sizes of Tailwind CSS, the styling cowtent is made with); `full`, all the room, is what a page has without the line. Your home page, `pages/index/index.md`, is `5xl`, as wide as its cards want.
+`full` takes all the room there is. The rest go from narrow to wide: `xs`, `sm`, `md`, `lg` and `xl`, the sizes the buttons and menus of cowtent come in. Without the line a page is `md`; your home page, `pages/index/index.md`, is `lg`, as wide as its cards want.
 
 ## Show the source
 

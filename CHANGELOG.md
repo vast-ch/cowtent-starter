@@ -7,9 +7,9 @@
   home, its width) and `pages/races/index.md`, the same as core's.
   Deleting one changes nothing: core's is there.
 - 05 Views says where the home's width and words are.
-- A page or post without `width:` takes all the room there is: the races
-  page has no `width: full`, and 04 Advanced topics is about narrower
-  pages (`width: 3xl`, a line easy to read).
+- Widths are `xs`, `sm`, `md`, `lg`, `xl` and `full` (cowtent-core's
+  Frontile scale), `md` without `width:`: 04 Advanced topics says so, the
+  home is `lg`, the races page `full`.
 
 ## v0.10.0 - 2026-12-29
 
