@@ -1,6 +1,6 @@
 ---
 # A sample post: everything a post can have. The folder name is the address
-# of the post (/2025-06-01-up-to-the-alp), the date at its start is only for
+# of the post (/adventure/2025-06-01-up-to-the-alp), the date at its start is only for
 # keeping the folders in order. The big photo on top of the post and next to
 # it on the Adventures page is the one named "cover - <what's in it>.jpg" in this
 # folder, the photos at the end are the gallery folder, and the map above

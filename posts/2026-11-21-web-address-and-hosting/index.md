@@ -42,13 +42,13 @@ Two or three minutes later your blog is online at an address like `https://wonde
 2. Open **Workers & Pages**, click **Create**, choose **Pages** and **Connect to Git**. Connect GitHub and pick your blog.
 3. Set **Framework preset** to **None**, **Build command** to `pnpm build` and **Build output directory** to `dist`. Click **Save and Deploy**.
 
-A few minutes later your blog is online at `https://<project name>.pages.dev`. Cloudflare doesn't tell the blog its own address, so add it to `site.yaml`, for its RSS feed and the links people share:
+A few minutes later your blog is online at `https://<project name>.pages.dev`. Cloudflare doesn't tell the blog its own address, so add it to `site/index.yaml`, for its RSS feed and the links people share:
 
-```yaml title="site.yaml"
+```yaml title="site/index.yaml"
 url: https://my-blog.pages.dev
 ```
 
-**Your own address on Cloudflare:** open your project, then **Custom domains** → **Set up a custom domain**, and follow the steps. Then change `url:` in `site.yaml` to the new address.
+**Your own address on Cloudflare:** open your project, then **Custom domains** → **Set up a custom domain**, and follow the steps. Then change `url:` in `site/index.yaml` to the new address.
 
 ## On Vercel
 
@@ -70,7 +70,7 @@ Your blog is online at `https://<project name>.vercel.app`, and knows its addres
 3. Type `corepack enable && pnpm install && pnpm build` as **Build Command** and `dist` as **Publish Directory**. Click **Deploy Static Site**.
 4. For the maps: open **Headers** on the left and add a header with the path `/assets/*`, the name `Access-Control-Allow-Origin` and the value `*`. Without it, other map sites can't open your route's file.
 
-Your blog is online at `https://<name>.onrender.com`, and knows its address by itself. **Your own address on Render:** open **Settings** → **Custom Domains** → **Add Custom Domain**, then write the new address as `url:` in `site.yaml`.
+Your blog is online at `https://<name>.onrender.com`, and knows its address by itself. **Your own address on Render:** open **Settings** → **Custom Domains** → **Add Custom Domain**, then write the new address as `url:` in `site/index.yaml`.
 
 ## Other hosts
 

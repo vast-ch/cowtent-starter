@@ -19,13 +19,13 @@ width: full
 ---
 ```
 
-`full` takes all the room there is. In between are `4xl`, `5xl`, `6xl` and `7xl`, each a bit wider than the one before (they're the sizes of Tailwind CSS, the styling cowtent is made with). Without the line, a page stays as it is.
+`full` takes all the room there is. The rest go from narrow to wide: `xs`, `sm`, `md`, `lg` and `xl`, the sizes the buttons and menus of cowtent come in. Without the line a page is `md`.
 
 ## Show the source
 
-Curious how a post is written? With one line in `site.yaml`, every post gets a **Show the source** button under its tags. It opens the post's Markdown, exactly as you wrote it, next to the post it makes, and the two scroll together: scroll the Markdown and the post follows, and the other way round. Handy for readers who want to start a blog of their own, and for you, to see which line makes what.
+Curious how a post is written? With one line in `site/index.yaml`, every post gets a **Show the source** button under its tags. It opens the post's Markdown, exactly as you wrote it, next to the post it makes, and the two scroll together: scroll the Markdown and the post follows, and the other way round. Handy for readers who want to start a blog of their own, and for you, to see which line makes what.
 
-```yaml title="site.yaml"
+```yaml title="site/index.yaml"
 show-source: true
 ```
 

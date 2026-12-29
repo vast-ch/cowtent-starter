@@ -22,19 +22,6 @@ owner: Bella
 # otherwise it's the one GitHub Pages gives the site.
 # url: https://bellascowtent.ch
 
-# The page your name links to: pages/about/index.md
-about: about
-
-# Links under "Explore" in the sidebar, each to a page in pages/;
-# page: index is your blog's home, every post as a list with a filter
-menu:
-  - label: Adventures
-    page: index
-  - label: About me
-    page: about
-  - label: My races
-    page: races
-
 # The language of the words around the posts ("Explore", "The facts",
 # dates...): en or de. Their texts, and the names of your tags, are in
 # languages/en.yaml (or languages/de.yaml).

@@ -11,44 +11,51 @@ Everything on your blog is a file you change in your blog's editor ([01 Getting 
 ## What's in your blog
 
 ```
-site.yaml                    title, colours, menu, language, theme
+site/index.yaml              title, colours, language, theme
+site/menu.yaml               the links under "Explore"
+site/data.yaml               optional, fields of your own (05 Views)
+site/cover - ….jpg           your photo in the sidebar: "cover - Me.jpg"
+site/favicon.svg             optional, the icon in the browser tab
 languages/en.yaml            tag names, and any word of the blog to reword
-cover.jpg                    your photo in the sidebar
 posts/<name>/index.md        a post, its photos next to it
 posts/<name>/cover - ….jpg   the photo on top: "cover - The view.jpg"
 posts/<name>/gallery/        the photos at the end: "01 - The view.jpg"
 posts/<name>/route.gpx       the route on a map above them
-pages/<name>/index.md        a page, like About me or Adventures
+pages/<name>/index.md        a page, like About me or Races
+views/<name>.yaml            the posts a page's tables and lists show
 ```
+
+A file called `index` is the way in to whatever it's in: `site/index.yaml` is your site's settings, `posts/<name>/index.md` the text of a post, its photos next to it, `pages/<name>/index.md` a page. And the page `pages/index/index.md` is the way in to your whole blog: the home, which your blog's address opens.
 
 ## Your blog's settings
 
-The file **`site.yaml`** holds the settings of the whole blog. Each line is a name, a colon and a value, like `title: My trips`, and the file explains every line above it:
+The file **`site/index.yaml`** holds the settings of the whole blog. Each line is a name, a colon and a value, like `title: My trips`, and the file explains every line above it:
 
 - `title` - the name of your blog
 - `short-title` - optional, a shorter name shown under the icon when someone adds your blog to their phone's home screen
 - `description` - one line about your blog, shown under its name
 - `owner` - your name, shown as "by …"
-- `menu` - the links under "Explore" in the sidebar, each to a page in `pages`
 - `colours` - optional, your own colours instead of the theme's, written like `"#b45309"`; the first is the colour of links and buttons. [htmlcolorcodes.com](https://htmlcolorcodes.com) helps you pick them.
 - `email` - optional. With it, every post ends with a "Send me a comment" button.
 - `language` - `en` for English or `de` for German: the language of everything around your posts, like "Explore", "The facts" and the dates
 - `theme` - the look of your blog: `alps` (the one you're looking at), `basecamp` or `night`
 - `theme-switcher` - with `true`, visitors can pick a theme themselves at the end of the sidebar. Try it on this blog!
 
+The links under "Explore" in the sidebar are **`site/menu.yaml`**, each a `label:` and the page in `pages` it opens, like `page: about`. An entry with `items:` instead of a page is a heading over links of its own, and no link itself. [05 Views](../2026-11-19-views/index.md) has an example.
+
+Every settings file works that way: `site/menu.yaml` is what `menu:` would be in `site/index.yaml`, so you can write the menu there too, if you'd rather have everything in one file. And the other way round: a part of a long file can move into a file of its own, named after its key, in a folder named after the file, like `languages/en/tags.yaml` for the `tags:` of `languages/en.yaml`.
+
 The pictures and the About page are files too:
 
-- **`cover.jpg`** - your photo, shown next to the blog's name. To change it, name your own photo `cover.jpg` and drag it from your computer onto the file list on the left of the editor: it replaces Bella's. A square photo works best.
-- **`favicon.svg`** - optional, the little icon in the browser tab.
+- **`site/cover - ….jpg`** - your photo, shown next to the blog's name. To change it, drag your own photo from your computer into the `site` folder in the file list on the left of the editor, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's. Without one, the sidebar has no photo. A square photo works best.
+- **`site/favicon.svg`** - optional, the little icon in the browser tab.
 - **`pages/about/index.md`** - your About me page. Change the text, then drag your own photo into the same folder, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's.
 
 **Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to call the Region column and fact "Canton", add:
 
 ```yaml title="languages/en.yaml"
-views:
-  index:
-    columns:
-      region: Canton
+data:
+  region: Canton
 ```
 
 The file says where to find the list of every word you can change.
@@ -58,7 +65,7 @@ The file says where to find the list of every word you can change.
 Every post is its own folder inside the `posts` folder. In it is a file called `index.md` with the text, and the photos sit right next to it.
 
 1. On the far left of the editor, click **FM** (Front Matter): it shows your posts and pages as cards.
-2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the post's address on the web.
+2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the end of the post's address on the web: `/adventure/2025-06-01-my-first-trip`.
 3. Write the post. The part between the two `---` lines at the top describes the post: its title, date, tags and so on. You don't need to write it yourself: the form on the left fills it in, and says what each part is for. Everything below the second `---` is the story:
 
 ```markdown title="posts/2025-06-01-my-first-trip/index.md"
@@ -90,7 +97,7 @@ The big photo at the top of a post, also shown next to it on the Adventures page
 posts/2025-06-01-my-first-trip/cover - The fjord from the top.jpg
 ```
 
-Drag the photo from your computer onto the post's folder in the file list on the left (the files icon, two sheets of paper, at the far left). To change a name, right-click the file and pick **Rename**. The words after `cover - ` are read out to people who can't see the photo. Photos straight from your phone are fine: when the editor saves them to GitHub, it makes them smaller first (AVIF, still sharp on a big screen, keeping only where and when they were taken) and changes their names in the story to match. On your own computer, `pnpm optimise` does the same; in the editor, the **Smaller photos and routes** button at the bottom does it for every photo and route already there. The About page gets its photo the same way, in `pages/about`.
+Drag the photo from your computer onto the post's folder in the file list on the left (the files icon, two sheets of paper, at the far left). To change a name, right-click the file and pick **Rename**. The words after `cover - ` are read out to people who can't see the photo. Photos straight from your phone are fine: when the editor saves them to GitHub, it makes them smaller first (AVIF, still sharp on a big screen, keeping only where and when they were taken) and changes their names in the story to match. On your own computer, `pnpm optimise` does the same, and sends the originals to the Trash, so you can put one back. An iPhone's HEIC photo it reads only on a Mac: anywhere else, send it from the phone as JPEG; in the editor, the **Smaller photos and routes** button at the bottom does it for every photo and route already there. The About page gets its photo the same way, in `pages/about`.
 
 ### Photos in the story
 

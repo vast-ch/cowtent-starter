@@ -1,5 +1,33 @@
 # Changelog
 
+## v0.11.0 - 2026-12-29
+
+With cowtent-core v0.25.0:
+
+- **Bella's settings in `site/`:** `site/index.yaml`, the menu in
+  `site/menu.yaml`, the sidebar photo `site/cover - Bella looking
+  straight into the camera.jpg` (the alt text in its name, like a
+  post's cover) and the icon `site/favicon.svg`.
+- **Copies of cowtent-core's views and pages,** to look at and change:
+  the views `adventures`, `adventure`, `races-all`, `races-statistics`
+  and `race`, and the pages `index` (the home), `adventure`,
+  `races-all`, `races-statistics` and `race`. Deleting one changes
+  nothing: core's is there.
+- **Addresses:** an adventure's page is `/adventure/<post>`, a race's
+  `/race/<post>`.
+- **Bella's menu** has "My races" as a heading over "Year by year" and
+  "Stats". Her name is plain text.
+- **02 Writing your blog:** the `site/` files, the menu, a part of a
+  settings file in a file of its own (`site/menu.yaml` is `menu:` of
+  `site/index.yaml`), and a file called `index` as the way in to its
+  folder, `pages/index/index.md` to the whole blog. `pnpm optimise`
+  sends the originals to the Trash and reads an iPhone's HEIC on a Mac.
+- **05 Views:** pages showing views and `link:`, the fields a view
+  shows (`columns:`) and filters by (`filter:`), a field of your own in
+  `site/data.yaml`, the words under `data:`, the menu's headings.
+- **04 Advanced topics:** widths are `xs`, `sm`, `md`, `lg`, `xl` and
+  `full`, `md` without `width:`. The races pages are `full`.
+
 ## v0.10.0 - 2026-12-29
 
 - With cowtent-core v0.24.0, the home is the view called `index`: no

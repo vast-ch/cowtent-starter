@@ -1,4 +1,4 @@
-# The words of the blog in English, used with "language: en" in site.yaml.
+# The words of the blog in English, used with "language: en" in site/index.yaml.
 
 # The names of your tags. A tag without a name here shows as its words:
 # "trail-running" is "Trail Running".
@@ -11,7 +11,5 @@ tags:
 # https://github.com/vast-ch/cowtent-core/blob/main/languages/en.yaml
 # Copy the lines you want to change, keeping the headings above them:
 #
-# views:
-#   index:
-#     columns:
-#       region: Canton
+# data:
+#   region: Canton
