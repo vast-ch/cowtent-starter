@@ -6,11 +6,16 @@
   is `site/index.yaml`, the sidebar photo `site/cover - Bella looking
   straight into the camera.jpg` (alt text in its name, like a post's
   cover), the icon `site/favicon.svg`. 02 Writing your blog says so.
-- Copies of cowtent-core's views and pages, to look at and change:
-  `views/index.yaml`, `views/races.yaml`, `pages/index/index.md` (the
-  home, its width) and `pages/races/index.md`, the same as core's.
-  Deleting one changes nothing: core's is there.
-- 05 Views says where the home's width and words are.
+- Copies of cowtent-core's views and pages, to look at and change: the
+  views `adventures`, `adventure`, `races`, `race-statistics` and
+  `race`, and the pages `index` (the home), `adventure`, `races`,
+  `race-statistics` and `race`, the same as core's. Deleting one
+  changes nothing: core's is there.
+- A post's page is `/adventure/<post>`, a race's `/race/<post>`.
+- Bella's menu has "My races" as a heading over "Year by year" and
+  "Stats". The owner's name is no link: no `about:`.
+- 05 Views: pages and `link:`, views without layouts, the menu's
+  headings, the words under `columns:`.
 - Widths are `xs`, `sm`, `md`, `lg`, `xl` and `full` (cowtent-core's
   Frontile scale), `md` without `width:`: 04 Advanced topics says
   so. The races page is `full`.

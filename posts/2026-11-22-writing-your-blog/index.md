@@ -31,7 +31,7 @@ The file **`site/index.yaml`** holds the settings of the whole blog. Each line i
 - `short-title` - optional, a shorter name shown under the icon when someone adds your blog to their phone's home screen
 - `description` - one line about your blog, shown under its name
 - `owner` - your name, shown as "by …"
-- `menu` - the links under "Explore" in the sidebar, each to a page in `pages`
+- `menu` - the links under "Explore" in the sidebar, each to a page in `pages`; an entry with `items:` is a heading over links of its own
 - `colours` - optional, your own colours instead of the theme's, written like `"#b45309"`; the first is the colour of links and buttons. [htmlcolorcodes.com](https://htmlcolorcodes.com) helps you pick them.
 - `email` - optional. With it, every post ends with a "Send me a comment" button.
 - `language` - `en` for English or `de` for German: the language of everything around your posts, like "Explore", "The facts" and the dates
