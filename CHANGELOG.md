@@ -1,9 +1,14 @@
 # Changelog
 
-## Unreleased
+## v0.13.0 - 2026-12-29
 
-With cowtent-core's next release:
+With cowtent-core v0.27.0:
 
+- **A post's cover is in its `gallery/` folder,** `gallery/cover - …`,
+  shown in the gallery where it was taken: Bella's alp post, 02 Writing
+  your blog and 01 Getting started say so. The views `adventure`, `race`
+  and `adventures` with `cover:` and `gallery:`, the same as
+  cowtent-core's.
 - **A post's routes are in its `routes/` folder:** Bella's alp post's is
   `routes/route.gpx`. 02 Writing your blog says so, with several routes
   named like the photos (`routes/01 - Up to the hut.gpx`), their names

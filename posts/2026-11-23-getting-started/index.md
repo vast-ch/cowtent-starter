@@ -29,7 +29,7 @@ Everything you'll do most, at a glance. **02 Writing your blog** has the details
 | To | Do this |
 |---|---|
 | Write a post | Copy a post's folder in `posts`, rename it (`2026-07-01-my-trip`), change its `index.md` |
-| Add photos | Drop them in the post's folder; `cover - <what's in it>.jpg` is the big one on top |
+| Add photos | Drop them in the post's `gallery` folder; `cover - <what's in it>.jpg` is the big one on top |
 | Show a map | Put your `route.gpx` in a `routes` folder in the post's folder |
 | Make it filterable | Give it `tags:` and facts at the top (country, region, rating, distance, ascent...): the Filter of your Adventures page picks them up |
 | Share a filter | Pick it, then copy the address: it opens with the same filter |

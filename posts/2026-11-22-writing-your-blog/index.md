@@ -18,8 +18,8 @@ site/cover - ….jpg           your photo in the sidebar: "cover - Me.jpg"
 site/favicon.svg             optional, the icon in the browser tab
 languages/en.yaml            tag names, and any word of the blog to reword
 posts/<name>/index.md        a post, its photos next to it
-posts/<name>/cover - ….jpg   the photo on top: "cover - The view.jpg"
-posts/<name>/gallery/        the photos at the end: "01 - The view.jpg"
+posts/<name>/gallery/        the photos at the end: "01 - The view.jpg",
+                             the photo on top too: "cover - The view.jpg"
 posts/<name>/routes/         the routes on a map above them
 pages/<name>/index.md        a page, like About me or Races
 views/<name>.yaml            the posts a page's tables and lists show
@@ -91,13 +91,15 @@ The preview of your blog in the other tab shows your post every time you save. A
 
 ### The photo on top
 
-The big photo at the top of a post, also shown next to it on the Adventures page and first in its photo gallery, is the photo in the post's folder named `cover - ` and what's in it:
+The big photo at the top of a post, also shown on its card on the Adventures page, is the photo in the post's `gallery` folder (see below) named `cover - ` and what's in it:
 
 ```
-posts/2025-06-01-my-first-trip/cover - The fjord from the top.jpg
+posts/2025-06-01-my-first-trip/gallery/cover - The fjord from the top.jpg
 ```
 
-Drag the photo from your computer onto the post's folder in the file list on the left (the files icon, two sheets of paper, at the far left). To change a name, right-click the file and pick **Rename**. The words after `cover - ` are read out to people who can't see the photo. Photos straight from your phone are fine: when the editor saves them to GitHub, it makes them smaller first (AVIF, still sharp on a big screen, keeping only where and when they were taken) and changes their names in the story to match. On your own computer, `pnpm optimise` does the same, and sends the originals to the Trash, so you can put one back. An iPhone's HEIC photo it reads only on a Mac: anywhere else, send it from the phone as JPEG; in the editor, the **Smaller photos and routes** button at the bottom does it for every photo and route already there. The About page gets its photo the same way, in `pages/about`.
+It's in the photo gallery too, where it was taken among the others.
+
+Drag the photo from your computer onto the post's `gallery` folder in the file list on the left (the files icon, two sheets of paper, at the far left). To change a name, right-click the file and pick **Rename**. The words after `cover - ` are read out to people who can't see the photo. Photos straight from your phone are fine: when the editor saves them to GitHub, it makes them smaller first (AVIF, still sharp on a big screen, keeping only where and when they were taken) and changes their names in the story to match. On your own computer, `pnpm optimise` does the same, and sends the originals to the Trash, so you can put one back. An iPhone's HEIC photo it reads only on a Mac: anywhere else, send it from the phone as JPEG; in the editor, the **Smaller photos and routes** button at the bottom does it for every photo and route already there. The About page's photo is named the same way, but sits next to its text, in `pages/about`.
 
 ### Photos in the story
 
@@ -109,11 +111,11 @@ Drag a photo into the post's folder and put it in the story with a `!` (type `ph
 
 ### The photo gallery
 
-The photos at the end of a post, in a grid that opens full screen when clicked, are its cover and then the photos of a folder called `gallery` inside the post's folder. There's nothing to write for them:
+The photos at the end of a post, in a grid that opens full screen when clicked, are the photos of a folder called `gallery` inside the post's folder, the photo on top among them. There's nothing to write for them:
 
 1. On your computer, make a folder called `gallery` and put the photos in it.
 2. Name each photo after what's in it, like `The view from the top.jpg`. The name is shown under the photo, and read out to people who can't see it.
-3. To put them in order, start the names with a number and ` - `: `01 - The view from the top.jpg`, `02 - Lunch by the lake.jpg`. Photos without a number come last.
+3. To put them in order, start the names with a number and ` - `: `01 - The view from the top.jpg`, `02 - Lunch by the lake.jpg`. Photos without a number, like the photo on top, go where they were taken among the others (phones and cameras save when), else last.
 4. Drag the whole `gallery` folder from your computer onto your post's folder in the editor's file list.
 
 A photo's name can't have a `?` or `#` in it.

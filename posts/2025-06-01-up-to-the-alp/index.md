@@ -1,10 +1,10 @@
 ---
 # A sample post: everything a post can have. The folder name is the address
 # of the post (/adventure/2025-06-01-up-to-the-alp), the date at its start is only for
-# keeping the folders in order. The big photo on top of the post and next to
-# it on the Adventures page is the one named "cover - <what's in it>.jpg" in this
-# folder, the photos at the end are the gallery folder, and the map above
-# them is routes/route.gpx.
+# keeping the folders in order. The photos at the end are the gallery folder;
+# the big photo on top of the post and on its card on the Adventures page is
+# the one in it named "cover - <what's in it>.jpg". The map above them is
+# routes/route.gpx.
 title: "Example: Up to the alp for the summer"
 date: 2025-06-01
 published: true
