@@ -66,8 +66,6 @@ Then the page `pages/races/index.md` shows them all. Your blog has it, a copy of
 ````markdown title="pages/races/index.md"
 ---
 title: Races
-# The tables want the whole width
-width: full
 ---
 
 ## Races by year
@@ -88,7 +86,7 @@ layout: years
 - `layout: all` is a table of every race, with a tab for each year, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races.
 - `layout: years` draws bar charts: your races, kilometres and metres, a bar a year.
 
-`width: full` gives the page all the room there is, as a table with many columns needs. Add the page to `menu:` in `site.yaml` to have it in the sidebar:
+A page has all the room there is, as a table with many columns needs. Add the page to `menu:` in `site.yaml` to have it in the sidebar:
 
 ```yaml title="site.yaml"
 menu:
