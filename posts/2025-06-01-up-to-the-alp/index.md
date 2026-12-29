@@ -4,7 +4,7 @@
 # keeping the folders in order. The big photo on top of the post and next to
 # it on the Adventures page is the one named "cover - <what's in it>.jpg" in this
 # folder, the photos at the end are the gallery folder, and the map above
-# them is route.gpx.
+# them is routes/route.gpx.
 title: "Example: Up to the alp for the summer"
 date: 2025-06-01
 published: true
@@ -17,7 +17,7 @@ tags:
 # in this order. Country, region, fun, rating, distance, ascent and time
 # also become the filters of the Adventures page by themselves; click one
 # in the post and it opens that page with it picked. A point with a
-# latitude and longitude is also a dot on the map of route.gpx; references
+# latitude and longitude is also a dot on the map of its route; references
 # are links to read more. Any other word works too: Bells and Snacks are
 # rows of their own.
 country: Switzerland

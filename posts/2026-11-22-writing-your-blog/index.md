@@ -20,7 +20,7 @@ languages/en.yaml            tag names, and any word of the blog to reword
 posts/<name>/index.md        a post, its photos next to it
 posts/<name>/cover - ….jpg   the photo on top: "cover - The view.jpg"
 posts/<name>/gallery/        the photos at the end: "01 - The view.jpg"
-posts/<name>/route.gpx       the route on a map above them
+posts/<name>/routes/         the routes on a map above them
 pages/<name>/index.md        a page, like About me or Races
 views/<name>.yaml            the posts a page's tables and lists show
 ```
@@ -161,12 +161,16 @@ A bold first line works as the heading of the point, and the next line, starting
 
 ## Maps
 
-Recorded your route with a watch or an app like Strava or Komoot? Most of them can save it as a **GPX file**. Name it `route.gpx` and drag it into the post's folder, the same way as the photos. A watch's file of several MB is fine too: saving it makes it about 100 KB, keeping its shape, altitudes and times. There's nothing to write: your route appears on the map (OpenStreetMap, anywhere in the world) after the story, above the photo gallery. A trip of several days can have a route a day, numbered like the photos: `01 - route.gpx`, `02 - route.gpx`, and so on. Each gets its own colour on the map and on the altitude profile, and a click on a day's stretch of the profile zooms in on it. The button at its top right opens it big, the **3D** button under its zoom tilts it over the mountains, and the facts at the top get a link to download each file. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
+Recorded your route with a watch or an app like Strava or Komoot? Most of them can save it as a **GPX file**. Make a folder `routes` in the post's folder and drag the file into it, named `route.gpx`. A watch's file of several MB is fine too: saving it makes it about 100 KB, keeping its shape, altitudes and times. There's nothing to write: your route appears on the map (OpenStreetMap, anywhere in the world) after the story, above the photo gallery, with a link under it to download the file.
 
 ```
 posts/2025-06-01-my-first-trip/index.md
-posts/2025-06-01-my-first-trip/route.gpx
+posts/2025-06-01-my-first-trip/routes/route.gpx
 ```
+
+A trip of several days can have a route a day, numbered and named like the photos: `routes/01 - Up to the hut.gpx`, `routes/02 - Over the pass.gpx`. Each gets its own colour on the map and on the altitude profile, and its name under the map; a click on a day's stretch of the profile zooms in on it.
+
+The button at the map's top right opens it big, and the **3D** button under its zoom tilts it over the mountains. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
 
 Bella's post has one, have a look at [Example: Up to the alp for the summer](../2025-06-01-up-to-the-alp/index.md).
 
@@ -192,13 +196,13 @@ Your photos don't show up on the map? The GPS was taken out on the way: some app
 
 ### Another map in the story
 
-Want a second route somewhere in the story, say the way to the hut the day before? Drag it into the post's folder with any other name and put it in the text like a photo (type `map`), with a `!` in front:
+Want a map somewhere in the story, say of the way to the hut the day before? Drag its GPX into the post's folder, not into `routes`, and put it in the text like a photo (type `map`), with a `!` in front:
 
 ```markdown title="posts/2025-06-01-my-first-trip/index.md"
 ![The way to the hut](./hut.gpx)
 ```
 
-It's a map right there, with its download link, but only of its own route: the points and the photos are on the map of `route.gpx`. The words in the square brackets are the map's name, and are read out to people who can't see it. Without the `!` it's just a link to download the file.
+It's a map right there, with its download link, but only of its own route: the points and the photos are on the map of your routes. The words in the square brackets are the map's name, and are read out to people who can't see it. Without the `!` it's just a link to download the file.
 
 ## Tags
 

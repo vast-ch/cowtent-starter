@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+With cowtent-core's next release:
+
+- **A post's routes are in its `routes/` folder:** Bella's alp post's is
+  `routes/route.gpx`. 02 Writing your blog says so, with several routes
+  named like the photos (`routes/01 - Up to the hut.gpx`), their names
+  under the map with the links to download them.
+- The views `adventure` and `race` with `map:`, the same as
+  cowtent-core's. 05 Views without a race's own `race.gpx`.
+
 ## v0.12.0 - 2026-12-29
 
 With cowtent-core v0.26.0:

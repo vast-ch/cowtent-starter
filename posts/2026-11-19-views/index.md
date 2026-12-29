@@ -138,7 +138,7 @@ The table works out the rest by itself: the gradient, the pace, the top percent 
 
 #### Each race's own page
 
-A race's name in the table opens its race page, `pages/race/index.md`, like `/race/2025-09-27-my-race`: the whole post, with the race's numbers on top (the view `race`), like your position, the top percent you were in and the winner's time. Have the official course as a GPX file too? Drag it into the race's folder named `race.gpx`, next to your own `route.gpx`: the race page shows the course, the adventure page your own track.
+A race's name in the table opens its race page, `pages/race/index.md`, like `/race/2025-09-27-my-race`: the whole post, with the race's numbers on top (the view `race`), like your position, the top percent you were in and the winner's time.
 
 #### A race you haven't run yet
 
