@@ -12,6 +12,6 @@ tags:
 # Copy the lines you want to change, keeping the headings above them:
 #
 # views:
-#   adventures:
+#   index:
 #     columns:
 #       region: Canton

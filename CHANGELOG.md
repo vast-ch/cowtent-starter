@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.10.0 - 2026-12-29
+
+- With cowtent-core v0.24.0, the home is the view called `index`: no
+  `pages/adventures` and no `home:` in site.yaml, the menu links it with
+  `page: index`. 05 Views says how to change it.
+- A race's name in the races tables opens its page among the races,
+  `/races/<post>`, with its race numbers, and a `race.gpx` next to the
+  post is the course there. 05 Views says so.
+
 ## v0.9.0 - 2026-12-29
 
 - With cowtent-core v0.23.0, a post's front matter is flat: its facts
