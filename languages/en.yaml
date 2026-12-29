@@ -11,7 +11,5 @@ tags:
 # https://github.com/vast-ch/cowtent-core/blob/main/languages/en.yaml
 # Copy the lines you want to change, keeping the headings above them:
 #
-# views:
-#   index:
-#     columns:
-#       region: Canton
+# data:
+#   region: Canton

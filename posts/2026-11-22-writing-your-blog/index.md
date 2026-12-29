@@ -11,7 +11,9 @@ Everything on your blog is a file you change in your blog's editor ([01 Getting 
 ## What's in your blog
 
 ```
-site/index.yaml              title, colours, menu, language, theme
+site/index.yaml              title, colours, language, theme
+site/menu.yaml               the links under "Explore"
+site/data.yaml               optional, fields of your own (05 Views)
 site/cover - ….jpg           your photo in the sidebar: "cover - Me.jpg"
 site/favicon.svg             optional, the icon in the browser tab
 languages/en.yaml            tag names, and any word of the blog to reword
@@ -33,12 +35,15 @@ The file **`site/index.yaml`** holds the settings of the whole blog. Each line i
 - `short-title` - optional, a shorter name shown under the icon when someone adds your blog to their phone's home screen
 - `description` - one line about your blog, shown under its name
 - `owner` - your name, shown as "by …"
-- `menu` - the links under "Explore" in the sidebar, each to a page in `pages`; an entry with `items:` is a heading over links of its own
 - `colours` - optional, your own colours instead of the theme's, written like `"#b45309"`; the first is the colour of links and buttons. [htmlcolorcodes.com](https://htmlcolorcodes.com) helps you pick them.
 - `email` - optional. With it, every post ends with a "Send me a comment" button.
 - `language` - `en` for English or `de` for German: the language of everything around your posts, like "Explore", "The facts" and the dates
 - `theme` - the look of your blog: `alps` (the one you're looking at), `basecamp` or `night`
 - `theme-switcher` - with `true`, visitors can pick a theme themselves at the end of the sidebar. Try it on this blog!
+
+The links under "Explore" in the sidebar are **`site/menu.yaml`**, each a `label:` and the page in `pages` it opens, like `page: about`. An entry with `items:` instead of a page is a heading over links of its own, and no link itself. [05 Views](../2026-11-19-views/index.md) has an example.
+
+Any other file in `site` works the same way: `site/menu.yaml` is what `menu:` would be in `site/index.yaml`, so you can write the menu there too, if you'd rather have everything in one file.
 
 The pictures and the About page are files too:
 

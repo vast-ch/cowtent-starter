@@ -36,7 +36,7 @@ You already have one: your home page, Adventures.
 
 ### Your adventures
 
-Your blog's address opens the page `pages/index/index.md`, which shows the view called `adventures`: every post as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it. In `site/index.yaml`'s `menu:`, `page: index` links to it.
+Your blog's address opens the page `pages/index/index.md`, which shows the view called `adventures`: every post as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it. In `site/menu.yaml`, `page: index` links to it.
 
 ````markdown title="pages/index/index.md"
 ```view
@@ -100,16 +100,15 @@ view: races-statistics
 - The view `races-all` is a table of every race, newest first, with a tab for each year, the newest first, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races. `link: race` makes each race's name open its page.
 - The view `races-statistics` draws bar charts: your races, kilometres and metres, a bar a year.
 
-`width: full` gives a page all the room there is, as a table with many columns or a row of graphs needs. Add the pages to `menu:` in `site/index.yaml` to have them in the sidebar. An entry with `items:` instead of `page:` is a heading over the links under it, and no link itself:
+`width: full` gives a page all the room there is, as a table with many columns or a row of graphs needs. Add the pages to `site/menu.yaml` to have them in the sidebar. An entry with `items:` instead of `page:` is a heading over the links under it, and no link itself:
 
-```yaml title="site/index.yaml"
-menu:
-  - label: My races
-    items:
-      - label: Year by year
-        page: races-all
-      - label: Stats
-        page: races-statistics
+```yaml title="site/menu.yaml"
+- label: My races
+  items:
+    - label: Year by year
+      page: races-all
+    - label: Stats
+      page: races-statistics
 ```
 
 [Bella's races](../../pages/races-all/index.md) are there. Try the tabs, the Filter button and a click on **Distance**.
@@ -167,7 +166,8 @@ view: races-all
 link: race                         # a race's name opens its race page
 where: { type: [Uphill, Trail] }   # only these rows
 sort: -date                        # newest first
-columns: [title, date, distance, time]
+columns: [title, date, distance, time]  # these columns
+filter: [distance]                 # only this in the Filter
 ```
 ````
 
@@ -180,18 +180,18 @@ The view `races-statistics` is `group: year` with `as: graph`.
 
 ### Words
 
-Column names are words of your blog, like every other. Change them in `languages/en.yaml`:
+The names of the columns, the Filter and the facts are words of your blog, like every other. Change them in `languages/en.yaml`:
 
 ```yaml title="languages/en.yaml"
-columns:
+data:
   ascent: Altitude gain
 ```
 
-That's every view's. Only one view's goes under its name: `views: races-all: columns: ascent: Climb`.
+That's every view's. Only one view's goes under its name: `views: races-all: data: ascent: Climb`.
 
 ### Your own view
 
-Hikes, gear, summits: a blog can have its own view in `views/<name>.yaml`. It says which posts are rows, how it shows them, and their columns, all of them, every time:
+Hikes, gear, summits: a blog can have its own view in `views/<name>.yaml`. It says which posts are rows, how it shows them, which of their fields are its columns, and which are in its Filter:
 
 ```yaml title="views/hikes.yaml"
 where:
@@ -200,20 +200,15 @@ where:
 as: table
 sort: -date           # newest first
 
-columns:
-  title:
-    type: title
-  date:
-    type: date
-  tags:
-    type: tags
-    hidden: true      # for where:, not in the table
-  hut:
-    type: text
-    filter: true      # a choice in the Filter
-  distance:
-    unit: km
-    total: sum        # added up at the bottom
+columns: [title, date, hut, distance, ascent]
+filter: [hut, distance]
 ```
 
-A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Want a page for each hike? Make a second view, `views/hike.yaml`, with `as: detail` and the facts it shows, and a page `pages/hike/index.md` with its block, `view: hike`: each hike then has its page at `/hike/<post>`, and `link: hike` in the table's block links there. A column also says how its key looks in the table of facts at the top of a post: its unit and decimals, its name in the language file. [The races view of cowtent](https://github.com/vast-ch/cowtent-core/blob/main/views/races-all.yaml) has every setting, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.
+What each field is, like `distance` in km, is the same in every view: cowtent knows the ones a trip or a race has. A field of your own, like `hut`, goes into `site/data.yaml`:
+
+```yaml title="site/data.yaml"
+hut:
+  type: text          # words, not a number
+```
+
+A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Want a page for each hike? Make a second view, `views/hike.yaml`, with `as: detail` and the facts it shows, and a page `pages/hike/index.md` with its block, `view: hike`: each hike then has its page at `/hike/<post>`, and `link: hike` in the table's block links there. [cowtent's fields](https://github.com/vast-ch/cowtent-core/blob/main/site/data.yaml) has every setting a field can have, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.

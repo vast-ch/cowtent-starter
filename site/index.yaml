@@ -22,22 +22,6 @@ owner: Bella
 # otherwise it's the one GitHub Pages gives the site.
 # url: https://bellascowtent.ch
 
-# Links under "Explore" in the sidebar, each a label: and the page in
-# pages/ it opens (page: index is your blog's home, every adventure as a
-# list with a filter). A label: with items: instead of a page: is a
-# heading over the links under it, and no link itself.
-menu:
-  - label: Adventures
-    page: index
-  - label: About me
-    page: about
-  - label: My races
-    items:
-      - label: Year by year
-        page: races-all
-      - label: Stats
-        page: races-statistics
-
 # The language of the words around the posts ("Explore", "The facts",
 # dates...): en or de. Their texts, and the names of your tags, are in
 # languages/en.yaml (or languages/de.yaml).

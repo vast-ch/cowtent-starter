@@ -14,6 +14,12 @@
 - A post's page is `/adventure/<post>`, a race's `/race/<post>`.
 - Bella's menu has "My races" as a heading over "Year by year" and
   "Stats". The owner's name is no link: no `about:`.
+- The menu is `site/menu.yaml`. 02 Writing your blog says so, and that
+  another `site/<name>.yaml` is the setting `<name>:` of
+  `site/index.yaml`.
+- Views without their fields: `columns:` and `filter:` lists, what each
+  field is in cowtent-core's `site/data.yaml`. 05 Views shows a field of
+  your own in `site/data.yaml`, and the words under `data:`.
 - 02 Writing your blog: a file called `index` is the way in to its
   folder, `pages/index/index.md` to the whole blog.
 - 05 Views: pages and `link:`, views without layouts, the menu's
