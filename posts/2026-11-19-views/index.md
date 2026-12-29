@@ -88,6 +88,8 @@ link: race
 ````markdown title="pages/race-statistics/index.md"
 ---
 title: Race statistics
+# The graphs want all the room there is
+width: full
 ---
 
 ```view
@@ -95,10 +97,10 @@ view: race-statistics
 ```
 ````
 
-- The view `races` is a table of every race, with a tab for each year, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races. `link: race` makes each race's name open its page.
+- The view `races` is a table of every race, newest first, with a tab for each year, the newest first, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races. `link: race` makes each race's name open its page.
 - The view `race-statistics` draws bar charts: your races, kilometres and metres, a bar a year.
 
-`width: full` gives the page all the room there is, as a table with many columns needs. Add the pages to `menu:` in `site/index.yaml` to have them in the sidebar. An entry with `items:` instead of `page:` is a heading over the links under it, and no link itself:
+`width: full` gives a page all the room there is, as a table with many columns or a row of graphs needs. Add the pages to `menu:` in `site/index.yaml` to have them in the sidebar. An entry with `items:` instead of `page:` is a heading over the links under it, and no link itself:
 
 ```yaml title="site/index.yaml"
 menu:
