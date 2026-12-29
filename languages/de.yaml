@@ -1,4 +1,4 @@
-# Die Wörter des Blogs auf Deutsch, mit "language: de" in site.yaml.
+# Die Wörter des Blogs auf Deutsch, mit "language: de" in site/index.yaml.
 
 # Die Namen deiner Tags. Ein Tag ohne Namen hier zeigt seine Wörter:
 # "trail-running" ist "Trail Running".

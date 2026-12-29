@@ -36,7 +36,7 @@ You already have one: your home page, Adventures.
 
 ### Your adventures
 
-Your blog's address opens the page `pages/index/index.md`, which shows the view called `index`: every post as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it. In `site.yaml`'s `menu:`, `page: index` links to it.
+Your blog's address opens the page `pages/index/index.md`, which shows the view called `index`: every post as the theme's list of cards, newest first. Its **Filter** is made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters) in 02 Writing your blog). What's picked is in the page's address, so you can bookmark it or send it. In `site/index.yaml`'s `menu:`, `page: index` links to it.
 
 The view also decides how the table of facts at the top of each post looks. Both are files of your blog, copies of cowtent's to play with: `pages/index/index.md` says how wide the page is and can have text of its own above the list, `views/index.yaml` which posts and facts there are (see [Your own view](#your-own-view)). Delete one and cowtent's own is used again. Its name in the sidebar and on top of the page is a word of your blog: `views: index: label: My trips` in `languages/en.yaml`.
 
@@ -88,9 +88,9 @@ layout: years
 - `layout: all` is a table of every race, with a tab for each year, opening on this year's. Its **Filter** picks a type, a rating, or a range like `< 20 km` or `> 50 km`, worked out from your own races.
 - `layout: years` draws bar charts: your races, kilometres and metres, a bar a year.
 
-`width: full` gives the page all the room there is, as a table with many columns needs. Add the page to `menu:` in `site.yaml` to have it in the sidebar:
+`width: full` gives the page all the room there is, as a table with many columns needs. Add the page to `menu:` in `site/index.yaml` to have it in the sidebar:
 
-```yaml title="site.yaml"
+```yaml title="site/index.yaml"
 menu:
   - label: My races
     page: races

@@ -11,19 +11,21 @@ Everything on your blog is a file you change in your blog's editor ([01 Getting 
 ## What's in your blog
 
 ```
-site.yaml                    title, colours, menu, language, theme
+site/index.yaml              title, colours, menu, language, theme
+site/cover - ….jpg           your photo in the sidebar: "cover - Me.jpg"
+site/favicon.svg             optional, the icon in the browser tab
 languages/en.yaml            tag names, and any word of the blog to reword
-cover.jpg                    your photo in the sidebar
 posts/<name>/index.md        a post, its photos next to it
 posts/<name>/cover - ….jpg   the photo on top: "cover - The view.jpg"
 posts/<name>/gallery/        the photos at the end: "01 - The view.jpg"
 posts/<name>/route.gpx       the route on a map above them
-pages/<name>/index.md        a page, like About me or Adventures
+pages/<name>/index.md        a page, like About me or Races
+views/<name>.yaml            the posts a page's tables and lists show
 ```
 
 ## Your blog's settings
 
-The file **`site.yaml`** holds the settings of the whole blog. Each line is a name, a colon and a value, like `title: My trips`, and the file explains every line above it:
+The file **`site/index.yaml`** holds the settings of the whole blog. Each line is a name, a colon and a value, like `title: My trips`, and the file explains every line above it:
 
 - `title` - the name of your blog
 - `short-title` - optional, a shorter name shown under the icon when someone adds your blog to their phone's home screen
@@ -38,8 +40,8 @@ The file **`site.yaml`** holds the settings of the whole blog. Each line is a na
 
 The pictures and the About page are files too:
 
-- **`cover.jpg`** - your photo, shown next to the blog's name. To change it, name your own photo `cover.jpg` and drag it from your computer onto the file list on the left of the editor: it replaces Bella's. A square photo works best.
-- **`favicon.svg`** - optional, the little icon in the browser tab.
+- **`site/cover - ….jpg`** - your photo, shown next to the blog's name. To change it, drag your own photo from your computer into the `site` folder in the file list on the left of the editor, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's. Without one, the sidebar has no photo. A square photo works best.
+- **`site/favicon.svg`** - optional, the little icon in the browser tab.
 - **`pages/about/index.md`** - your About me page. Change the text, then drag your own photo into the same folder, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's.
 
 **Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to call the Region column and fact "Canton", add:

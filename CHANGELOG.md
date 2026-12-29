@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- The blog's own files in `site/` (cowtent-core's `site/`): `site.yaml`
+  is `site/index.yaml`, the sidebar photo `site/cover - Bella looking
+  straight into the camera.jpg` (alt text in its name, like a post's
+  cover), the icon `site/favicon.svg`. 02 Writing your blog says so.
 - Copies of cowtent-core's views and pages, to look at and change:
   `views/index.yaml`, `views/races.yaml`, `pages/index/index.md` (the
   home, its width) and `pages/races/index.md`, the same as core's.

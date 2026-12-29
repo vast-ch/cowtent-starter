@@ -23,9 +23,9 @@ width: full
 
 ## Show the source
 
-Curious how a post is written? With one line in `site.yaml`, every post gets a **Show the source** button under its tags. It opens the post's Markdown, exactly as you wrote it, next to the post it makes, and the two scroll together: scroll the Markdown and the post follows, and the other way round. Handy for readers who want to start a blog of their own, and for you, to see which line makes what.
+Curious how a post is written? With one line in `site/index.yaml`, every post gets a **Show the source** button under its tags. It opens the post's Markdown, exactly as you wrote it, next to the post it makes, and the two scroll together: scroll the Markdown and the post follows, and the other way round. Handy for readers who want to start a blog of their own, and for you, to see which line makes what.
 
-```yaml title="site.yaml"
+```yaml title="site/index.yaml"
 show-source: true
 ```
 

@@ -16,7 +16,7 @@ Your own blog, a copy of this one, ready to make yours. You only need a web brow
 
 2. Click **Create codespace**, then **Trust Folder & Continue**. After a minute or two you have the editor, and your blog in a tab next to it:
 
-   ![The two tabs side by side: on the left the editor, with the blog's files in a list (posts, pages, site.yaml) and this post open as text; on the right the blog, Bella's Cowtent, exactly as it looks online.](./editor-and-blog.jpg)
+   ![The two tabs side by side: on the left the editor, with the blog's files in a list (posts, pages, site) and this post open as text; on the right the blog, Bella's Cowtent, exactly as it looks online.](./editor-and-blog.jpg)
 
 3. On the left of the editor are your blog's files. The sample posts are in the `posts` folder, a folder for each: open a post's `index.md`, say `posts/2025-06-01-up-to-the-alp/index.md`, and change a few words.
 

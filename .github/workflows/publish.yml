@@ -35,7 +35,7 @@ jobs:
       # No lockfile, and pnpm build updates cowtent-core first: every build
       # gets the newest one from its main branch
       - run: pnpm install
-      # The address of the site (site.yaml's url: wins when there is one):
+      # The address of the site (site/index.yaml's url: wins when there is one):
       # for the RSS feed, the links that get shared, and the path the site
       # is under, like /cowtent-starter/. The build checks its own result.
       - run: pnpm build
