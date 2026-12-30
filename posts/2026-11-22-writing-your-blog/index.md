@@ -196,16 +196,6 @@ There's nothing to write for these. Phones and many cameras save where a photo w
 
 Your photos don't show up on the map? The GPS was taken out on the way: some apps remove it when they export or resize a photo (Apple Photos: in the export, turn on **Include location information**). The photos on your blog never have it, only the ones you put in: the blog makes its own copies of them without it. Mind that the ones you put in are in your blog's repository, which anyone can see.
 
-### Another map in the story
-
-Want a map somewhere in the story, say of the way to the hut the day before? Drag its GPX into the post's folder, not into `routes`, and put it in the text like a photo (type `map`), with a `!` in front:
-
-```markdown title="posts/2025-06-01-my-first-trip/index.md"
-![The way to the hut](./hut.gpx)
-```
-
-It's a map right there, with its download link, but only of its own route: the points and the photos are on the map of your routes. The words in the square brackets are the map's name, and are read out to people who can't see it. Without the `!` it's just a link to download the file.
-
 ## Tags
 
 Tags are short words you give your posts, like `hiking` or `winter`. They show on each post, and the **Filter** of your home page, Adventures, lists them all: click one and only the posts that have it are left. Click two, and you get the posts that have either. A tag on a post opens the page with it picked, and the address keeps what's picked: bookmark it, or send it.

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+With cowtent-core's next release:
+
+- **A post's maps are its `routes/` folder,** none in its text: 02
+  Writing your blog says so.
+
 ## v0.13.0 - 2026-12-29
 
 With cowtent-core v0.27.0:
