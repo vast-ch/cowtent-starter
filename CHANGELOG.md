@@ -1,14 +1,16 @@
 # Changelog
 
-## Unreleased
+## v0.14.0 - 2026-12-30
 
-With cowtent-core's next release:
+With cowtent-core v0.30.0:
 
 - **A post's maps are its `routes/` folder,** none in its text: 02
   Writing your blog says so.
 - **Every post has an `excerpt:`,** a sentence or two: the editor's form
   has it, 02 Writing your blog says where it shows, the RSS feed among
   them (each post's title, excerpt, cover and link).
+- **02 Writing your blog** says the map's 3D is the mountain button
+  under its zoom.
 
 ## v0.13.0 - 2026-12-29
 

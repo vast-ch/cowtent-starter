@@ -176,7 +176,7 @@ posts/2025-06-01-my-first-trip/routes/route.gpx
 
 A trip of several days can have a route a day, numbered and named like the photos: `routes/01 - Up to the hut.gpx`, `routes/02 - Over the pass.gpx`. Each gets its own colour on the map and on the altitude profile, and its name under the map; a click on a day's stretch of the profile zooms in on it.
 
-The button at the map's top right opens it big, and the **3D** button under its zoom tilts it over the mountains. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
+The button at the map's top right opens it big, and the mountain button under its zoom (**Show in 3D**) tilts it over the mountains; pressed again, the map lies flat. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
 
 Bella's post has one, have a look at [Example: Up to the alp for the summer](../2025-06-01-up-to-the-alp/index.md).
 
