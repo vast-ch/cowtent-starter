@@ -34,17 +34,14 @@ You already have one: your home page, Adventures.
 
 ### Your adventures
 
-Your blog's address opens the page `pages/index/index.md`. It shows the view called `adventures`: every post as a card, newest first, with a **Filter** made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters)). What's picked is in the page's address, so you can bookmark it or send it.
+Your blog's address opens the page `pages/index/index.md`. Its `view` block names no view, so it shows `views/lists/index.yaml`: every post as a card, newest first, with a **Filter** made from your posts' tags and facts (see [Filters](../2026-11-22-writing-your-blog/index.md#filters)). What's picked is in the page's address, so you can bookmark it or send it.
 
 ````markdown title="pages/index/index.md"
 ```view
-view: adventures
-links:
-  title: ../adventure/index.md
 ```
 ````
 
-`links:` says which page each field opens, written as a link to that page's file, the way posts link to each other. Here a card's title opens `pages/adventure/index.md`, the page of a single post: `/adventure/2025-06-01-up-to-the-alp` is Bella's alp post on it. The page says how a post looks; the end of the address says which post.
+A card opens its post's page, the same for every post: `/post/2025-06-01-up-to-the-alp` is Bella's alp post. How a post's page looks, its facts on top, its map and its photos, is `views/posts/index.yaml`.
 
 These pages and views are files of your blog, copies of cowtent's to change. Delete one and cowtent's own is used again.
 
@@ -80,8 +77,6 @@ width: full
 
 ```view
 view: races-all
-links:
-  title: ../race/index.md
 ```
 ````
 
@@ -97,7 +92,7 @@ view: races-statistics
 ```
 ````
 
-- `races-all` is a table of every race, a tab for each year, newest first. Its **Filter** picks a type, a rating, or a range like `< 20 km`, worked out from your own races. A race's name opens its race page.
+- `races-all` is a table of every race, a tab for each year, newest first. Its **Filter** picks a type, a rating, or a range like `< 20 km`, worked out from your own races. A race's name opens its post.
 - `races-statistics` draws bar charts: your races, kilometres and metres, a bar a year.
 
 `width: full` gives a page all the room there is. In `site/menu.yaml`, an entry with `items:` instead of `page:` is a heading over the links under it:
@@ -132,11 +127,7 @@ Write only what you know: a race you signed up for has no time yet.
 | `category-position`, `category-starters` | The same in your category |
 | `references` | Links to read more, each a name and its address: `Results: https://…` |
 
-The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. Every key also shows in the table of facts at the top of the race's post. A wrong value, like `position: third`, stops the preview and says which post and which key. A key of your own, like `weather: Sunny`, is simply one more row of facts.
-
-#### Each race's own page
-
-A race's name in the table opens its race page, `pages/race/index.md`, like `/race/2025-09-27-my-race`: the whole post, with the race's numbers on top (the view `race`), like your position, the top percent you were in and the winner's time.
+The table works out the rest by itself: the gradient, the pace, the top percent you were in, the year. Every key also shows in the table of facts at the top of the race's post, with the gradient, the pace and the top percent after them. A wrong value, like `position: third`, stops the preview and says which post and which key. A key of your own, like `weather: Sunny`, is simply one more row of facts.
 
 #### A race you haven't run yet
 
@@ -159,14 +150,11 @@ When you've run it, add your time and delete `listed: false`.
 
 ### Changing a view on its page
 
-A `view` block can change how its view shows on that page. Every line but `view:` is optional:
+A `view` block can change how its view shows on that page. Every line is optional; without `view:` it's `views/lists/index.yaml`:
 
 ````markdown
 ```view
 view: races-all
-links:                             # the page each column opens
-  title: ../race/index.md          #   a race's name: its race page
-  location: ../adventure/index.md  #   its place: the whole story
 where: { type: [Uphill, Trail] }   # only these rows
 sort: -date                        # newest first
 columns: [title, date, distance, time]  # these columns
@@ -175,9 +163,9 @@ group: year                        # a row a year, its numbers added up
 ```
 ````
 
-A column not in `links:` is no link. Whether it's a table, bar charts or cards is the view's own `as:`, in its file in `views`.
+A title opens its post. Whether it's a table, bar charts or cards is the view's own `as:`, in its file in `views/lists`.
 
-Cards (`as: list`, like your home page's Adventures) can come a page at a time: `per-page: 12` shows 12, with page numbers under them to the next ones. The page is in the address, `?page=2`, so a link to it opens that page. Your home's view, `views/adventures.yaml`, has `per-page: 12`; write `per-page: 6` in its `view` block for 6.
+Cards (`as: list`, like your home page's Adventures) can come a page at a time: `per-page: 12` shows 12, with page numbers under them to the next ones. The page is in the address, `?page=2`, so a link to it opens that page. Your home's view, `views/lists/index.yaml`, has `per-page: 12`; write `per-page: 6` in its `view` block for 6.
 
 ### Words
 
@@ -188,13 +176,13 @@ data:
   ascent: Altitude gain
 ```
 
-That's every view's. Only one view's goes under its name: `views: races-all: data: ascent: Climb`. The title on top of your home page is `pages: index: title:`.
+That's every view's. Only one view's goes under its folder and name: `views: lists: races-all: data: ascent: Climb`. The title on top of your home page is `pages: index: title:`.
 
 ### Your own view
 
-Hikes, gear, summits: a blog can have its own view in `views/<name>.yaml`. It says which posts are rows, how it shows them, which of their fields are its columns, and which are in its Filter:
+Hikes, gear, summits: a blog can have its own view in `views/lists/<name>.yaml`. It says which posts are rows, how it shows them, which of their fields are its columns, and which are in its Filter:
 
-```yaml title="views/hikes.yaml"
+```yaml title="views/lists/hikes.yaml"
 where:
   tags: hike          # every post tagged hike
 
@@ -212,4 +200,14 @@ hut:
   type: text          # words, not a number
 ```
 
-A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it. Want a page for each hike? Make a second view, `views/hike.yaml`, with `as: detail` and the facts it shows, and a page `pages/hike/index.md` with its block, `view: hike`: each hike then has its page at `/hike/<post>`, and `links: title: ../hike/index.md` in the table's block links there. [cowtent's fields](https://github.com/vast-ch/cowtent-core/blob/main/site/data.yaml) has every setting a field can have, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.
+A post tagged `hike` with `hut: Glecksteinhütte` and `distance: 14` is then a row, and `view: hikes` shows it.
+
+### A post's own page
+
+Every post has one page, `/post/<post>`, drawn by `views/posts/index.yaml`: which files are its map, its photos and its cover, and its facts, every key at its top. A post can be drawn by another file there. Copy `views/posts/index.yaml` to `views/posts/hike.yaml` and add the facts a hike shows, in their order:
+
+```yaml title="views/posts/hike.yaml"
+facts: [hut, distance, ascent]
+```
+
+Then write `view: hike` at the top of each hike's post. [cowtent's fields](https://github.com/vast-ch/cowtent-core/blob/main/site/data.yaml) has every setting a field can have, each explained, and [cowtent's README](https://github.com/vast-ch/cowtent-core#pages-and-views-of-posts) has the whole story.

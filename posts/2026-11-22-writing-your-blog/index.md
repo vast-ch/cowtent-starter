@@ -22,7 +22,8 @@ posts/<name>/gallery/        the photos at the end: "01 - The view.jpg",
                              the photo on top too: "cover - The view.jpg"
 posts/<name>/routes/         the routes on a map above them
 pages/<name>/index.md        a page, like About me or Races
-views/<name>.yaml            the posts a page's tables and lists show
+views/lists/<name>.yaml      the posts a page's tables and lists show
+views/posts/index.yaml       how a post's page shows it, at /post/<name>
 ```
 
 A file called `index` is the way in to whatever it's in: `site/index.yaml` is your site's settings, `posts/<name>/index.md` the text of a post, its photos next to it, `pages/<name>/index.md` a page. And the page `pages/index/index.md` is the way in to your whole blog: the home, which your blog's address opens.
@@ -65,7 +66,7 @@ The file says where to find the list of every word you can change.
 Every post is its own folder inside the `posts` folder. In it is a file called `index.md` with the text, and the photos sit right next to it.
 
 1. On the far left of the editor, click **FM** (Front Matter): it shows your posts and pages as cards.
-2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the end of the post's address on the web: `/adventure/2025-06-01-my-first-trip`.
+2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the end of the post's address on the web: `/post/2025-06-01-my-first-trip`.
 3. Write the post. The part between the two `---` lines at the top describes the post: its title, a sentence or two about it (`excerpt`), date, tags and so on. You don't need to write it yourself: the form on the left fills it in, and says what each part is for. Everything below the second `---` is the story:
 
 ```markdown title="posts/2025-06-01-my-first-trip/index.md"

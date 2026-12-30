@@ -5,8 +5,13 @@
 With cowtent-core's next release:
 
 - **Search:** 02 Writing your blog says how readers search your posts.
-- **Adventures a page at a time:** `views/adventures.yaml` has
-  `per-page: 12`, and 05 Views says how to change it.
+- **Adventures a page at a time:** the home's view has `per-page: 12`,
+  and 05 Views says how to change it.
+- **Every post has one page, `/post/<post>`:** the views are in two
+  folders, `views/lists/` (`index.yaml` the home's, `races-all.yaml`,
+  `races-statistics.yaml`) and `views/posts/` (`index.yaml`, every post's
+  page); a title in a list opens its post. 05 Views and 02 Writing your
+  blog say so.
 
 ## v0.16.0 - 2026-12-30
 
