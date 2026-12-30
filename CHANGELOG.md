@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## v0.17.0 - 2026-12-30
 
-With cowtent-core's next release:
+With cowtent-core v0.33.0:
 
-- **Search:** 02 Writing your blog says how readers search your posts.
+- **Search:** 02 Writing your blog says how readers search your posts,
+  a typo forgiven.
 - **Adventures a page at a time:** the home's view has `per-page: 12`,
   and 05 Views says how to change it.
 - **Every post has one page, `/post/<post>`:** the views are in two
@@ -12,7 +13,6 @@ With cowtent-core's next release:
   `races-statistics.yaml`) and `views/posts/` (`index.yaml`, every post's
   page); a title in a list opens its post. 05 Views and 02 Writing your
   blog say so.
-- **Search:** 02 Writing your blog says a typo is forgiven.
 - **Show the source:** 04 Advanced topics says the button is at a post's
   end. `views/posts/index.yaml`: the date the first fact, the points the
   map's.
