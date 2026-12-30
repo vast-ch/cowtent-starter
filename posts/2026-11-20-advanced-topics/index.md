@@ -1,14 +1,11 @@
 ---
 title: "04 Advanced topics"
-excerpt: "What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it. Views have an article of their own."
+excerpt: "What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it. Views have [an article of their own](../2026-11-19-views/index.md)."
 date: 2026-11-20
 published: true
 tags:
   - howto
 ---
-
-What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it. Views have [an article of their own](../2026-11-19-views/index.md).
-
 ## Wider pages
 
 A post or page is as wide as a line that's easy to read. A page of wide tables wants more room: write `width:` at its top, and it gets wider in every theme, the sidebar staying where it is.

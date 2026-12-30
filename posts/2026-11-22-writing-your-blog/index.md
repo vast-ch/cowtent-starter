@@ -1,13 +1,12 @@
 ---
 title: "02 Writing your blog"
-excerpt: "Everything on your blog is a file you change in your blog's editor (01 Getting started shows how to open it): click it, change it, and that's it."
+excerpt: "Everything on your blog is a file you change in your blog's editor ([01 Getting started](../2026-11-23-getting-started/index.md) shows how to open it): click it, change it, and that's it."
 date: 2026-11-22
 published: true
 tags:
   - howto
 ---
-
-Everything on your blog is a file you change in your blog's editor ([01 Getting started](../2026-11-23-getting-started/index.md) shows how to open it): click it, change it, and that's it. The editor saves as you type and puts your changes online by itself a couple of minutes later, while the preview of your blog in the other tab shows them straight away. This is everything you can write, from your blog's name to a post with its photos, map and tags. Your blog isn't online yet? Start with [01 Getting started](../2026-11-23-getting-started/index.md).
+The editor saves as you type and puts your changes online by itself a couple of minutes later, while the preview of your blog in the other tab shows them straight away. This is everything you can write, from your blog's name to a post with its photos, map and tags. Your blog isn't online yet? Start with [01 Getting started](../2026-11-23-getting-started/index.md).
 
 ## What's in your blog
 
@@ -87,7 +86,7 @@ The story. A blank line starts a new paragraph.
 
 The buttons at the top of the editor make the selected words **bold** or *italic*, a heading, a list or a link. Type the first letters of `photo`, `map`, `link`, `heading`, `good` or `bad` in the story and the editor offers to write the rest; the <kbd>Tab</kbd> key jumps to the next part to fill in.
 
-The excerpt is what people see before they open the post: on its card on the Adventures page, under its link when it's shared, and in your blog's RSS feed, with its title, its photo on top and the link to it.
+The excerpt is the first paragraph of the post, a bit larger than the story after it, so don't write it again in the story. It's also what people see before they open the post: on its card on the Adventures page, under its link when it's shared, and in your blog's RSS feed, with its title, its photo on top and the link to it. A link or *italic* words in it work like in the story.
 
 4. When it's ready, switch on **Published** in the form.
 

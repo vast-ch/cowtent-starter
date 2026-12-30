@@ -1,13 +1,12 @@
 ---
 title: "03 Your own web address and other hosts"
-excerpt: "After 01 Getting started your blog lives on GitHub Pages, at a github.io address. That's all a blog needs, and it can stay that way."
+excerpt: "After [01 Getting started](../2026-11-23-getting-started/index.md) your blog lives on GitHub Pages, at a `github.io` address. That's all a blog needs, and it can stay that way."
 date: 2026-11-21
 published: true
 tags:
   - howto
 ---
-
-After [01 Getting started](../2026-11-23-getting-started/index.md) your blog lives on GitHub Pages, at a `github.io` address. That's all a blog needs, and it can stay that way. This is for when you want your own address, or your blog on another host: Netlify is ready to go, Cloudflare, Vercel and Render take a few settings typed in once.
+This is for when you want your own address, or your blog on another host: Netlify is ready to go, Cloudflare, Vercel and Render take a few settings typed in once.
 
 ## Your own web address on GitHub Pages
 

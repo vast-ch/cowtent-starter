@@ -6,9 +6,6 @@ published: true
 tags:
   - howto
 ---
-
-Your own blog, a copy of this one, ready to make yours. You only need a web browser: there's nothing to install.
-
 ## Your blog in a minute
 
 1. Click the button. (Sign in to [GitHub](https://github.com) first, or make a free account.)

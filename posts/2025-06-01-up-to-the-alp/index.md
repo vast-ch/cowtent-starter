@@ -6,8 +6,9 @@
 # the one in it named "cover - <what's in it>.jpg". The map above them is
 # routes/route.gpx.
 title: "Example: Up to the alp for the summer"
-# A sentence or two about the post: on its card, under its link when it's
-# shared, and in the RSS feed
+# A sentence or two about the post: its first paragraph, a bit larger than
+# the story, also on its card, under its link when it's shared, and in the
+# RSS feed
 excerpt: "Every June the whole herd walks up from the valley to the summer alp, and every June I'm the one with the biggest bell. This is how it went this year."
 date: 2025-06-01
 published: true
@@ -50,9 +51,6 @@ references:
 Bells: One, large
 Snacks: All of them
 ---
-
-Every June the whole herd walks up from the valley to the summer alp, and every June I'm the one with the biggest bell. This is how it went this year.
-
 ## Through town
 
 We leave at dawn, before the traffic. The humans call it the *Alpaufzug*. I call it the only day of the year I get to stand at the bus stop (there's proof in the photos below). Nobody gets on the bus. We just like to look at it.
