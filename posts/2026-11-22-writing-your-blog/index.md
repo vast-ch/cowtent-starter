@@ -249,3 +249,7 @@ The ranges aren't fixed: they adapt to your posts. Say you have three posts with
 - **> 1500 m** - the 2,300 m post, and anything bigger
 
 Write a fourth post with 1,800 m and a new range **< 2000 m** appears, while the last one becomes **> 2000 m**. Each range ends at a round number, and a filter never has more than 5 of them. A post without that number simply isn't in that filter.
+
+## Search
+
+Your readers can search all your posts: the **Search** button (on a phone, the magnifying glass at the top), or **Cmd+K** (**Ctrl+K**) or **/** on any page. It finds the posts with every word they type, in the title, the excerpt, the tags, everything at the top of the post (Country, Region, the names of your points...) and the story. Each result shows where the words were found, marked, and opens the post. There's nothing to set up: your blog makes it when it's built.

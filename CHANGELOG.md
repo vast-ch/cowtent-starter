@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+With cowtent-core's next release:
+
+- **Search:** 02 Writing your blog says how readers search your posts.
+
 ## v0.16.0 - 2026-12-30
 
 With cowtent-core v0.32.0:
