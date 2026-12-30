@@ -177,6 +177,8 @@ group: year                        # a row a year, its numbers added up
 
 A column not in `links:` is no link. Whether it's a table, bar charts or cards is the view's own `as:`, in its file in `views`.
 
+Cards (`as: list`, like your home page's Adventures) can come a page at a time: `per-page: 12` shows 12, with page numbers under them to the next ones. The page is in the address, `?page=2`, so a link to it opens that page. Your home's view, `views/adventures.yaml`, has `per-page: 12`; write `per-page: 6` in its `view` block for 6.
+
 ### Words
 
 The names of the columns, the Filter and the facts are words of your blog, like every other. Change them in `languages/en.yaml`:

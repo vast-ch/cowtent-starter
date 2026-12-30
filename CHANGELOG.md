@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+With cowtent-core's next release:
+
+- **Search:** 02 Writing your blog says how readers search your posts.
+- **Adventures a page at a time:** `views/adventures.yaml` has
+  `per-page: 12`, and 05 Views says how to change it.
+
 ## v0.16.0 - 2026-12-30
 
 With cowtent-core v0.32.0:
