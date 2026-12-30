@@ -253,4 +253,4 @@ Write a fourth post with 1,800 m and a new range **< 2000 m** appears, while the
 
 ## Search
 
-Your readers can search all your posts: the **Search** button (on a phone, the magnifying glass at the top), or **Cmd+K** (**Ctrl+K**) or **/** on any page. It finds the posts with every word they type, in the title, the excerpt, the tags, everything at the top of the post (Country, Region...), the names of your points and the story. Each result shows where the words were found, marked, and opens the post. There's nothing to set up: your blog makes it when it's built.
+Your readers can search all your posts: the **Search** button (on a phone, the magnifying glass at the top), or **Cmd+K** (**Ctrl+K**) or **/** on any page. It finds the posts with every word they type, in the title, the excerpt, the tags, everything at the top of the post (Country, Region...), the names of your points and the story. The start of a word is enough, and a typo is forgiven: `lomnd` finds Lomond. Each result shows where the words were found, marked, and opens the post. There's nothing to set up: your blog makes it when it's built.

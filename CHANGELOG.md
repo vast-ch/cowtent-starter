@@ -12,6 +12,7 @@ With cowtent-core's next release:
   `races-statistics.yaml`) and `views/posts/` (`index.yaml`, every post's
   page); a title in a list opens its post. 05 Views and 02 Writing your
   blog say so.
+- **Search:** 02 Writing your blog says a typo is forgiven.
 - **Show the source:** 04 Advanced topics says the button is at a post's
   end. `views/posts/index.yaml`: the date the first fact, the points the
   map's.
