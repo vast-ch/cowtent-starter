@@ -1,5 +1,6 @@
 ---
 title: "03 Your own web address and other hosts"
+excerpt: "After 01 Getting started your blog lives on GitHub Pages, at a github.io address. That's all a blog needs, and it can stay that way."
 date: 2026-11-21
 published: true
 tags:

@@ -1,5 +1,6 @@
 ---
 title: "02 Writing your blog"
+excerpt: "Everything on your blog is a file you change in your blog's editor (01 Getting started shows how to open it): click it, change it, and that's it."
 date: 2026-11-22
 published: true
 tags:
@@ -66,11 +67,12 @@ Every post is its own folder inside the `posts` folder. In it is a file called `
 
 1. On the far left of the editor, click **FM** (Front Matter): it shows your posts and pages as cards.
 2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the end of the post's address on the web: `/adventure/2025-06-01-my-first-trip`.
-3. Write the post. The part between the two `---` lines at the top describes the post: its title, date, tags and so on. You don't need to write it yourself: the form on the left fills it in, and says what each part is for. Everything below the second `---` is the story:
+3. Write the post. The part between the two `---` lines at the top describes the post: its title, a sentence or two about it (`excerpt`), date, tags and so on. You don't need to write it yourself: the form on the left fills it in, and says what each part is for. Everything below the second `---` is the story:
 
 ```markdown title="posts/2025-06-01-my-first-trip/index.md"
 ---
 title: My first trip
+excerpt: Up the fjord by boat, down on foot.
 date: 2025-06-01
 tags:
   - hiking
@@ -84,6 +86,8 @@ The story. A blank line starts a new paragraph.
 ```
 
 The buttons at the top of the editor make the selected words **bold** or *italic*, a heading, a list or a link. Type the first letters of `photo`, `map`, `link`, `heading`, `good` or `bad` in the story and the editor offers to write the rest; the <kbd>Tab</kbd> key jumps to the next part to fill in.
+
+The excerpt is what people see before they open the post: on its card on the Adventures page, under its link when it's shared, and in your blog's RSS feed, with its title, its photo on top and the link to it.
 
 4. When it's ready, switch on **Published** in the form.
 
@@ -172,7 +176,7 @@ posts/2025-06-01-my-first-trip/routes/route.gpx
 
 A trip of several days can have a route a day, numbered and named like the photos: `routes/01 - Up to the hut.gpx`, `routes/02 - Over the pass.gpx`. Each gets its own colour on the map and on the altitude profile, and its name under the map; a click on a day's stretch of the profile zooms in on it.
 
-The button at the map's top right opens it big, and the **3D** button under its zoom tilts it over the mountains. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
+The button at the map's top right opens it big, and the mountain button under its zoom (**Show in 3D**) tilts it over the mountains; pressed again, the map lies flat. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
 
 Bella's post has one, have a look at [Example: Up to the alp for the summer](../2025-06-01-up-to-the-alp/index.md).
 
@@ -195,16 +199,6 @@ To find them, right-click the place on [Google Maps](https://maps.google.com): t
 There's nothing to write for these. Phones and many cameras save where a photo was taken inside the photo itself (its GPS, in the EXIF). Every photo in the post's `gallery` folder that has it appears on the route's map as a small photo on a pin, the pin's tip where it was taken, and a click on it opens it full screen. The other way round, a photo opened full screen has **Show on the map**.
 
 Your photos don't show up on the map? The GPS was taken out on the way: some apps remove it when they export or resize a photo (Apple Photos: in the export, turn on **Include location information**). The photos on your blog never have it, only the ones you put in: the blog makes its own copies of them without it. Mind that the ones you put in are in your blog's repository, which anyone can see.
-
-### Another map in the story
-
-Want a map somewhere in the story, say of the way to the hut the day before? Drag its GPX into the post's folder, not into `routes`, and put it in the text like a photo (type `map`), with a `!` in front:
-
-```markdown title="posts/2025-06-01-my-first-trip/index.md"
-![The way to the hut](./hut.gpx)
-```
-
-It's a map right there, with its download link, but only of its own route: the points and the photos are on the map of your routes. The words in the square brackets are the map's name, and are read out to people who can't see it. Without the `!` it's just a link to download the file.
 
 ## Tags
 

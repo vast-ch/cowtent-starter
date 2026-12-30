@@ -6,6 +6,9 @@
 # the one in it named "cover - <what's in it>.jpg". The map above them is
 # routes/route.gpx.
 title: "Example: Up to the alp for the summer"
+# A sentence or two about the post: on its card, under its link when it's
+# shared, and in the RSS feed
+excerpt: "Every June the whole herd walks up from the valley to the summer alp, and every June I'm the one with the biggest bell. This is how it went this year."
 date: 2025-06-01
 published: true
 # Names for these are in languages/en.yaml. Click one on the site and the

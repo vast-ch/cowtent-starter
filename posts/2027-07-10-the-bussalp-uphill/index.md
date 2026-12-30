@@ -1,5 +1,6 @@
 ---
 title: The Bussalp uphill
+excerpt: "From the village straight up to my summer alp. I know every trough on the way."
 date: 2027-07-10
 published: true
 # Not run yet: not on the Adventures page yet, but in the races table.
