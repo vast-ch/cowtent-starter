@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.16.0 - 2026-12-30
+
+With cowtent-core v0.32.0:
+
+- **An excerpt is plain text:** 02 Writing your blog says so, and 03
+  Advanced topics has its link to the views article back in its story.
+
 ## v0.15.0 - 2026-12-30
 
 With cowtent-core v0.31.0:

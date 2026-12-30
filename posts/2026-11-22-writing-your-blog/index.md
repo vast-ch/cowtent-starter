@@ -1,6 +1,6 @@
 ---
 title: "02 Writing your blog"
-excerpt: "Everything on your blog is a file you change in your blog's editor ([01 Getting started](../2026-11-23-getting-started/index.md) shows how to open it): click it, change it, and that's it."
+excerpt: "Everything on your blog is a file you change in your blog's editor (01 Getting started shows how to open it): click it, change it, and that's it."
 date: 2026-11-22
 published: true
 tags:
@@ -86,7 +86,7 @@ The story. A blank line starts a new paragraph.
 
 The buttons at the top of the editor make the selected words **bold** or *italic*, a heading, a list or a link. Type the first letters of `photo`, `map`, `link`, `heading`, `good` or `bad` in the story and the editor offers to write the rest; the <kbd>Tab</kbd> key jumps to the next part to fill in.
 
-The excerpt is the first paragraph of the post, a bit larger than the story after it, so don't write it again in the story. It's also what people see before they open the post: on its card on the Adventures page, under its link when it's shared, and in your blog's RSS feed, with its title, its photo on top and the link to it. A link or *italic* words in it work like in the story.
+The excerpt is the first paragraph of the post, a bit larger than the story after it, so don't write it again in the story. It's also what people see before they open the post: on its card on the Adventures page, under its link when it's shared, and in your blog's RSS feed, with its title, its photo on top and the link to it. It's plain text: links and *italic* belong in the story.
 
 4. When it's ready, switch on **Published** in the form.
 
