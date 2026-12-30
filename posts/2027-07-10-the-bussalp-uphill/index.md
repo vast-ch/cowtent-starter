@@ -14,5 +14,3 @@ type: Uphill
 rating: 4
 price: CHF 35
 ---
-
-From the village straight up to my summer alp. I know every trough on the way.

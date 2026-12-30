@@ -6,9 +6,6 @@ published: true
 tags:
   - howto
 ---
-
-Two kinds of tables: ones you write in a post, row by row, and views, which write themselves from your posts, like your list of adventures or every race you ran. Your readers can sort and filter both.
-
 ## Tables you write
 
 A table can let your readers sort it and filter it. Write `<!-- sort filter -->` on the line above it: nobody sees that line, not in the editor's preview, not on GitHub. A click on a column's name then sorts by it, and dates, numbers like `CHF 1,249` or `3.5 km`, and words each sort the right way. The **Filter** button above the table lets your readers click the values they want, in every column where values repeat, like ✅ and ❌:

@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+With cowtent-core's next release:
+
+- **A post's excerpt is its first paragraph:** the posts' opening
+  sentences moved into their `excerpt:`, and 02 Writing your blog and the
+  editor's form say so.
+
 ## v0.14.0 - 2026-12-30
 
 With cowtent-core v0.30.0:
