@@ -60,6 +60,7 @@
       "previewPath": "/",
       "fields": [
         { "title": "Title", "name": "title", "type": "string", "single": true, "required": true },
+        { "title": "Excerpt", "name": "excerpt", "type": "string", "description": "A sentence or two about the post: on its card on the Adventures page, under its link when it's shared, and in the RSS feed." },
         { "title": "Date", "name": "date", "type": "datetime", "dateFormat": "yyyy-MM-dd", "default": "{{now}}", "isPublishDate": true, "required": true },
         {
           "title": "Published",

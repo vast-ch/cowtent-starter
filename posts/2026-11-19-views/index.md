@@ -1,5 +1,6 @@
 ---
 title: "05 Views"
+excerpt: "Two kinds of tables: ones you write in a post, row by row, and views, which write themselves from your posts, like your list of adventures or every race you ran. Your readers can sort and filter both."
 date: 2026-11-19
 published: true
 tags:

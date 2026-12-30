@@ -1,5 +1,6 @@
 ---
 title: "04 Advanced topics"
+excerpt: "What you can do once your blog runs and your first posts are written: more than a blog needs, there when a post or your readers ask for it. Views have an article of their own."
 date: 2026-11-20
 published: true
 tags:

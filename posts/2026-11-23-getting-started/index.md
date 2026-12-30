@@ -1,5 +1,6 @@
 ---
 title: "01 Getting started"
+excerpt: "Your own blog, a copy of this one, ready to make yours. You only need a web browser: there's nothing to install."
 date: 2026-11-23
 published: true
 tags:
