@@ -6,6 +6,8 @@ tags:
   alp: Alp
   grass: Gras
   howto: Anleitung
+  uphill: Bergauf
+  downhill: Bergab
 
 # Alle anderen Wörter des Blogs ("Entdecken", "Die Fakten",
 # "Fotogalerie"...) sind schon dabei, und du kannst jedes hier ändern. Die
@@ -13,5 +15,5 @@ tags:
 # https://github.com/vast-ch/cowtent-core/blob/main/languages/de.yaml
 # Kopiere die Zeilen, die du ändern willst, mit den Überschriften darüber:
 #
-# data:
+# facts:
 #   region: Kanton

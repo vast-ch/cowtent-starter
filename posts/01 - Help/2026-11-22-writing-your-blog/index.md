@@ -11,22 +11,28 @@ The editor saves as you type and puts your changes online by itself a couple of 
 ## What's in your blog
 
 ```
-site/index.yaml              title, colours, language, theme
-site/menu.yaml               the links under "Explore"
-site/data.yaml               optional, fields of your own (05 Views)
-site/cover - ….jpg           your photo in the sidebar: "cover - Me.jpg"
-site/favicon.svg             optional, the icon in the browser tab
-languages/en.yaml            tag names, and any word of the blog to reword
-posts/<name>/index.md        a post, its photos next to it
-posts/<name>/gallery/        the photos at the end: "01 - The view.jpg",
-                             the photo on top too: "cover - The view.jpg"
-posts/<name>/routes/         the routes on a map above them
-pages/<name>/index.md        a page, like About me or Races
-views/lists/<name>.yaml      the posts a page's tables and lists show
-views/posts/index.yaml       how a post's page shows it, at /post/<name>
+site/index.yaml                    title, colours, language, theme
+site/facts.yaml                    optional, what each key of a post is (05 Views)
+site/files.yaml                    optional, which files are a post's map, gallery, cover
+site/cover - ….jpg                 your photo in the sidebar: "cover - Me.jpg"
+site/favicon.svg                   optional, the icon in the browser tab
+languages/en.yaml                  tag names, and any word to reword
+posts/02 - Adventures/             a link under "Explore": Adventures
+posts/02 - Adventures/<name>/index.md
+                                   a post, its photos next to it
+posts/02 - Adventures/<name>/gallery/
+                                   the photos at the end: "01 - The view.jpg",
+                                   the photo on top too: "cover - The view.jpg"
+posts/02 - Adventures/<name>/routes/
+                                   the routes on a map above them
+posts/view.yaml                    optional, how every folder's posts show
+posts/03 - My races/view.yaml      optional, how a folder's posts show
+posts/04 - About me/index.md       a page of its own, About me
 ```
 
-A file called `index` is the way in to whatever it's in: `site/index.yaml` is your site's settings, `posts/<name>/index.md` the text of a post, its photos next to it, `pages/<name>/index.md` a page. And the page `pages/index/index.md` is the way in to your whole blog: the home, which your blog's address opens.
+**The folders in `posts` are the links under "Explore"** in the sidebar. The number at the start of a folder's name puts them in order, and the rest is the link's name: `02 - Adventures` is Adventures. A folder holds posts, one folder each, or, with its own `index.md`, is a page, like About me. Your blog's address opens the first one: right now Help, these articles. Done with them? Delete the `01 - Help` folder, and Adventures is your home. A new folder, like `05 - Gear`, is a new link with nothing else to change.
+
+A file called `index` is the way in to whatever it's in: `site/index.yaml` is your site's settings, `posts/02 - Adventures/<name>/index.md` the text of a post, its photos next to it.
 
 ## Your blog's settings
 
@@ -41,21 +47,20 @@ The file **`site/index.yaml`** holds the settings of the whole blog. Each line i
 - `language` - `en` for English or `de` for German: the language of everything around your posts, like "Explore", "The facts" and the dates
 - `theme` - the look of your blog: `alps` (the one you're looking at), `basecamp` or `night`
 - `theme-switcher` - with `true`, visitors can pick a theme themselves at the end of the sidebar. Try it on this blog!
+- `home` - optional, the folder your blog's address opens instead of the first, by its name in small letters with dashes: `home: adventures`
 
-The links under "Explore" in the sidebar are **`site/menu.yaml`**, each a `label:` and the page in `pages` it opens, like `page: about`. An entry with `items:` instead of a page is a heading over links of its own, and no link itself. [05 Views](../2026-11-19-views/index.md) has an example.
-
-Any part of a settings file can be a file of its own, named after it: `site/menu.yaml` is the `menu:` of `site/index.yaml`, and `languages/en/tags.yaml` could hold the `tags:` of `languages/en.yaml`.
+Any part of a settings file can be a file of its own, named after it: `site/facts.yaml` is the `facts:` of `site/index.yaml`, and `languages/en/tags.yaml` could hold the `tags:` of `languages/en.yaml`.
 
 The pictures and the About page are files too:
 
 - **`site/cover - ….jpg`** - your photo, shown next to the blog's name. To change it, drag your own photo from your computer into the `site` folder in the file list on the left of the editor, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's. Without one, the sidebar has no photo. A square photo works best.
 - **`site/favicon.svg`** - optional, the little icon in the browser tab.
-- **`pages/about/index.md`** - your About me page. Change the text, then drag your own photo into the same folder, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's.
+- **`posts/04 - About me/index.md`** - your About me page. Change the text, then drag your own photo into the same folder, named `cover - ` and what's in it, like `cover - Me on the summit.jpg`, and delete Bella's.
 
 **Every word around your posts** can be changed too, in `languages/en.yaml` (or `de.yaml` for German). For example, to call the Region column and fact "Canton", add:
 
 ```yaml title="languages/en.yaml"
-data:
+facts:
   region: Canton
 ```
 
@@ -63,13 +68,13 @@ The file says where to find the list of every word you can change.
 
 ## Writing your first post
 
-Every post is its own folder inside the `posts` folder. In it is a file called `index.md` with the text, and the photos sit right next to it.
+Every post is its own folder inside a folder of `posts`, like `posts/02 - Adventures`. In it is a file called `index.md` with the text, and the photos sit right next to it.
 
 1. On the far left of the editor, click **FM** (Front Matter): it shows your posts and pages as cards.
-2. Click **Create content**, pick **Posts** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The folder's name is the end of the post's address on the web: `/post/2025-06-01-my-first-trip`.
+2. Click **Create content**, pick **Adventures** and type the post's title, like `My first trip`. The editor makes its folder, named after the date and the title (`2025-06-01-my-first-trip`), with a file called `index.md` in it, and opens it. The two folders' names are the post's address on the web: `/adventures/2025-06-01-my-first-trip`.
 3. Write the post. The part between the two `---` lines at the top describes the post: its title, a sentence or two about it (`excerpt`), date, tags and so on. You don't need to write it yourself: the form on the left fills it in, and says what each part is for. Everything below the second `---` is the story:
 
-```markdown title="posts/2025-06-01-my-first-trip/index.md"
+```markdown title="posts/02 - Adventures/2025-06-01-my-first-trip/index.md"
 ---
 title: My first trip
 excerpt: Up the fjord by boat, down on foot.
@@ -109,7 +114,7 @@ Drag the photo from your computer onto the post's `gallery` folder in the file l
 
 Drag a photo into the post's folder and put it in the story with a `!` (type `photo` and the editor writes it for you), its description in the square brackets and its name in the round ones:
 
-```markdown title="posts/2025-06-01-my-first-trip/index.md"
+```markdown title="posts/02 - Adventures/2025-06-01-my-first-trip/index.md"
 ![Lunch by the lake](./lunch.jpg)
 ```
 
@@ -128,21 +133,21 @@ A photo's name can't have a `?` or `#` in it.
 
 Link to another post by its `index.md`, and the link takes your readers to that post:
 
-```markdown title="posts/2025-06-01-my-first-trip/index.md"
-Like on [Bella's trip to the alp](../2025-06-01-up-to-the-alp/index.md).
+```markdown title="posts/02 - Adventures/2025-06-01-my-first-trip/index.md"
+Like on [Bella's trip to the alp](../../02%20-%20Adventures/2025-06-01-up-to-the-alp/index.md).
 ```
 
 ### Not finished yet?
 
 A new post starts with **Published** switched off in the form (`published: false`): you see it in the preview, but it stays off your blog until you switch it on. That works for any post, to take it offline for a while.
 
-[Bella's alp post](../2025-06-01-up-to-the-alp/index.md) shows everything else a post can have, like the table of facts. Open it in the editor and copy whatever you need.
+[Bella's alp post](../../02%20-%20Adventures/2025-06-01-up-to-the-alp/index.md) shows everything else a post can have, like the table of facts. Open it in the editor and copy whatever you need.
 
 ## Checklists
 
 A list in your story can show a little badge in front of each line instead of a dot: a green plus for what went well, a red minus for what didn't, a question mark, a star. Write the symbol in square brackets after the `-`, or type `good`, `bad`, `question` or `star` and let the editor write it:
 
-```markdown title="posts/2025-06-01-my-first-trip/index.md"
+```markdown title="posts/02 - Adventures/2025-06-01-my-first-trip/index.md"
 ## What I learned
 
 - [+] **Started at sunrise**
@@ -178,13 +183,13 @@ A trip of several days can have a route a day, numbered and named like the photo
 
 The button at the map's top right opens it big, and the mountain button under its zoom (**Show in 3D**) tilts it over the mountains; pressed again, the map lies flat. If the file has altitudes (most do), an **altitude profile** runs along the bottom of the map: point at it to see how far you are from the start and the end, how much you've climbed and how much is still to come, while a little walker shows the spot on the map. Press ▶ and the walker walks the whole route. The **Altitude** switch hides it.
 
-Bella's post has one, have a look at [Example: Up to the alp for the summer](../2025-06-01-up-to-the-alp/index.md).
+Bella's post has one, have a look at [Example: Up to the alp for the summer](../../02%20-%20Adventures/2025-06-01-up-to-the-alp/index.md).
 
 ### Places on the map
 
 The `points` of a post (see [Filters](#filters)) get a dot on the route's map when you give them a `latitude` and `longitude`. In the form they're under **Places on the way**. Hover a dot and it shows the point's name and altitude:
 
-```yaml title="posts/2025-06-01-my-first-trip/index.md"
+```yaml title="posts/02 - Adventures/2025-06-01-my-first-trip/index.md"
 points:
   - name: The Bussalp
     altitude: 1790
@@ -214,9 +219,9 @@ tags:
 
 ## Filters
 
-Next to the tags, the **Filter** of your Adventures page has Country, Region, Grade, Fun scale, Rating, Altitude gain, Distance, Time and Gradient. You don't write these yourself. They come from what you write at the top of a post, under its title, date and tags (in the form, everything from **Location** down). Everything there also appears as a table at the start of the post, in the order you wrote it:
+Next to the tags, the **Filter** of your Adventures page has Country, Region, Grade, Fun scale, Rating, Ascent, Distance, Duration and Gradient. You don't write these yourself. They come from what you write at the top of a post, under its title, date and tags (in the form, everything from **Location** down). Everything there also appears as a table at the start of the post, in the order you wrote it:
 
-```yaml title="posts/2025-06-01-my-first-trip/index.md"
+```yaml title="posts/02 - Adventures/2025-06-01-my-first-trip/index.md"
 title: My first trip
 date: 2025-06-01
 tags:
@@ -238,12 +243,12 @@ The other four sort every post into a range, like "less than 1500 m":
 
 | Filter | Comes from | Bella's alp post |
 |---|---|---|
-| Altitude gain | `ascent` | 1,180 m → **< 1500 m** |
+| Ascent | `ascent` | 1,180 m → **< 1500 m** |
 | Distance | `distance` | 11.2 km → **< 15 km** |
-| Time | `duration` | 6 h 30 → **< 10 h** |
+| Duration | `duration` | 6 h 30 → **< 10 h** |
 | Gradient | `ascent` divided by `distance` | 1,180 m in 11.2 km = 10.5 % → **< 15 %** |
 
-The ranges aren't fixed: they adapt to your posts. Say you have three posts with an ascent of 800 m, 1,180 m and 2,300 m. Altitude gain then shows:
+The ranges aren't fixed: they adapt to your posts. Say you have three posts with an ascent of 800 m, 1,180 m and 2,300 m. Ascent then shows:
 
 - **< 1000 m** - the 800 m post
 - **< 1500 m** - the 1,180 m post (everything from 1,000 to 1,500 m)

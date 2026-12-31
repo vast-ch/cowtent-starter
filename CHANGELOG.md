@@ -1,5 +1,24 @@
 # Changelog
 
+## v0.18.0 - 2026-12-31
+
+With cowtent-core v0.34.0:
+
+- **The folders of `posts/` are your blog's menu:** `01 - Help`,
+  `02 - Adventures`, `03 - My races` and `04 - About me`, each a link
+  under Explore, a post its page at `/<folder>/<post>`. There are no
+  `pages/`, no `site/menu.yaml` and no `views/`.
+- **A folder's `view.yaml`** says how its posts show. Adventures' is a
+  copy of cowtent's own, its settings commented out; My races writes
+  its lists out, Year by year and Stats. 05 Views says how a
+  `view.yaml` in `posts/` or in a post's folder works, and how to show
+  your races on a map.
+- **`site/facts.yaml`** is what each key of a post is, and
+  **`site/files.yaml`** which files are a post's map, gallery and cover,
+  both copies of cowtent's to change. 02 Writing your blog says so.
+- A race's Top is the percent of the finishers you were in, with its
+  category top and the DNF rate.
+
 ## v0.17.0 - 2026-12-30
 
 With cowtent-core v0.33.0:
