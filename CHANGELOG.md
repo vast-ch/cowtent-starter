@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.20.0 - 2026-12-31
 
 - **Manual:** the Help folder is the Manual (`/manual`), first in the
   menu; Adventures, My races and About me show how things work.
