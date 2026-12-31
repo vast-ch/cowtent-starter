@@ -58,14 +58,22 @@ rating: 5
 Every September the herd walks down from the alp...
 ```
 
-The folder's `view.yaml` says to show them as races: [`posts/03 - My races/view.yaml`](/my-races) has the lists written out, a table and graphs, to copy and change.
+The folder's `view.yaml` says to show them as races: [`posts/03 - My races/view.yaml`](/my-races) has the lists written out, to copy and change. Each list is a link under My races in the menu:
 
-That gives the folder two lists, so My races in the menu is a heading over two links:
+- **[Year by year](/my-races)** is a table of every race, a tab for each year, newest first. Its **Filter** picks a tag, a rating, or a range like `< 20 km`, worked out from your own races. A race's name opens its post. The numbers are coloured from green (the lowest) to red (the highest), and a race's facts at the top of its post have the same colours.
+- **[Stats](/my-races/stats)** draws bar charts: your races, kilometres and metres, a bar a year.
+- **[Pace vs gradient](/my-races/pace-vs-gradient)** is a dot for each race: how steep across, how fast up.
+- **[Map](/my-races/map)** pins each race where it starts.
 
-- **Year by year** is a table of every race, a tab for each year, newest first. Its **Filter** picks a tag, a rating, or a range like `< 20 km`, worked out from your own races. A race's name opens its post.
-- **Stats** draws bar charts: your races, kilometres and metres, a bar a year.
+Bella has run five races and signed up for one. Try the tabs, the Filter button and a click on **Distance**.
 
-[Bella's races](/my-races) are there. Try the tabs, the Filter button and a click on **Distance**.
+A list's name in the menu is its name in words: `pace-vs-gradient` is "Pace vs gradient". For other words, put them in `languages/en.yaml`:
+
+```yaml title="languages/en.yaml"
+lists:
+  pace-vs-gradient:
+    title: How fast, how steep
+```
 
 #### Everything a race can have
 
@@ -107,27 +115,29 @@ When you've run it, add your time and delete `listed: false`.
 
 #### Your races on a map
 
-A list can be a map, a pin for each race where it starts, with the same tabs and Filter as the table. Add it under `lists:` in the folder's `view.yaml`:
+A list can be a map, a pin for each race where it starts, with the same tabs and Filter as the table. Bella's **Map** is this list in the folder's `view.yaml`:
 
 ```yaml title="posts/03 - My races/view.yaml"
   map:
     width: full
     as: map
+    tabs: -year
     pins:
       - points[0]
     colour: distance
 ```
 
-`points` are the places of a race in its front matter, each with its `latitude` and `longitude`; `points[0]` pins only the first. `colour: distance` colours the pins by distance, as the table colours its Distance column. A click on a pin opens the race.
+`points` are the places of a race in its front matter, each with its `latitude` and `longitude`, like `- { name: Start, altitude: 1034, latitude: 46.6242, longitude: 8.0414 }`; `points[0]` pins only the first. `colour: distance` colours the pins by distance, as the table colours its Distance column. A click on a pin opens the race.
 
 #### Pace against gradient
 
-A list can also be a scatter graph, a dot for each race, with the same tabs and Filter as the table:
+A list can also be a scatter graph, a dot for each race, with the same tabs and Filter as the table. Bella's **Pace vs gradient** is this list:
 
 ```yaml title="posts/03 - My races/view.yaml"
   pace-vs-gradient:
     width: full
     as: scatter-graph
+    tabs: -year
     x: gradient
     y: -pace
     size: distance
@@ -155,7 +165,7 @@ lists:
 - `group: year` makes a row a year, its numbers added up.
 - `per-page: 12` shows cards 12 at a time, with page numbers under them. The page is in the address, `?page=2`, so a link to it opens that page.
 - `width: full` gives the list all the room there is.
-- `title:` is its name in the menu: with one list it's the folder's name, with more each list is a link under it.
+- With one list, the folder's name is its link in the menu; with more, each list is a link under it, by its name in words or its words in `languages/en.yaml` (above).
 
 What each field is, like `distance` in km, is the same in every view: cowtent knows the ones a trip or a race has. A field of your own, like `hut`, goes into `site/facts.yaml`:
 

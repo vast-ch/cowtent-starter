@@ -30,7 +30,7 @@ posts/03 - My races/view.yaml      optional, how a folder's posts show
 posts/04 - About me/index.md       a page of its own, About me
 ```
 
-**The folders in `posts` are the links under "Explore"** in the sidebar. The number at the start of a folder's name puts them in order, and the rest is the link's name: `02 - Adventures` is Adventures. A folder holds posts, one folder each, or, with its own `index.md`, is a page, like About me. Your blog's address opens the first one: right now Help, these articles. Done with them? Delete the `01 - Help` folder, and Adventures is your home. A new folder, like `05 - Gear`, is a new link with nothing else to change.
+**The folders in `posts` are the links under "Explore"** in the sidebar. The number at the start of a folder's name puts them in order, and the rest is the link's name: `02 - Adventures` is Adventures. A folder holds posts, one folder each, or, with its own `index.md`, is a page, like About me. Your blog's address opens the first one: right now the Manual, these articles. Done with them? Delete the `01 - Manual` folder, and Adventures is your home. A new folder, like `05 - Gear`, is a new link with nothing else to change.
 
 A file called `index` is the way in to whatever it's in: `site/index.yaml` is your site's settings, `posts/02 - Adventures/<name>/index.md` the text of a post, its photos next to it.
 
