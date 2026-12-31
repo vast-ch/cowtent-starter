@@ -17,4 +17,4 @@ winner: "1:16:20"
 position: 12
 finishers: 88
 ---
-My best race yet: steep enough to walk, smooth enough to trot. The alpine garden at the top smelled better than any finish line.
+My best race yet: steep enough to walk, smooth enough to trot. The alpine garden at the top smelled better than any finish line. Every plant in it is protected, and nobody may pick a single one. I'd like the same rule for cows.

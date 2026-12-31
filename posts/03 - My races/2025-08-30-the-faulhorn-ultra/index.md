@@ -18,4 +18,4 @@ position: 41
 starters: 85
 finishers: 70
 ---
-The Faulhorn came at kilometre twenty, and after it the trail went on and on. Fifteen runners stopped on the way; I only stopped at the troughs.
+The Faulhorn came at kilometre twenty, and after it the trail went on and on. Fifteen runners stopped on the way; I only stopped at the troughs. I ran it in my "Not your mum, not your milk" shirt, and three runners asked about it at the aid stations.
