@@ -1,5 +1,5 @@
-# The races: each one's page like any post's, a table a year and bar
-# charts. A race's fields are in site/facts.yaml.
+# The races: each one's page like any post's, a table a year, bar
+# charts, a scatter graph and a map. A race's fields are in site/facts.yaml.
 
 lists:
   # Every race, a tab a year, its name opening its post
@@ -40,3 +40,27 @@ lists:
       - count
       - distance
       - ascent
+
+  # Pace against gradient, a dot a race, a colour a year
+  pace-vs-gradient:
+    width: full
+    as: scatter-graph
+    tabs: -year
+    filter:
+      - rating
+      - distance
+      - ascent
+    # Across, up (- the other way round: the fastest at the top), how big
+    x: gradient
+    y: -pace
+    size: distance
+    colour: year
+
+  # Every race on a map, a pin at its start, in its distance's colour
+  map:
+    width: full
+    as: map
+    tabs: -year
+    pins:
+      - points[0]
+    colour: distance

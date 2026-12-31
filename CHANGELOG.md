@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- **Manual:** the Help folder is the Manual (`/manual`), first in the
+  menu; Adventures, My races and About me show how things work.
+- **Bella's races:** five she has run, around Interlaken and
+  Grindelwald, with their times, places and starts, so Year by year,
+  Stats, Pace vs gradient and Map have something to show.
+- **My races:** a scatter graph, Pace vs gradient (`as: scatter-graph`),
+  and a map of where each race starts (`as: map`).
+- **Manual (05 Views):** every list of My races, the colours of a
+  race's facts, and a list's name in `languages/en.yaml`.
+
 ## v0.19.0 - 2026-12-31
 
 - **`as: bar-graph`** in My races' stats, as cowtent calls a bar graph
