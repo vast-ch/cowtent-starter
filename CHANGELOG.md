@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.19.0 - 2026-12-31
+
+- **`as: bar-graph`** in My races' stats, as cowtent calls a bar graph
+  now.
+- **Help (05 Views):** a scatter graph of your races, pace against
+  gradient (`as: scatter-graph`).
+
 ## v0.18.0 - 2026-12-31
 
 With cowtent-core v0.34.0:

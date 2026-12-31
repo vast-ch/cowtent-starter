@@ -120,6 +120,22 @@ A list can be a map, a pin for each race where it starts, with the same tabs and
 
 `points` are the places of a race in its front matter, each with its `latitude` and `longitude`; `points[0]` pins only the first. `colour: distance` colours the pins by distance, as the table colours its Distance column. A click on a pin opens the race.
 
+#### Pace against gradient
+
+A list can also be a scatter graph, a dot for each race, with the same tabs and Filter as the table:
+
+```yaml title="posts/03 - My races/view.yaml"
+  pace-vs-gradient:
+    width: full
+    as: scatter-graph
+    x: gradient
+    y: -pace
+    size: distance
+    colour: year
+```
+
+`x:` is how far across a dot is, `y:` how far up; the `-` in `-pace` turns its axis the other way round, the fastest at the top, so the top right is a steep race run fast. `size:` makes the longer races bigger. `colour: year` gives each year a colour, named under the graph; a field like `distance` colours the dots as the table colours its column instead. A click on a dot opens the race.
+
 ### A view of your own
 
 A view has two parts: `post:`, how a post's page looks, and `lists:`, the ways of showing the folder's posts, each a link in the menu by its name. What it doesn't say is cowtent's own view. Hikes, say, with their huts:
@@ -133,7 +149,7 @@ lists:
     filter: [hut, distance]
 ```
 
-- `as:` is `list` (cards, like Adventures), `table` or `graph` (bar charts, with `group: year`, a bar a year).
+- `as:` is `list` (cards, like Adventures), `table`, `map`, `bar-graph` (bar charts, with `group: year`, a bar a year) or `scatter-graph` (a dot a post, above).
 - `filter:` is what the **Filter** button offers besides the tags, which every list has. A field needn't be a column to be in it.
 - `where:` picks only some of the folder's posts: `where: { tags: [uphill, trail-running] }`.
 - `group: year` makes a row a year, its numbers added up.

@@ -31,7 +31,7 @@ lists:
   # The races year by year, a bar chart a field, a bar a year
   stats:
     width: full
-    as: graph
+    as: bar-graph
     group: year
     sort: year
 
