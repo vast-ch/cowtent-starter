@@ -4,13 +4,23 @@
   "frontMatter.content.supportedFileTypes": ["md"],
   "frontMatter.content.pageFolders": [
     {
-      "title": "Posts",
-      "path": "[[workspace]]/posts",
+      "title": "Adventures",
+      "path": "[[workspace]]/posts/02 - Adventures",
       "contentTypes": ["default"]
     },
     {
-      "title": "Pages",
-      "path": "[[workspace]]/pages",
+      "title": "My races",
+      "path": "[[workspace]]/posts/03 - My races",
+      "contentTypes": ["default"]
+    },
+    {
+      "title": "Help",
+      "path": "[[workspace]]/posts/01 - Help",
+      "contentTypes": ["default"]
+    },
+    {
+      "title": "About me",
+      "path": "[[workspace]]/posts/04 - About me",
       "contentTypes": ["page"]
     }
   ],

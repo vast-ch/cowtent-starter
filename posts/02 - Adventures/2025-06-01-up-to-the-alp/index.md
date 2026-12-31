@@ -1,6 +1,7 @@
 ---
-# A sample post: everything a post can have. The folder name is the address
-# of the post (/post/2025-06-01-up-to-the-alp), the date at its start is only for
+# A sample post: everything a post can have. Its folder's name and this
+# folder's are the address of the post
+# (/adventures/2025-06-01-up-to-the-alp), the date at its start is only for
 # keeping the folders in order. The photos at the end are the gallery folder;
 # the big photo on top of the post and on its card on the Adventures page is
 # the one in it named "cover - <what's in it>.jpg". The map above them is
@@ -18,7 +19,7 @@ tags:
   - alp
   - grass
 # Everything below is the post's facts, shown as a table before the story,
-# in this order. Country, region, fun, rating, distance, ascent and time
+# in this order. Country, region, fun, rating, distance, ascent and duration
 # also become the filters of the Adventures page by themselves; click one
 # in the post and it opens that page with it picked. A point with a
 # latitude and longitude is also a dot on the map of its route; references

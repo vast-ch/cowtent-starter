@@ -1,0 +1,42 @@
+# The races: each one's page like any post's, a table a year and bar
+# charts. A race's fields are in site/facts.yaml.
+
+lists:
+  # Every race, a tab a year, its name opening its post
+  year-by-year:
+    width: full
+    as: table
+    sort: -date
+    tabs: -year
+
+    # The table's columns, in order (site/facts.yaml)
+    columns:
+      - title
+      - date
+      - rating
+      - distance
+      - ascent
+      - gradient
+      - duration
+      - top
+
+    # The Filter over it, the tags and a row each of these (site/facts.yaml)
+    filter:
+      - rating
+      - distance
+      - ascent
+      - gradient
+      - duration
+
+  # The races year by year, a bar chart a field, a bar a year
+  stats:
+    width: full
+    as: graph
+    group: year
+    sort: year
+
+    # A chart each (site/facts.yaml)
+    graphs:
+      - count
+      - distance
+      - ascent
