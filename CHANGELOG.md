@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.21.0 - 2026-12-31
 
 - **Bella's stories:** a few hints that she's a vegan and a feminist
   (#MooToo): her About me, her walk up to the alp and her races.
