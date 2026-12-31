@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Bella's stories:** a few hints that she's a vegan and a feminist
+  (#MooToo): her About me, her walk up to the alp and her races.
+
 ## v0.20.0 - 2026-12-31
 
 - **Manual:** the Help folder is the Manual (`/manual`), first in the

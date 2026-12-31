@@ -17,4 +17,4 @@ position: 52
 starters: 102
 finishers: 95
 ---
-Up was fine, down was slower: four legs are a lot to place on a stony trail.
+Up was fine, down was slower: four legs are a lot to place on a stony trail. At the finish a man gave my udder a pat for his photo. I gave his foot a step for mine.

@@ -16,4 +16,4 @@ winner: "0:52:40"
 position: 18
 finishers: 60
 ---
-The steeper it got, the more runners I passed. At the top there was a meadow, and I stayed for lunch.
+The steeper it got, the more runners I passed. At the top there was a meadow, and I stayed for lunch. The restaurant next to it had a cheese fondue on the board; I had the salad bar, all of it.

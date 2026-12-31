@@ -15,4 +15,4 @@ winner: "0:33:05"
 position: 141
 finishers: 180
 ---
-No hill anywhere, and nothing to eat on the way. The crowd at the finish cheered for my bell more than for me.
+No hill anywhere, and nothing to eat on the way: cheese sandwiches, and milk in the coffee. I brought my own grass. The crowd at the finish cheered for my bell more than for me.

@@ -76,12 +76,14 @@ Six of us this year. Sort by anything, or press **Filter** to see only the ones 
 | Susi  | Medium | ✅    | 2020            | 21 l       |
 | Lotti | Small  | ❌    | 2025            | -          |
 
-Lotti is a calf: this was her first time up, and her first time on a bus stop photo.
+Lotti is a calf: this was her first time up, and her first time on a bus stop photo. The milk column is the farmer's idea, not ours. Ours was that the milk is for the calves.
 
 ## What I learned
 
 - [+] **Ate the flowers first**
   The grass will still be there tomorrow. The flowers won't.
+- [-] **Stood still for the evening milking**
+  Nobody asked me. Next year I'm spending the evenings behind the hut.
 - [-] **Lay down in the middle of the trail**
   Hikers had to climb around me. Apparently that's rude, even if the trail was my idea.
 - [*] **The trough at sunset**
